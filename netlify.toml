@@ -14,3 +14,10 @@
 # After each production deploy, pre-load every jersey photo through the Image CDN so first visitors don't wait on resizes.
 [[plugins]]
   package = "/netlify/plugins/warm-images"
+
+# One host for search engines: send www to the main domain (www must be a domain alias on the Netlify site).
+[[redirects]]
+  from = "https://www.topsellingjerseys.net/*"
+  to = "https://topsellingjerseys.net/:splat"
+  status = 301
+  force = true

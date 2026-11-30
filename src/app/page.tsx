@@ -16,6 +16,7 @@ import { DealsBar } from "@/components/Deals";
 import { BlackFridayStrip } from "@/components/BlackFridayStrip";
 import { SideRail } from "@/components/SideRail";
 import { site, abs } from "@/lib/config";
+import { organization, organizationId } from "@/lib/organization";
 
 export const metadata: Metadata = pageMeta({ title: "Top Selling Sports Jerseys: NFL, NBA, MLB, NHL, WNBA & MLS", description: "The top selling sports jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS: the best sellers on each league's latest published sales list, with sources and dates.", path: "/", shareTitle: "Best-Selling Jerseys Across Six Leagues", shareText: "See the best-selling jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS, ranked from the published sales lists, with stats and links to shop." });
 
@@ -30,10 +31,17 @@ export default function Home() {
   const stories = getStories().slice(0, 5);
   const ld = {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: site.name,
-    url: abs("/"),
-    potentialAction: { "@type": "SearchAction", target: `${abs("/search/")}?q={query}`, "query-input": "required name=query" },
+    "@graph": [
+      organization,
+      {
+        "@type": "WebSite",
+        "@id": abs("/#website"),
+        name: site.name,
+        url: abs("/"),
+        publisher: { "@id": organizationId },
+        potentialAction: { "@type": "SearchAction", target: `${abs("/search/")}?q={query}`, "query-input": "required name=query" },
+      },
+    ],
   };
 
   return (

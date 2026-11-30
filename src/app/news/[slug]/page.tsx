@@ -16,6 +16,7 @@ import { abs, site } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { inline, isHeading, plain, wordCount } from "@/lib/articles";
 import { getStories, getStory, jerseyLabel, storyJersey, storyJerseys, storyPath } from "@/lib/stories";
+import { organizationRef } from "@/lib/organization";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -73,8 +74,8 @@ export default async function StoryPage({ params }: Props) {
     dateModified: s.lastVerified,
     inLanguage: "en-US",
     image: jersey?.product.image ? [jersey.product.image.url, abs("/opengraph-image/")] : abs("/opengraph-image/"),
-    author: { "@type": "Organization", name: s.author, url: abs("/") },
-    publisher: { "@type": "Organization", name: site.name, url: abs("/") },
+    author: organizationRef,
+    publisher: organizationRef,
     keywords: [s.primaryKeyword, ...s.secondaryKeywords].join(", "),
     wordCount: wordCount(s),
   };

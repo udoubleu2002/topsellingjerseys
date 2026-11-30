@@ -12,6 +12,7 @@ import { articleOffer } from "@/lib/affiliate";
 import { abs, site } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { articlePath, getArticle, getArticles, inline, isHeading, plain } from "@/lib/articles";
+import { organizationRef } from "@/lib/organization";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -59,8 +60,8 @@ export default async function ArticlePage({ params }: Props) {
     dateModified: a.lastVerified,
     inLanguage: "en-US",
     image: abs("/opengraph-image/"),
-    author: { "@type": "Organization", name: site.name, url: abs("/") },
-    publisher: { "@type": "Organization", name: site.name, url: abs("/") },
+    author: organizationRef,
+    publisher: organizationRef,
     about: { "@type": "Person", name: a.player, ...(team ? { memberOf: { "@type": "SportsTeam", name: team.name } } : {}) },
     keywords: [a.primaryKeyword, ...a.secondaryKeywords].join(", "),
     wordCount: a.body.filter((p) => !isHeading(p)).map(plain).join(" ").split(/\s+/).length,
