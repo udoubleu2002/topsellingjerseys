@@ -23,7 +23,7 @@ export default function ShopPage() {
   const leagues = getLeagues().map((league) => ({ league, ranking: getCurrentRanking(league.id) })).filter((x) => x.ranking);
   const vintage = partnerLink("vintage");
   const throwbacks = throwbackProducts();
-  const legends = getLegends();
+  const legends = getLegends().filter((l) => l.featured);
   const lidsThrowback = getPartnerLinks().filter((l) => l.group === "throwback").map(partnerOffer).filter((o) => !!o);
   const crumbs = [{ name: "Home", href: "/" }, { name: "Shop", href: "/shop/" }];
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Shop the top selling jerseys", url: abs("/shop/") };

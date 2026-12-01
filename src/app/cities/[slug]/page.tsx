@@ -12,7 +12,8 @@ import { CityArt, CityCard } from "@/components/CityCards";
 import { getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { getCities, getCity, cityLeagues, cityPath, cityPicks, cityRanked, cityStories, cityTeams, cityFeatured, cityIntro, nearbyCities, teamNickname } from "@/lib/cities";
-import { teamOffer, outPath } from "@/lib/affiliate";
+import { teamOffer, outPath, getCityLegends } from "@/lib/affiliate";
+import { LegendCard } from "@/components/ShopBits";
 import { leagueList } from "@/lib/bestSelling";
 import { abs } from "@/lib/config";
 import { jerseyImg } from "@/lib/img";
@@ -157,6 +158,20 @@ export default async function CityPage({ params }: Props) {
               );
             })}
 
+
+            {(() => {
+              const legends = getCityLegends(city.slug);
+              return legends.length > 0 ? (
+                <section className="section city-sec" id="vintage" aria-labelledby="vintage-h">
+                  <p className="cx-kicker">Throwbacks</p>
+                  <div className="section-head"><h2 id="vintage-h">Vintage {city.name} jerseys</h2><Link href="/shop/#vintage">All vintage jerseys →</Link></div>
+                  <p>The {city.name} legends fans still wear: the player, the number and the years they made it famous.</p>
+                  <ol className="shopcards">
+                    {legends.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="city_legend" />)}
+                  </ol>
+                </section>
+              ) : null;
+            })()}
 
             {lost && <p className="city-lost">Before today&apos;s teams, {city.name} had ballparks and arenas that are gone now. <a href={lost.url}>LostStadiums</a> tells their stories.</p>}
 
