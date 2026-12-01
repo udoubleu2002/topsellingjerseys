@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { getPopularList, getLivePopularLists, popularListPath, popularOffer, entryTag, getPopularProduct } from "@/lib/popularLists";
 import { outPath } from "@/lib/affiliate";
+import { jerseyImg } from "@/lib/img";
 import { abs } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 
@@ -66,13 +67,13 @@ export default async function PopularListPage({ params }: Props) {
         <section className="wrap section" aria-labelledby="cl-h">
           <div className="sec-head"><h2 id="cl-h" className="sec-h">{list.name} player jerseys</h2></div>
           <ul className="pl-list">
-            {list.entries.map((e) => {
+            {list.entries.map((e, i) => {
               const offer = popularOffer(list, e);
               const photo = getPopularProduct(list.id, e.id);
               return (
                 <li key={e.id} className={photo ? "pl-row has-photo" : "pl-row"}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {photo && <img className="pl-photo" src={photo.image} alt={photo.title} width={72} height={72} loading="lazy" decoding="async" />}
+                  {photo && <img className="pl-photo" {...jerseyImg(photo.image, 72)} alt={photo.title} width={72} height={72} loading={i < 4 ? "eager" : "lazy"} fetchPriority={i < 2 ? "high" : undefined} decoding="async" />}
                   <span className="pl-name">{e.name}</span>
                   <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
                   {offer && (

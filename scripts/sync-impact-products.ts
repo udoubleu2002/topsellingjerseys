@@ -18,6 +18,7 @@ import { checkStore } from "../src/lib/validate";
 import { campaignFromLink } from "../src/lib/impactDeals";
 import { CATALOG_ID_PREFIX, has, https, isJersey, itemToProduct, mergeProducts, namesPlayer, nameVariants, pickJerseys, rejectReason, type ImpactItem } from "../src/lib/impactCatalog";
 import { getPopularLists, groupMatches, type PopularProduct } from "../src/lib/popularLists";
+import { getLegends } from "../src/lib/affiliate";
 import { DIAGNOSTIC_CATALOG_ID } from "../src/lib/impactDiagnostic";
 import { ProductSchema, type Product } from "../src/lib/schema";
 import { productStyle } from "../src/lib/productStyle";
@@ -170,6 +171,7 @@ async function main() {
   }
 
   await syncPopular(dry);
+  await syncLegends(dry);
 
   const merged = mergeProducts(existing, fresh);
   const { errors } = checkStore({ ...store, products: merged });
@@ -217,6 +219,49 @@ async function syncPopular(dryRun: boolean) {
     }
   }
   if (!dryRun) fs.writeFileSync(out, `${JSON.stringify({ note: "Jersey photos for the popular lists, from the Lids Impact feeds. Written by npm run products:sync.", products: next }, null, 2)}\n`);
+}
+
+/**
+ * One jersey photo per legend (data/legends.json): a jersey whose title names the legend and their team's nickname
+ * ("Raiders" for the Los Angeles Raiders), preferring throwback makers and adult sizes. Main Feed first, then Lids
+ * Canada. Writes data/legend-products.json; legends with no match keep the photo they had.
+ */
+async function syncLegends(dryRun: boolean) {
+  const out = path.join(process.cwd(), "data", "legend-products.json");
+  const prev: Record<string, PopularProduct> = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")).products : {};
+  const next: Record<string, PopularProduct> = {};
+  const today = new Date().toISOString().slice(0, 10);
+  let found = 0;
+  for (const g of getLegends()) {
+    const nick = g.team.split(" ").pop()!;
+    let items: ImpactItem[] = [];
+    const ok = (i: ImpactItem, cat: string) =>
+      String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
+      !!i.Name && namesPlayer(i.Name, g.name) && isJersey(i.Name, g.name) && has(i.Name, nick) && !!https(i.ImageUrl) && !!https(i.Url);
+    const rank = (i: ImpactItem) =>
+      (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0);
+    let pick: ImpactItem | undefined;
+    let merchantId = "lids";
+    for (const q of [g.query ?? `${g.name} ${g.team} jersey`, `${g.name} throwback jersey`, `${g.name} jersey`]) {
+      try { items = items.concat(await search(q, 2)); } catch (err) { if (/ 40[13] /.test((err as Error).message)) throw err; }
+      await sleep(300);
+      for (const [cat, m] of [[catalogId, "lids"], [canadaCatalogId, "lidsca"]] as const) {
+        pick = items.filter((i) => ok(i, cat)).sort((a, b) => rank(a) - rank(b))[0];
+        if (pick) { merchantId = m; break; }
+      }
+      if (pick) break;
+    }
+    if (pick) {
+      found++;
+      next[g.slug] = { title: pick.Name!.trim(), image: https(pick.ImageUrl)!, merchantId, affiliateUrl: https(pick.Url)!, lastVerified: today };
+      console.log(`leg   ${g.name}: ${pick.Name}`);
+    } else {
+      if (prev[g.slug]) next[g.slug] = prev[g.slug];
+      console.log(`leg   ${g.name}: no matching jersey${prev[g.slug] ? " (kept previous photo)" : ""}`);
+    }
+  }
+  console.log(`${found} of ${getLegends().length} legends have a jersey photo`);
+  if (!dryRun) fs.writeFileSync(out, `${JSON.stringify({ note: "Jersey photos for the throwback legends, from the Lids Impact feeds. Written by npm run products:sync.", products: next }, null, 2)}\n`);
 }
 
 main().catch((e) => {
