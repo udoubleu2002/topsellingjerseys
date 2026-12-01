@@ -12,7 +12,7 @@ import "../cities.css";
 
 export const metadata: Metadata = pageMeta({
   title: "Top Selling Jerseys by City",
-  description: "The best-selling jerseys in the top 40 sports cities in the US and Canada, from New York and Los Angeles to Toronto and Green Bay. Lists by sport for every city, with where to buy at Lids.",
+  description: "The best-selling jerseys in the top 40 sports cities in the US and Canada, from New York and Los Angeles to Toronto and Green Bay. Lists by sport for every city, with where to buy at Fanatics and Lids.",
   path: "/cities/",
 });
 

@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lead = ranked.slice(0, 3).map((r) => r.player.name);
   return pageMeta({
     title: `Top Selling ${city.name} Jerseys`,
-    description: `The best ${city.name} sports jerseys, ranked: the most popular ${city.name} jerseys across the ${leagueList(leagues)}${lead.length ? `, led by ${leagueList(lead)}` : ""}. Lists by sport from the latest sales reports, with where to buy at Lids.`,
+    description: `The best ${city.name} sports jerseys, ranked: the most popular ${city.name} jerseys across the ${leagueList(leagues)}${lead.length ? `, led by ${leagueList(lead)}` : ""}. Lists by sport from the latest sales reports, with where to buy at Fanatics and Lids.`,
     path: cityPath(city),
   });
 }
@@ -116,6 +116,7 @@ export default async function CityPage({ params }: Props) {
             {leagues.map((l, i) => {
               const rows = ranked.filter((r) => r.ranking.league === l.id);
               const lTeams = teams.filter((t) => t.league === l.id);
+              const teamStore = lTeams.map((t) => teamOffer(t)).find((o) => o)?.merchantName;
               const more = cityPicks(city, rankedIds, rows.length ? 4 : 5, l.id);
               const star = rows[0] ?? more[0];
               const rk = getCurrentRanking(l.id);
@@ -142,7 +143,7 @@ export default async function CityPage({ params }: Props) {
                       <CityPicks picks={(rows.length ? more : more.filter((m) => m !== star)).slice(0, 4)} page={page} at={`city_picks_${l.id}`} />
                     )}
                     <p className="city-teams">
-                      Shop all at Lids:{" "}
+                      Shop all{teamStore ? ` at ${teamStore}` : ""}:{" "}
                       {lTeams.map((t, j) => {
                         const o = teamOffer(t);
                         return o ? (

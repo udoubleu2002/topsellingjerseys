@@ -57,7 +57,7 @@ export function SiteFooter() {
       <div className="wrap foot-legal">
         <p>
           {site.name} is independent and is not affiliated with or endorsed by any league, team, players association or player.
-          Team and player names are used to identify them and belong to their owners. Some shopping links earn us a commission.
+          Team and player names are used to identify them and belong to their owners. Some shopping links, including links to Fanatics and Lids, earn us a commission.
         </p>
         <p>&copy; 2026 {site.name}</p>
       </div>

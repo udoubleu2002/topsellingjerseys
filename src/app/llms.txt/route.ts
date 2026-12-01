@@ -12,7 +12,7 @@ export function GET() {
     "",
     "> Rankings of the best-selling sports jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS. Every list comes from a sales list published by a league, players association or licensed retailer, and is shown in its published order with the publisher, publication date and sales period.",
     "",
-    "Rankings are never estimated or combined across sources. When a list measures all player merchandise rather than jerseys alone, the page says so. Shopping links are affiliate links (see the affiliate disclosure).",
+    "Rankings are never estimated or combined across sources. When a list measures all player merchandise rather than jerseys alone, the page says so. Shopping links are affiliate links, mainly to Fanatics with Lids as a second store (see the affiliate disclosure).",
     "",
     "## Current best-seller lists",
     "",
