@@ -119,3 +119,13 @@ export function groupMatches(title: string, group: string): boolean {
   const g = strip(group);
   return (GROUP_ALIASES[g] ?? [g]).some((a) => t.includes(` ${a} `));
 }
+
+let legendPhotos: Record<string, PopularProduct> | undefined;
+/** A jersey photo for a legend (data/legend-products.json, written by npm run products:sync). */
+export function getLegendProduct(slug: string): PopularProduct | undefined {
+  if (!legendPhotos) {
+    const f = path.join(process.cwd(), "data", "legend-products.json");
+    legendPhotos = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).products as Record<string, PopularProduct>) : {};
+  }
+  return legendPhotos[slug];
+}

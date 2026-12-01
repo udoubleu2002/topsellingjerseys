@@ -27,7 +27,7 @@ const onSuccess = async ({ constants, utils }) => {
   // Pre-rendered pages: .next/server/app, plus wherever the Next.js runtime copied them for serving.
   const roots = [path.join(constants.PUBLISH_DIR, "server", "app"), path.join(process.cwd(), ".netlify")];
   // Busiest pages first, so the time budget goes to the photos most visitors see.
-  const rank = (f) => (/[\\/]app[\\/]index\.html$/.test(f) ? 0 : /top-selling-[a-z]+-jerseys/.test(f) ? 1 : /[\\/](shop|trending)[\\/.]/.test(f) ? 2 : /[\\/]players[\\/]/.test(f) ? 3 : 4);
+  const rank = (f) => (/[\\/]app[\\/]index\.html$/.test(f) ? 0 : /top-selling-[a-z]+-jerseys/.test(f) ? 1 : /[\\/](shop|trending|popular-jerseys)[\\/.]/.test(f) ? 2 : /[\\/]players[\\/]/.test(f) ? 3 : 4);
   const files = roots.flatMap((r) => htmlFiles(r)).sort((a, b) => rank(a) - rank(b));
   const urls = new Set();
   for (const f of files) {

@@ -4,6 +4,7 @@ import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTea
 import { teamOffer, partnerLink, partnerOffer, type Legend, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
 import { productStyle, styleTags, productColor } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
+import { getLegendProduct } from "@/lib/popularLists";
 import { ShopButton, type TrackContext } from "./ShopButton";
 import { PriceTag } from "./PriceTag";
 
@@ -196,13 +197,18 @@ export function LegendCard({ legend, page, placement }: { legend: Legend; page: 
   const league = getLeagues().find((l) => l.id === legend.league);
   const c = team?.colors ?? { primary: "#dfe3e8", secondary: "#20252b", accent: "#9aa3ad" };
   const ctx = { league: legend.league, playerId: "", placement, page };
+  const photo = getLegendProduct(legend.slug);
   return (
     <li className="shopcard" style={{ "--tc": c.primary } as React.CSSProperties}>
       <span className="shopcard-rank">Legend <small>{league?.name}</small></span>
       <span className="shopcard-art">
-        <span className="jart is-tile" style={{ backgroundColor: c.primary, color: c.secondary, borderBottomColor: c.accent, width: "100%", aspectRatio: "1 / 1" }} role="img" aria-label={`${legend.name}, No. ${legend.number}`}>
-          <span>{legend.number}</span>
-        </span>
+        {photo
+          ? <img {...jerseyImg(photo.image, 280)} alt={photo.title} width={280} height={280} loading="lazy" decoding="async" />
+          : (
+            <span className="jart is-tile" style={{ backgroundColor: c.primary, color: c.secondary, borderBottomColor: c.accent, width: "100%", aspectRatio: "1 / 1" }} role="img" aria-label={`${legend.name}, No. ${legend.number}`}>
+              <span>{legend.number}</span>
+            </span>
+          )}
       </span>
       <span className="shopcard-body">
         <span className="shopcard-name">{legend.name}</span>
