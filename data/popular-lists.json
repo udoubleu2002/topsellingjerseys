@@ -60,6 +60,81 @@
           "id": "santiago-gimenez",
           "name": "Santiago Giménez",
           "group": "Mexico"
+        },
+        {
+          "id": "erling-haaland",
+          "name": "Erling Haaland",
+          "group": "Norway"
+        },
+        {
+          "id": "jude-bellingham",
+          "name": "Jude Bellingham",
+          "group": "England"
+        },
+        {
+          "id": "bukayo-saka",
+          "name": "Bukayo Saka",
+          "group": "England"
+        },
+        {
+          "id": "pedri",
+          "name": "Pedri",
+          "group": "Spain"
+        },
+        {
+          "id": "mohamed-salah",
+          "name": "Mohamed Salah",
+          "group": "Egypt"
+        },
+        {
+          "id": "son-heung-min",
+          "name": "Son Heung-min",
+          "group": "South Korea"
+        },
+        {
+          "id": "federico-valverde",
+          "name": "Federico Valverde",
+          "group": "Uruguay"
+        },
+        {
+          "id": "julian-alvarez",
+          "name": "Julián Álvarez",
+          "group": "Argentina"
+        },
+        {
+          "id": "raphinha",
+          "name": "Raphinha",
+          "group": "Brazil"
+        },
+        {
+          "id": "ousmane-dembele",
+          "name": "Ousmane Dembélé",
+          "group": "France"
+        },
+        {
+          "id": "tyler-adams",
+          "name": "Tyler Adams",
+          "group": "United States"
+        },
+        {
+          "id": "edson-alvarez",
+          "name": "Edson Álvarez",
+          "group": "Mexico"
+        },
+        {
+          "id": "achraf-hakimi",
+          "name": "Achraf Hakimi",
+          "group": "Morocco"
+        },
+        {
+          "id": "alphonso-davies",
+          "name": "Alphonso Davies",
+          "group": "Canada"
+        },
+        {
+          "id": "jamal-musiala",
+          "name": "Jamal Musiala",
+          "group": "Germany"
         }
       ]
     },
@@ -122,6 +197,81 @@
           "id": "enzo-fernandez",
           "name": "Enzo Fernández",
           "group": "Manchester City"
+        },
+        {
+          "id": "martin-degaard",
+          "name": "Martin Ødegaard",
+          "group": "Arsenal"
+        },
+        {
+          "id": "viktor-gyokeres",
+          "name": "Viktor Gyökeres",
+          "group": "Arsenal"
+        },
+        {
+          "id": "bruno-guimaraes",
+          "name": "Bruno Guimarães",
+          "group": "Arsenal"
+        },
+        {
+          "id": "william-saliba",
+          "name": "William Saliba",
+          "group": "Arsenal"
+        },
+        {
+          "id": "phil-foden",
+          "name": "Phil Foden",
+          "group": "Manchester City"
+        },
+        {
+          "id": "rayan-cherki",
+          "name": "Rayan Cherki",
+          "group": "Manchester City"
+        },
+        {
+          "id": "virgil-van-dijk",
+          "name": "Virgil van Dijk",
+          "group": "Liverpool"
+        },
+        {
+          "id": "hugo-ekitike",
+          "name": "Hugo Ekitiké",
+          "group": "Liverpool"
+        },
+        {
+          "id": "dominik-szoboszlai",
+          "name": "Dominik Szoboszlai",
+          "group": "Liverpool"
+        },
+        {
+          "id": "moises-caicedo",
+          "name": "Moisés Caicedo",
+          "group": "Chelsea"
+        },
+        {
+          "id": "morgan-rogers",
+          "name": "Morgan Rogers",
+          "group": "Chelsea"
+        },
+        {
+          "id": "joao-pedro",
+          "name": "João Pedro",
+          "group": "Chelsea"
+        },
+        {
+          "id": "bryan-mbeumo",
+          "name": "Bryan Mbeumo",
+          "group": "Manchester United"
+        },
+        {
+          "id": "matheus-cunha",
+          "name": "Matheus Cunha",
+          "group": "Manchester United"
+        },
+        {
+          "id": "benjamin-sesko",
+          "name": "Benjamin Šeško",
+          "group": "Manchester United"
         }
       ]
     },
@@ -184,6 +334,81 @@
           "id": "gio-lopez",
           "name": "Gio Lopez",
           "group": "Wake Forest"
+        },
+        {
+          "id": "dante-moore",
+          "name": "Dante Moore",
+          "group": "Oregon"
+        },
+        {
+          "id": "cam-coleman",
+          "name": "Cam Coleman",
+          "group": "Texas"
+        },
+        {
+          "id": "kewan-lacy",
+          "name": "Kewan Lacy",
+          "group": "Ole Miss"
+        },
+        {
+          "id": "trinidad-chambliss",
+          "name": "Trinidad Chambliss",
+          "group": "Ole Miss"
+        },
+        {
+          "id": "ahmad-hardy",
+          "name": "Ahmad Hardy",
+          "group": "Missouri"
+        },
+        {
+          "id": "trey-dez-green",
+          "name": "Trey'Dez Green",
+          "group": "LSU"
+        },
+        {
+          "id": "mark-fletcher-jr",
+          "name": "Mark Fletcher Jr.",
+          "group": "Miami"
+        },
+        {
+          "id": "duce-robinson",
+          "name": "Duce Robinson",
+          "group": "Florida State"
+        },
+        {
+          "id": "colin-simmons",
+          "name": "Colin Simmons",
+          "group": "Texas"
+        },
+        {
+          "id": "dylan-stewart",
+          "name": "Dylan Stewart",
+          "group": "South Carolina"
+        },
+        {
+          "id": "drew-mestemaker",
+          "name": "Drew Mestemaker",
+          "group": "Oklahoma State"
+        },
+        {
+          "id": "desean-bishop",
+          "name": "DeSean Bishop",
+          "group": "Tennessee"
+        },
+        {
+          "id": "lj-martin",
+          "name": "LJ Martin",
+          "group": "BYU"
+        },
+        {
+          "id": "koi-perich",
+          "name": "Koi Perich",
+          "group": "Oregon"
+        },
+        {
+          "id": "jesse-legree",
+          "name": "Jesse Legree",
+          "group": "Oregon State"
         }
       ]
     },
@@ -256,6 +481,96 @@
           "name": "Maikel Garcia",
           "group": "Venezuela",
           "shopQuery": "Maikel Garcia World Baseball Classic jersey"
+        },
+        {
+          "id": "kyle-schwarber",
+          "name": "Kyle Schwarber",
+          "group": "United States",
+          "shopQuery": "Kyle Schwarber World Baseball Classic jersey"
+        },
+        {
+          "id": "gunnar-henderson",
+          "name": "Gunnar Henderson",
+          "group": "United States",
+          "shopQuery": "Gunnar Henderson World Baseball Classic jersey"
+        },
+        {
+          "id": "corbin-carroll",
+          "name": "Corbin Carroll",
+          "group": "United States",
+          "shopQuery": "Corbin Carroll World Baseball Classic jersey"
+        },
+        {
+          "id": "pete-crow-armstrong",
+          "name": "Pete Crow-Armstrong",
+          "group": "United States",
+          "shopQuery": "Pete Crow-Armstrong World Baseball Classic jersey"
+        },
+        {
+          "id": "alex-bregman",
+          "name": "Alex Bregman",
+          "group": "United States",
+          "shopQuery": "Alex Bregman World Baseball Classic jersey"
+        },
+        {
+          "id": "roman-anthony",
+          "name": "Roman Anthony",
+          "group": "United States",
+          "shopQuery": "Roman Anthony World Baseball Classic jersey"
+        },
+        {
+          "id": "will-smith",
+          "name": "Will Smith",
+          "group": "United States",
+          "shopQuery": "Will Smith World Baseball Classic jersey"
+        },
+        {
+          "id": "logan-webb",
+          "name": "Logan Webb",
+          "group": "United States",
+          "shopQuery": "Logan Webb World Baseball Classic jersey"
+        },
+        {
+          "id": "brice-turang",
+          "name": "Brice Turang",
+          "group": "United States",
+          "shopQuery": "Brice Turang World Baseball Classic jersey"
+        },
+        {
+          "id": "byron-buxton",
+          "name": "Byron Buxton",
+          "group": "United States",
+          "shopQuery": "Byron Buxton World Baseball Classic jersey"
+        },
+        {
+          "id": "luis-arraez",
+          "name": "Luis Arraez",
+          "group": "Venezuela",
+          "shopQuery": "Luis Arraez World Baseball Classic jersey"
+        },
+        {
+          "id": "ezequiel-tovar",
+          "name": "Ezequiel Tovar",
+          "group": "Venezuela",
+          "shopQuery": "Ezequiel Tovar World Baseball Classic jersey"
+        },
+        {
+          "id": "austin-wells",
+          "name": "Austin Wells",
+          "group": "Dominican Republic",
+          "shopQuery": "Austin Wells World Baseball Classic jersey"
+        },
+        {
+          "id": "aaron-nola",
+          "name": "Aaron Nola",
+          "group": "Italy",
+          "shopQuery": "Aaron Nola World Baseball Classic jersey"
+        },
+        {
+          "id": "dante-nori",
+          "name": "Dante Nori",
+          "group": "Italy",
+          "shopQuery": "Dante Nori World Baseball Classic jersey"
         }
       ]
     }
