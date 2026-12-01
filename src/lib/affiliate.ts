@@ -17,8 +17,19 @@ export function getPartnerLinks(): PartnerLink[] {
 }
 export const partnerLink = (id: string) => getPartnerLinks().find((l) => l.id === id) ?? legendLinks().find((l) => l.id === id);
 
-export type Legend = { slug: string; name: string; league: string; team: string; teamId: string; number: string; years: string };
+export type Legend = {
+  slug: string; name: string; league: string; team: string; teamId: string; number: string; years: string;
+  /** City page (data/cities.json slug) that lists this legend among its vintage jerseys. */
+  city?: string;
+  /** Shown in the Shop page's Legends row. */
+  featured?: boolean;
+  /** Retailer search, when the name alone would mix up teams (e.g. "Joe Montana Chiefs jersey"). */
+  query?: string;
+};
 let legendCache: Legend[] | undefined;
+/** Legends listed on a city page, in file order. */
+export const getCityLegends = (citySlug: string) => getLegends().filter((l) => l.city === citySlug);
+
 /** Past-era stars for the vintage section (data/legends.json). */
 export function getLegends(): Legend[] {
   if (legendCache) return legendCache;
@@ -27,10 +38,13 @@ export function getLegends(): Legend[] {
 }
 /** Each legend gets a jersey search at the primary shop (legend-<slug>) and at Lids (legend-<slug>-lids), through /out/link-<id>/. */
 function legendLinks(): PartnerLink[] {
-  return getLegends().flatMap((l) => [
-    { id: `legend-${l.slug}`, merchantId: "default", query: `${l.name} jersey`, label: `Shop ${l.name} jerseys` },
-    { id: `legend-${l.slug}-lids`, merchantId: "lids", query: `${l.name} jersey`, label: `${l.name} jerseys at Lids` },
-  ]);
+  return getLegends().flatMap((l) => {
+    const query = l.query ?? `${l.name} jersey`;
+    return [
+      { id: `legend-${l.slug}`, merchantId: "default", query, label: `Shop ${l.name} jerseys` },
+      { id: `legend-${l.slug}-lids`, merchantId: "lids", query, label: `${l.name} jerseys at Lids` },
+    ];
+  });
 }
 
 export interface Offer {
