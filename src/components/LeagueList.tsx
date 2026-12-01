@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { League, Ranking } from "@/lib/schema";
 import { getPlayer, getTeam, getProducts, getStatLine, entryTeams } from "@/lib/data";
-import { productOffer, searchOffer } from "@/lib/affiliate";
+import { playerOffer } from "@/lib/affiliate";
 import { HaveJersey } from "./HaveJersey";
 import { ShopButton } from "./ShopButton";
 import { fmtShortDate, period } from "@/lib/format";
@@ -26,7 +26,7 @@ export function LeagueList({ league, ranking }: { league: League; ranking: Ranki
           const team = getTeam(p.teamId ?? p.lastTeamId);
           const { reportTeam, number, now } = entryTeams(e, p);
           const product = getProducts(p.id).find((x) => x.productType === "jersey");
-          const offer = product ? productOffer(product) : searchOffer(p, team);
+          const offer = playerOffer(p, team, product);
           // "G" is games played in the NFL, NBA and MLB but goals in the NHL and MLS.
           const skip = league.id === "nhl" || league.id === "mls" ? ["GP", "GS", "MIN"] : ["GP", "G", "GS", "MIN"];
           const stats = getStatLine(p.id)?.statistics.filter((s) => !skip.includes(s.label)).slice(0, 3) ?? [];

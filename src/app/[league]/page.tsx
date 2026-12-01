@@ -17,7 +17,7 @@ import { JerseyArt, rankedJersey } from "@/components/HomeBits";
 import { ShopButton } from "@/components/ShopButton";
 import { RankFilter } from "@/components/RankFilter";
 import { FreshBadge } from "@/components/Freshness";
-import { productOffer, searchOffer } from "@/lib/affiliate";
+import { playerOffer } from "@/lib/affiliate";
 import { getCities, cityPath } from "@/lib/cities";
 import { leagueCopy } from "@/lib/content";
 import { leagueList } from "@/lib/bestSelling";
@@ -56,7 +56,7 @@ export default async function LeaguePage({ params }: Props) {
   const leadNow = lead?.now;
   const leadProduct = leader ? rankedJersey(leader, ranking!.entries[0].teamIdAtReport) : undefined;
   const leadJersey = leader ? getProducts(leader.id).find((x) => x.productType === "jersey") : undefined;
-  const leadOffer = leader ? (leadJersey ? productOffer(leadJersey) : searchOffer(leader, getTeam(leader.teamId ?? leader.lastTeamId))) : null;
+  const leadOffer = leader ? (playerOffer(leader, getTeam(leader.teamId ?? leader.lastTeamId), leadJersey)) : null;
   const filterTeams = ranking
     ? [...new Map(ranking.entries.map((e) => [e.teamIdAtReport, getTeam(e.teamIdAtReport)?.name])).entries()]
         .filter((x): x is [string, string] => !!x[0] && !!x[1])

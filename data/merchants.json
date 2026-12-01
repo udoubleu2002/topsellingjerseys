@@ -5,7 +5,7 @@
     "homepage": "https://www.lids.com/",
     "searchUrlTemplate": "https://www.lids.com/?query={query}",
     "affiliateEnv": "AFFILIATE_PARAMS_LIDS",
-    "notes": "Primary shop link. Affiliate program via Impact. Put the approved tracking link template (with {url}) in AFFILIATE_DEEPLINK_LIDS, or plain tracking parameters in AFFILIATE_PARAMS_LIDS."
+    "notes": "Second choice after Fanatics, and the only shop until Fanatics tracking is set. Its Impact product feed supplies the jersey photos and prices. Affiliate program via Impact. Put the approved tracking link template (with {url}) in AFFILIATE_DEEPLINK_LIDS, or plain tracking parameters in AFFILIATE_PARAMS_LIDS."
   },
   {
     "id": "lidsca",
@@ -21,6 +21,6 @@
     "homepage": "https://www.fanatics.com/",
     "searchUrlTemplate": "https://www.fanatics.com/?query={query}",
     "affiliateEnv": "AFFILIATE_PARAMS_FANATICS",
-    "notes": "Kept so older /out/search-fanatics-... links still resolve. Not the default shop."
+    "notes": "Primary shop link once its tracking is set: put the approved Fanatics tracking link template (with {url}) in AFFILIATE_DEEPLINK_FANATICS, or plain tracking parameters in AFFILIATE_PARAMS_FANATICS. Until one is set, shop links stay with Lids."
   }
 ]

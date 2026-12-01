@@ -4,10 +4,10 @@ import { outPath } from "@/lib/affiliate";
 export interface TrackContext { league: string; playerId: string; rank?: number; placement: string; page: string }
 
 /** Outbound shopping link. Tracked by the analytics listener through data attributes; no client JS needed here. */
-export function ShopButton({ offer, ctx, children, variant = "primary" }: { offer: Offer; ctx: TrackContext; children: React.ReactNode; variant?: "primary" | "ghost" | "small" }) {
+export function ShopButton({ offer, ctx, children, variant = "primary" }: { offer: Offer; ctx: TrackContext; children: React.ReactNode; variant?: "primary" | "ghost" | "small" | "alt" }) {
   return (
     <a
-      className={variant === "primary" ? "btn-shop" : variant === "small" ? "btn-shop btn-sm" : "btn-ghost"}
+      className={variant === "primary" ? "btn-shop" : variant === "small" ? "btn-shop btn-sm" : variant === "alt" ? "alt-shop" : "btn-ghost"}
       href={`${outPath(offer.id)}?at=${encodeURIComponent(ctx.placement)}`}
       target="_blank"
       rel="sponsored nofollow noopener"
@@ -22,7 +22,7 @@ export function ShopButton({ offer, ctx, children, variant = "primary" }: { offe
       data-page={ctx.page}
     >
       <span className="cta-text">{children}</span>
-      {variant !== "ghost" && (
+      {(variant === "primary" || variant === "small") && (
         <svg className="cta-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4h9v9M16 4 5 15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
       )}
     </a>

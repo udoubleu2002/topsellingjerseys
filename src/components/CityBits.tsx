@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { League } from "@/lib/schema";
 import { getAnyTeam, getTeam } from "@/lib/data";
-import { productOffer, searchOffer, outPath, type Offer } from "@/lib/affiliate";
+import { productOffer, outPath, type Offer, playerOffer } from "@/lib/affiliate";
 import type { CityPick, CityRow, CityStory } from "@/lib/cities";
 import { fmtShortDate } from "@/lib/format";
 import { jerseyImg } from "@/lib/img";
@@ -10,7 +10,7 @@ const money = (n: number, c: string) => new Intl.NumberFormat("en-US", { style: 
 const FALLBACK = { primary: "#334155", secondary: "#ffffff", accent: "#94a3b8" };
 
 function offerFor(row: Pick<CityRow, "player" | "teamId" | "product">): Offer | null {
-  return row.product ? productOffer(row.product) : searchOffer(row.player, getTeam(row.teamId));
+  return playerOffer(row.player, getTeam(row.teamId), row.product);
 }
 
 /**

@@ -1,12 +1,12 @@
 import Link from "next/link";
 import type { Ranking } from "@/lib/schema";
 import { getPlayer, getTeam, getStatLine, getProducts, rankMovement, entryTeams } from "@/lib/data";
-import { productOffer, searchOffer } from "@/lib/affiliate";
+import { playerOffers } from "@/lib/affiliate";
 import { ProductImage } from "./ProductImage";
 import { ShopButton } from "./ShopButton";
 import { HaveJersey } from "./HaveJersey";
 import { PriceTag } from "./PriceTag";
-import { ctaLabel } from "./ShopBits";
+import { ctaLabel, AltShop } from "./ShopBits";
 import { TrustNote } from "./TrustNote";
 import { TeamLink } from "./TeamLink";
 import { Highlights, StatsPanel } from "./PlayerBits";
@@ -20,7 +20,7 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
   const entry = ranking.entries.find((e) => e.playerId === playerId)!;
   const { reportTeam, number, now } = entryTeams(entry, player);
   const products = getProducts(player.id).filter((p) => p.productType === "jersey");
-  const offer = products.length ? productOffer(products[0]) : searchOffer(player, team);
+  const { primary: offer, secondary } = playerOffers(player, team, products[0]);
   const move = rankMovement(ranking, player.id);
   const href = `/players/${player.slug}/`;
   const teamLabel = reportTeam?.name ?? player.status;
@@ -80,7 +80,8 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
             ) : (
               <p className="shop-note">No verified retailer listing yet.</p>
             )}
-            {products[0] && <PriceTag product={products[0]} />}
+            {products[0] && offer?.kind === "product" && <PriceTag product={products[0]} />}
+            {secondary && <AltShop offer={secondary} product={products[0]} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_alt", page }} />}
             <TrustNote merchant={offer?.merchantName} />
             <HaveJersey name={player.name} league={ranking.league} />
             <Link className="btn-ghost" href={href}>Player profile</Link>

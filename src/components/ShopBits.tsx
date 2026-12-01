@@ -1,10 +1,10 @@
 import Link from "next/link";
 import type { League, Product, Ranking } from "@/lib/schema";
 import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
-import { teamOffer, outPath, productOffer, searchOffer, type Offer } from "@/lib/affiliate";
+import { teamOffer, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
 import { productStyle, styleTags, productColor } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
-import { ShopButton } from "./ShopButton";
+import { ShopButton, type TrackContext } from "./ShopButton";
 import { PriceTag } from "./PriceTag";
 
 /** Every team in every league, each linking to that team's jersey shop at the retailer. */
@@ -45,7 +45,8 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
   const { reportTeam } = entryTeams(e, p);
   const jerseys = getProducts(p.id).filter((x) => x.productType === "jersey");
   const product: Product | undefined = jerseys.find((x) => x.image && x.teamId === (p.teamId ?? e.teamIdAtReport)) ?? jerseys.find((x) => x.image) ?? jerseys[0];
-  const offer = product ? productOffer(product) : searchOffer(p, getTeam(p.teamId ?? p.lastTeamId));
+  const { primary: offer, secondary } = playerOffers(p, getTeam(p.teamId ?? p.lastTeamId), product);
+  const own = offer?.kind === "product";
   if (!offer) return null;
   const tags = product ? styleTags(productStyle(product)) : [];
   const team = getTeam(product?.teamId ?? p.teamId ?? p.lastTeamId) ?? reportTeam;
@@ -62,14 +63,29 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
         <Link className="shopcard-name" href={`/players/${p.slug}/`}>{p.name}</Link>
         <span className="shopcard-team">{team?.name ?? p.status}</span>
         {tags.length > 0 && <span className="shopcard-tags">{tags.map((t) => <span key={t}>{t}</span>)}</span>}
-        {product && <PriceTag product={product} />}
-        {(() => { const r = priceRange(jerseys); return r && r.count > 1 ? <span className="shopcard-range">{r.count} styles{r.priced > 1 && r.min !== r.max ? ` · ${money(r.min, "USD")}–${money(r.max, "USD")}` : ""}</span> : null; })()}
-        <span className="shopcard-ret">{product ? `Sold by ${merchant?.name ?? offer.merchantName}` : `Search results at ${merchant?.name ?? offer.merchantName}`}</span>
+        {own && product && <PriceTag product={product} />}
+        {own && (() => { const r = priceRange(jerseys); return r && r.count > 1 ? <span className="shopcard-range">{r.count} styles{r.priced > 1 && r.min !== r.max ? ` · ${money(r.min, "USD")}–${money(r.max, "USD")}` : ""}</span> : null; })()}
+        <span className="shopcard-ret">{own ? `Sold by ${merchant?.name ?? offer.merchantName}` : `Search results at ${merchant?.name ?? offer.merchantName}`}</span>
       </span>
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page }}>
-        {product ? "Shop this jersey" : "Find this jersey"}
+        {own ? "Shop this jersey" : `Shop at ${offer.merchantName}`}
       </ShopButton>
+      {secondary && <AltShop offer={secondary} product={product} ctx={{ league: league.id, playerId: p.id, rank, placement: `${placement}_alt`, page }} />}
     </li>
+  );
+}
+
+/**
+ * The second-choice retailer under a primary shop button: "Also at Lids: $124.99" for the listing pictured beside it,
+ * so the price shown always names the store that charges it.
+ */
+export function AltShop({ offer, product, ctx }: { offer: Offer; product?: Product; ctx: TrackContext }) {
+  const price = offer.kind === "product" && product && product.price !== null && product.currency ? money(product.price, product.currency) : null;
+  const was = price && product?.listPrice != null && product.price !== null && product.listPrice > product.price ? money(product.listPrice, product.currency!) : null;
+  return (
+    <ShopButton offer={offer} variant="alt" ctx={ctx}>
+      Also at {offer.merchantName}{price ? <>: <b>{price}</b>{was && <s>{was}</s>}</> : ""} <span aria-hidden="true">↗</span>
+    </ShopButton>
   );
 }
 

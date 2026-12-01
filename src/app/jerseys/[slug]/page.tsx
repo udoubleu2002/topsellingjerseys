@@ -98,7 +98,7 @@ export default async function ArticlePage({ params }: Props) {
               <h2 id="shop-h">Shop {a.player} jerseys</h2>
               {offer ? (
                 <>
-                  <ShopButton offer={offer} ctx={{ league: league.id, playerId: a.slug, placement: "article_shop", page }}>{a.shopLabel}</ShopButton>
+                  <ShopButton offer={offer} ctx={{ league: league.id, playerId: a.slug, placement: "article_shop", page }}>{a.shopLabel.replace(/\bat Lids\b/, `at ${offer.merchantName}`)}</ShopButton>
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {a.player} jerseys, with every style, size and price they carry.</p>
                 </>

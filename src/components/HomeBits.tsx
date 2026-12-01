@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { League, Player, Product, Ranking, Team } from "@/lib/schema";
 import { getPlayer, getTeam, getProducts, getStatLine, entryTeams, reportStatus } from "@/lib/data";
-import { productOffer, searchOffer, outPath } from "@/lib/affiliate";
+import { outPath, playerOffer } from "@/lib/affiliate";
 import { jerseyImg } from "@/lib/img";
 import { fmtShortDate, fmtDate } from "@/lib/format";
 import { getFeatured, getHero } from "@/lib/featured";
@@ -84,7 +84,7 @@ export function FeaturedPlayer() {
   if (!f) return null;
   const { player, team, league, appearance, stats, product } = f;
   const quick = stats?.statistics.filter((s) => !statSkip(stats.league).includes(s.label)).slice(0, 4) ?? [];
-  const offer = product ? productOffer(product) : searchOffer(player, team);
+  const offer = playerOffer(player, team, product);
   const leagueSlug = league?.slug;
   return (
     <section className="feature" aria-labelledby="feature-h">
@@ -169,7 +169,7 @@ export function LeagueTopFive({ league, ranking }: { league: League; ranking: Ra
               const p = getPlayer(e.playerId)!;
               const { reportTeam, now } = entryTeams(e, p);
               const product = getProducts(p.id).find((x) => x.productType === "jersey");
-              const offer = product ? productOffer(product) : searchOffer(p, getTeam(p.teamId ?? p.lastTeamId));
+              const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), product);
               return (
                 <li key={p.id} data-impression="home_list" data-league={league.id} data-player={p.id} data-rank={e.rank}>
                   <span className="lt5-r">{e.rank}</span>
@@ -198,7 +198,7 @@ export function PlayerRankCard({ league, ranking, rank }: { league: League; rank
   const { reportTeam, number, now } = entryTeams(e, p);
   const product = rankedJersey(p, e.teamIdAtReport);
   const offerProduct = getProducts(p.id).find((x) => x.productType === "jersey");
-  const offer = offerProduct ? productOffer(offerProduct) : searchOffer(p, getTeam(p.teamId ?? p.lastTeamId));
+  const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), offerProduct);
   const line = getStatLine(p.id);
   const stats = line?.statistics.filter((s) => !statSkip(league.id).includes(s.label)).slice(0, 3) ?? [];
   const tier = rank <= 3 ? ` is-top is-${["gold", "silver", "bronze"][rank - 1]}` : "";
@@ -268,9 +268,9 @@ export function HeroStory({ leagues }: { leagues: { league: League; ranking: Ran
           <figure className="gd-photo">
             {(() => {
               const img = <img {...jerseyImg(product.image.url, 560)} alt={product.image.alt} width={560} height={560} loading="eager" fetchPriority="high" decoding="async" />;
-              const offer = productOffer(product);
+              const offer = playerOffer(player, team, product);
               return offer ? (
-                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop the ${player.name} ${team?.name ?? ""} jersey at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-at="home_hero_photo">{img}<span className="gd-photo-cta">Shop this jersey <span aria-hidden="true">↗</span></span></a>
+                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${player.name} ${team?.name ?? ""} jerseys at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-at="home_hero_photo">{img}<span className="gd-photo-cta">{offer.kind === "product" ? "Shop this jersey" : `Shop at ${offer.merchantName}`} <span aria-hidden="true">↗</span></span></a>
               ) : img;
             })()}
             <figcaption>
@@ -451,7 +451,7 @@ export function LeagueBoard({ league, ranking, n = 10 }: { league: League; ranki
           const p = getPlayer(e.playerId)!;
           const { reportTeam, now } = entryTeams(e, p);
           const product = getProducts(p.id).find((x) => x.productType === "jersey");
-          const offer = product ? productOffer(product) : searchOffer(p, getTeam(p.teamId ?? p.lastTeamId));
+          const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), product);
           return (
             <li key={p.id} className={e.rank <= 3 ? "is-top" : undefined} data-impression="home_list" data-league={league.id} data-player={p.id} data-rank={e.rank}>
               <span className="lb-r">{e.rank}</span>
