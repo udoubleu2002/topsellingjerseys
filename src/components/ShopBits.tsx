@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { League, Product, Ranking } from "@/lib/schema";
-import { getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
+import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
 import { teamOffer, outPath, productOffer, searchOffer, type Offer } from "@/lib/affiliate";
 import { productStyle, styleTags, productColor } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
@@ -129,5 +129,42 @@ export function StyleCompare({ products, playerName, league, playerId, rank, pag
       </table>
       <p className="shop-note">Prices as checked on the date shown on each listing below; the retailer&apos;s price at checkout wins. Styles come from the retailer&apos;s own product titles.</p>
     </div>
+  );
+}
+
+const THROWBACK = /\bThrowback\b|\bCooperstown\b|\bMitchell & Ness\b|\bHardwood Classics\b|\bRetro\b/i;
+
+/** Throwback jerseys from the Lids feed (data/products.json): one per player, adult sizes first. */
+export function throwbackProducts(): Product[] {
+  const fit = (t: string) => (/^Men'?s\b/i.test(t) ? 0 : /^Women'?s\b/i.test(t) ? 1 : 2);
+  const all = loadStore().products
+    .filter((p) => p.productType === "jersey" && p.image && !p.flagged && (THROWBACK.test(p.title) || p.edition === "Throwback"))
+    .sort((a, b) => fit(a.title) - fit(b.title));
+  const seen = new Set<string>();
+  return all.filter((p) => (seen.has(p.playerId) ? false : (seen.add(p.playerId), true)));
+}
+
+export function ThrowbackCard({ product, page, placement }: { product: Product; page: string; placement: string }) {
+  const p = getPlayer(product.playerId);
+  const offer = productOffer(product);
+  if (!p || !offer) return null;
+  const team = getTeam(product.teamId);
+  const league = getLeagues().find((l) => l.id === product.league);
+  const tags = styleTags(productStyle(product));
+  return (
+    <li className="shopcard" style={{ "--tc": team?.colors.primary ?? league?.accent } as React.CSSProperties}>
+      <span className="shopcard-rank">Throwback <small>{league?.name}</small></span>
+      <span className="shopcard-art">
+        <img {...jerseyImg(product.image!.url, 280)} alt={product.image!.alt} width={280} height={280} loading="lazy" decoding="async" />
+      </span>
+      <span className="shopcard-body">
+        <Link className="shopcard-name" href={`/players/${p.slug}/`}>{p.name}</Link>
+        <span className="shopcard-team">{team?.name ?? ""}</span>
+        {tags.length > 0 && <span className="shopcard-tags">{tags.map((t) => <span key={t}>{t}</span>)}</span>}
+        <PriceTag product={product} />
+        <span className="shopcard-ret">Sold by {offer.merchantName}</span>
+      </span>
+      <ShopButton offer={offer} variant="small" ctx={{ league: product.league, playerId: p.id, placement, page }}>Shop this jersey</ShopButton>
+    </li>
   );
 }

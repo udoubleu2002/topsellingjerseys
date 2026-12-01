@@ -1,0 +1,12 @@
+{
+  "_note": "Fixed affiliate links shown on the site. Each one goes out through /out/link-<id>/ (noindex, counted on the editor desk). A link with merchantId and query opens that retailer's search with our affiliate tracking (AFFILIATE_DEEPLINK_<ID>); a link with url goes straight there.",
+  "links": [
+    { "id": "vintage", "merchantName": "Vintage jerseys", "label": "Shop vintage jerseys", "url": "https://sovrn.co/1bzhbto", "added": "2026-12-01" },
+    { "id": "lids-throwback", "merchantId": "lids", "query": "throwback jerseys", "label": "All throwback jerseys", "group": "throwback", "added": "2026-12-01" },
+    { "id": "lids-mitchell-ness", "merchantId": "lids", "query": "Mitchell & Ness jerseys", "label": "Mitchell & Ness jerseys", "group": "throwback", "added": "2026-12-01" },
+    { "id": "lids-nfl-throwback", "merchantId": "lids", "query": "NFL throwback jerseys", "label": "NFL throwbacks", "group": "throwback", "added": "2026-12-01" },
+    { "id": "lids-nba-hardwood-classics", "merchantId": "lids", "query": "NBA Hardwood Classics jerseys", "label": "NBA Hardwood Classics", "group": "throwback", "added": "2026-12-01" },
+    { "id": "lids-mlb-cooperstown", "merchantId": "lids", "query": "MLB Cooperstown Collection jerseys", "label": "MLB Cooperstown Collection", "group": "throwback", "added": "2026-12-01" },
+    { "id": "lids-nhl-vintage", "merchantId": "lids", "query": "NHL vintage jerseys", "label": "NHL vintage jerseys", "group": "throwback", "added": "2026-12-01" }
+  ]
+}
