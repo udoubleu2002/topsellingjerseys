@@ -134,11 +134,18 @@ export function StyleCompare({ products, playerName, league, playerId, rank, pag
 
 const THROWBACK = /\bThrowback\b|\bCooperstown\b|\bMitchell & Ness\b|\bHardwood Classics\b|\bRetro\b/i;
 
-/** Throwback jerseys from the Lids feed (data/products.json): one per player, adult sizes first. */
+/** The vintage section shows only jerseys from these years, read from the year the retailer's title names ("1995", "1995-96"). */
+export const VINTAGE_YEARS = { from: 1980, to: 2005 };
+function vintageYear(title: string): boolean {
+  const years = [...title.matchAll(/\b(19\d\d|20\d\d)\b/g)].map((m) => Number(m[1]));
+  return years.length > 0 && years.every((y) => y >= VINTAGE_YEARS.from && y <= VINTAGE_YEARS.to);
+}
+
+/** Throwback jerseys from the Lids feed (data/products.json) from 1980 to 2005: one per player, adult sizes first. */
 export function throwbackProducts(): Product[] {
   const fit = (t: string) => (/^Men'?s\b/i.test(t) ? 0 : /^Women'?s\b/i.test(t) ? 1 : 2);
   const all = loadStore().products
-    .filter((p) => p.productType === "jersey" && p.image && !p.flagged && (THROWBACK.test(p.title) || p.edition === "Throwback"))
+    .filter((p) => p.productType === "jersey" && p.image && !p.flagged && (THROWBACK.test(p.title) || p.edition === "Throwback") && vintageYear(p.title))
     .sort((a, b) => fit(a.title) - fit(b.title));
   const seen = new Set<string>();
   return all.filter((p) => (seen.has(p.playerId) ? false : (seen.add(p.playerId), true)));

@@ -62,10 +62,10 @@ export default function ShopPage() {
         {(vintage || throwbacks.length > 0 || lidsThrowback.length > 0) && (
           <section className="wrap section" id="vintage" aria-labelledby="vt-h">
             <div className="sec-head">
-              <p className="sec-k">Legends, old logos and retro colors</p>
+              <p className="sec-k">1980 to 2005</p>
               <h2 id="vt-h" className="sec-h">Vintage and throwback jerseys</h2>
             </div>
-            <p style={{ maxWidth: 680 }}>A star&apos;s jersey can go out of date with one trade. A throwback never does: a legend&apos;s number, a logo the team retired, or the colors from a title run.</p>
+            <p style={{ maxWidth: 680 }}>Jerseys from 1980 to 2005: a legend&apos;s number, a logo the team has since retired, or the colors from a title run.</p>
             {throwbacks.length > 0 && (
               <ol className="shopcards" style={{ marginTop: 16 }}>
                 {throwbacks.map((p) => <ThrowbackCard key={p.id} product={p} page="shop" placement="shop_throwback" />)}
@@ -73,7 +73,7 @@ export default function ShopPage() {
             )}
             {lidsThrowback.length > 0 && (
               <>
-                <h3 style={{ marginTop: 22 }}>More throwback collections at Lids</h3>
+                <h3 style={{ marginTop: 22 }}>Throwback collections at Lids</h3>
                 <ul className="gd-chips" style={{ listStyle: "none", padding: 0, marginTop: 10 }}>
                   {lidsThrowback.map((o) => (
                     <li key={o!.id}><ShopButton offer={o!} variant="ghost" ctx={{ league: "", playerId: "", placement: "shop_throwback_collection", page: "shop" }}>{o!.label}</ShopButton></li>
