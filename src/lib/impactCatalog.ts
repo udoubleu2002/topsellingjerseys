@@ -29,9 +29,9 @@ export interface ImpactItem {
 export const norm = (s: string | null | undefined) =>
   ` ${(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
 
-const has = (hay: string, needle: string) => norm(hay).includes(norm(needle));
+export const has = (hay: string, needle: string) => norm(hay).includes(norm(needle));
 const num = (v: unknown) => { const n = Number(v); return Number.isFinite(n) && n > 0 ? n : null; };
-const https = (u: string | null | undefined) => { try { const x = new URL(u ?? ""); return x.protocol === "https:" ? x.toString() : null; } catch { return null; } };
+export const https = (u: string | null | undefined) => { try { const x = new URL(u ?? ""); return x.protocol === "https:" ? x.toString() : null; } catch { return null; } };
 
 /**
  * Common short and long forms of first names. The feed sometimes uses the other form ("Patrick Surtain II" for Pat
@@ -182,7 +182,7 @@ export function rejectReason(i: ImpactItem, player: Player, team: Team | undefin
   return null;
 }
 
-export function itemToProduct(item: ImpactItem, player: Player, teamId: string, today: string): Product {
+export function itemToProduct(item: ImpactItem, player: Player, teamId: string, today: string, merchantId = "lids"): Product {
   const tracking = https(item.Url)!;
   const price = num(item.CurrentPrice);
   const list = num(item.OriginalPrice);
@@ -195,7 +195,7 @@ export function itemToProduct(item: ImpactItem, player: Player, teamId: string, 
     league: player.leagues[0],
     title: item.Name!.trim(),
     image: { url: https(item.ImageUrl)!, source: CATALOG_SOURCE, alt: item.Name!.trim() },
-    merchantId: "lids",
+    merchantId,
     productType: "jersey",
     edition: edition(item.Name!),
     price,

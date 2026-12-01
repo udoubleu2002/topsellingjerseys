@@ -36,3 +36,13 @@ describe("weekly reorder", () => {
     expect(reorder(list, new Map()).map((e) => e.id)).toEqual(["a", "b-c", "d"]);
   });
 });
+
+import { groupMatches } from "@/lib/popularLists";
+describe("groupMatches", () => {
+  it("matches countries, clubs and schools by alias", () => {
+    expect(groupMatches("Men's Nike Aaron Judge USA Baseball 2026 World Baseball Classic Replica Jersey", "United States")).toBe(true);
+    expect(groupMatches("Men's Nike Jeremiah Smith Ohio State Buckeyes NIL Game Jersey", "Ohio State")).toBe(true);
+    expect(groupMatches("Men's Nike Darian Mensah Miami Hurricanes Jersey", "Miami")).toBe(true);
+    expect(groupMatches("Men's Nike Bryce Harper Philadelphia Phillies Jersey", "United States")).toBe(false);
+  });
+});

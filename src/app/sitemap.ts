@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const p of getPlayers().filter(isSearchIndexable)) out.push({ url: abs(`/players/${p.slug}/`), lastModified: p.lastVerified, changeFrequency: "weekly", priority: 0.7 });
   const carts = getLivePopularLists();
   if (carts.length) out.push({ url: abs("/popular-jerseys/"), lastModified: carts.map((l) => l.checkedDate!).sort().at(-1), changeFrequency: "weekly", priority: 0.8 });
+  out.push({ url: abs("/popular-jerseys/throwback-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.7 });
   for (const l of carts) out.push({ url: abs(popularListPath(l)), lastModified: l.checkedDate!, changeFrequency: "weekly", priority: 0.85 });
   out.push({ url: abs("/best-selling-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.85 });
   const articles = getArticles();

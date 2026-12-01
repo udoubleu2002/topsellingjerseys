@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
-import { getPopularList, getLivePopularLists, popularListPath, popularOffer, entryTag } from "@/lib/popularLists";
+import { getPopularList, getLivePopularLists, popularListPath, popularOffer, entryTag, getPopularProduct } from "@/lib/popularLists";
 import { outPath } from "@/lib/affiliate";
 import { abs } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 /** The note shown on every list: how the order is set. */
 function OrderNote({ checkedDate, fromReports }: { checkedDate: string; fromReports: boolean }) {
   return (
-    <p className="pop-note">
+    <p className="pl-note">
       <strong>How we set the order:</strong> {fromReports ? "the list starts from the latest published bestseller reports (sources below)." : "the list started as a starter list of current stars picked by our editors."} Every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. It&apos;s an order, not a ranking, so we don&apos;t number it. Last updated {fmtDate(checkedDate)}.
     </p>
   );
@@ -53,8 +53,8 @@ export default async function PopularListPage({ params }: Props) {
   return (
     <>
       <SiteHeader active="popular" />
-      <main id="main" data-page-type="pop-list" data-list={list.id}>
-        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Soccer & more", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }]} />
+      <main id="main" data-page-type="pl-list" data-list={list.id}>
+        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }]} />
         <header className="gd-band" style={{ "--lg": list.accent } as React.CSSProperties}>
           <div className="wrap">
             <p className="gd-kicker">{list.kicker}</p>
@@ -65,15 +65,18 @@ export default async function PopularListPage({ params }: Props) {
         </header>
         <section className="wrap section" aria-labelledby="cl-h">
           <div className="sec-head"><h2 id="cl-h" className="sec-h">{list.name} player jerseys</h2></div>
-          <ul className="pop-list">
+          <ul className="pl-list">
             {list.entries.map((e) => {
               const offer = popularOffer(list, e);
+              const photo = getPopularProduct(list.id, e.id);
               return (
-                <li key={e.id} className="pop-row">
-                  <span className="pop-name">{e.name}</span>
-                  <span className="pop-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
+                <li key={e.id} className={photo ? "pl-row has-photo" : "pl-row"}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {photo && <img className="pl-photo" src={photo.image} alt={photo.title} width={72} height={72} loading="lazy" decoding="async" />}
+                  <span className="pl-name">{e.name}</span>
+                  <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
                   {offer && (
-                    <a className="pop-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">
+                    <a className="pl-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">
                       Shop at {offer.merchantName}
                     </a>
                   )}
@@ -82,14 +85,14 @@ export default async function PopularListPage({ params }: Props) {
             })}
           </ul>
           {list.sources.length > 0 && (
-            <p className="pop-src">Starting order from: {list.sources.map((x, i) => <span key={x.url}>{i ? "; " : ""}<a href={x.url} rel="nofollow noopener" target="_blank">{x.title}</a></span>)}.</p>
+            <p className="pl-src">Starting order from: {list.sources.map((x, i) => <span key={x.url}>{i ? "; " : ""}<a href={x.url} rel="nofollow noopener" target="_blank">{x.title}</a></span>)}.</p>
           )}
-          <p className="pop-aff">Shop links are affiliate links, so we may earn a commission when you buy.</p>
+          <p className="pl-aff">Shop links are affiliate links, so we may earn a commission when you buy.</p>
         </section>
         {others.length > 0 && (
           <section className="wrap section" aria-labelledby="cl-more">
             <div className="sec-head"><h2 id="cl-more" className="sec-h">More lists</h2></div>
-            <ul className="pop-more">{others.map((l) => <li key={l.id}><Link href={popularListPath(l)}>{l.name} jerseys</Link></li>)}</ul>
+            <ul className="pl-more">{others.map((l) => <li key={l.id}><Link href={popularListPath(l)}>{l.name} jerseys</Link></li>)}</ul>
           </section>
         )}
       </main>

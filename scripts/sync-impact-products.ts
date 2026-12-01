@@ -2,6 +2,10 @@
  * Fills data/products.json with Lids jerseys (photo, price, stock, tracking link) from the Impact.com product catalog.
  * Needs IMPACT_ACCOUNT_SID and IMPACT_AUTH_TOKEN (Impact: Settings > API). Only items from the Lids campaign are used:
  * IMPACT_LIDS_CAMPAIGN_ID, else the one in AFFILIATE_DEEPLINK_LIDS, else 9679. Items must come from catalog IMPACT_LIDS_CATALOG_ID (default 5267, the Lids Main Feed).
+ * When the Main Feed has no jersey for a player, the Lids Canada Feed (IMPACT_LIDSCA_CATALOG_ID, default 6641) is tried,
+ * since some players (Phillies stars, for one) are listed only there; those listings are saved as Lids Canada.
+ * It also finds a jersey photo for each player on the popular lists (data/popular-lists.json) and writes
+ * data/popular-products.json.
  * Hand-entered products are kept; only the previous feed products are replaced.
  *   npm run products:sync            players on a published ranking
  *   npm run products:sync -- --all   every player (one API call each, so slower)
@@ -12,7 +16,8 @@ import path from "node:path";
 import { loadStore, getTeam } from "../src/lib/data";
 import { checkStore } from "../src/lib/validate";
 import { campaignFromLink } from "../src/lib/impactDeals";
-import { CATALOG_ID_PREFIX, itemToProduct, mergeProducts, nameVariants, pickJerseys, rejectReason, type ImpactItem } from "../src/lib/impactCatalog";
+import { CATALOG_ID_PREFIX, has, https, isJersey, itemToProduct, mergeProducts, namesPlayer, nameVariants, pickJerseys, rejectReason, type ImpactItem } from "../src/lib/impactCatalog";
+import { getPopularLists, groupMatches, type PopularProduct } from "../src/lib/popularLists";
 import { DIAGNOSTIC_CATALOG_ID } from "../src/lib/impactDiagnostic";
 import { ProductSchema, type Product } from "../src/lib/schema";
 import { productStyle } from "../src/lib/productStyle";
@@ -21,6 +26,7 @@ const sid = process.env.IMPACT_ACCOUNT_SID;
 const token = process.env.IMPACT_AUTH_TOKEN;
 const campaignId = process.env.IMPACT_LIDS_CAMPAIGN_ID || campaignFromLink(process.env.AFFILIATE_DEEPLINK_LIDS) || "9679";
 const catalogId = process.env.IMPACT_LIDS_CATALOG_ID || DIAGNOSTIC_CATALOG_ID;
+const canadaCatalogId = process.env.IMPACT_LIDSCA_CATALOG_ID || "6641";
 const all = process.argv.includes("--all");
 const dry = process.argv.includes("--dry");
 const file = path.join(process.cwd(), "data", "products.json");
@@ -120,12 +126,18 @@ async function main() {
       }
     }
     if (tried > 1 && picks.length) console.log(`deep  ${p.name}: matched after ${tried} searches`);
+    // Some players' jerseys are only in the Lids Canada Feed. Use those rather than show no jersey at all.
+    let merchant = "lids";
+    if (!picks.length) {
+      picks = pickJerseys(items, p, team, { campaignId, catalogId: canadaCatalogId });
+      if (picks.length) { merchant = "lidsca"; console.log(`ca    ${p.name}: using the Lids Canada Feed`); }
+    }
     // Also keep one youth and one women's jersey when the feed has them: shoppers search "<player> youth jersey" a lot.
     // Ranked players get their own youth search, since the plain search rarely surfaces kids' sizes.
     if (picks.length && ranked.has(p.id) && !items.some((i) => i.Name && productStyle({ title: i.Name, edition: null }).fit === "Youth")) {
       try { items = items.concat(await search(`${p.name} youth jersey`)); } catch (e) { if (/ 40[13] /.test((e as Error).message)) throw e; }
     }
-    if (picks.length) {
+    if (picks.length && merchant === "lids") {
       const pool = pickJerseys(items, p, team, { campaignId, catalogId, limit: 60 });
       for (const fit of ["Youth", "Women's"]) {
         if (picks.some((i) => productStyle({ title: i.Name!, edition: null }).fit === fit)) continue;
@@ -144,7 +156,7 @@ async function main() {
     if (picks.length) withPhoto++;
     for (const i of picks) {
       // Never let one odd feed item fail the whole refresh: skip anything the data validation would reject.
-      const prod = itemToProduct(i, p, team.id, today);
+      const prod = itemToProduct(i, p, team.id, today, merchant);
       const check = ProductSchema.safeParse(prod);
       if (!check.success || seen.has(prod.id)) {
         console.warn(`skip  ${prod.id}: ${check.success ? "same item already matched to another player" : `${check.error.issues[0].path.join(".")} ${check.error.issues[0].message}`}`);
@@ -157,11 +169,54 @@ async function main() {
     await sleep(300);
   }
 
+  await syncPopular(dry);
+
   const merged = mergeProducts(existing, fresh);
   const { errors } = checkStore({ ...store, products: merged });
   for (const e of errors) console.error(process.env.GITHUB_ACTIONS ? `::error::${e}` : `error ${e}`);
   if (!dry) fs.writeFileSync(file, `${JSON.stringify(merged, null, 2)}\n`);
   console.log(`${process.env.GITHUB_ACTIONS ? "::notice::" : ""}${withPhoto} of ${players.length} players have a Lids jersey (${failed} searches failed); ${fresh.length} feed products${dry ? " (dry run, nothing written)" : ` written (${merged.length} products total)`}.`);
+}
+
+/**
+ * One jersey photo per popular-list player: the first adult, in-stock-first jersey whose title names the player and
+ * their country, club or school (and, for the World Baseball Classic list, the tournament). Main Feed first, then
+ * Lids Canada. Entries with no match keep the photo they had.
+ */
+async function syncPopular(dryRun: boolean) {
+  const out = path.join(process.cwd(), "data", "popular-products.json");
+  const prev: Record<string, PopularProduct> = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")).products : {};
+  const next: Record<string, PopularProduct> = {};
+  const today = new Date().toISOString().slice(0, 10);
+  for (const l of getPopularLists()) {
+    for (const e of l.entries) {
+      const key = `${l.id}--${e.id}`;
+      let items: ImpactItem[] = [];
+      for (const q of [e.shopQuery ?? `${e.name} ${e.group} jersey`, `${e.name} jersey`]) {
+        try { items = items.concat(await search(q, 2)); } catch (err) { if (/ 40[13] /.test((err as Error).message)) throw err; }
+        await sleep(300);
+      }
+      const ok = (i: ImpactItem, cat: string) =>
+        String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
+        !!i.Name && namesPlayer(i.Name, e.name) && isJersey(i.Name, e.name) && groupMatches(i.Name, e.group) &&
+        (l.id !== "world-baseball-classic" || /world baseball classic|\bwbc\b/i.test(i.Name)) && !!https(i.ImageUrl) && !!https(i.Url);
+      const rank = (i: ImpactItem) => (/youth|toddler|infant|kid|preschool/i.test(i.Name!) ? 2 : 0) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 1 : 0);
+      let pick: ImpactItem | undefined;
+      let merchantId = "lids";
+      for (const [cat, m] of [[catalogId, "lids"], [canadaCatalogId, "lidsca"]] as const) {
+        pick = items.filter((i) => ok(i, cat)).sort((a, b) => rank(a) - rank(b))[0];
+        if (pick) { merchantId = m; break; }
+      }
+      if (pick) {
+        next[key] = { title: pick.Name!.trim(), image: https(pick.ImageUrl)!, merchantId, affiliateUrl: https(pick.Url)!, lastVerified: today };
+        console.log(`pop   ${l.name} / ${e.name}: ${pick.Name}`);
+      } else {
+        if (prev[key]) next[key] = prev[key];
+        console.log(`pop   ${l.name} / ${e.name}: no matching jersey${prev[key] ? " (kept previous photo)" : ""}`);
+      }
+    }
+  }
+  if (!dryRun) fs.writeFileSync(out, `${JSON.stringify({ note: "Jersey photos for the popular lists, from the Lids Impact feeds. Written by npm run products:sync.", products: next }, null, 2)}\n`);
 }
 
 main().catch((e) => {
