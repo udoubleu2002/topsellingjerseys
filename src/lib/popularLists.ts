@@ -38,8 +38,20 @@ export function getPopularLists(): PopularList[] {
   const f = path.join(process.cwd(), "data", "popular-lists.json");
   return (cache = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).lists as PopularList[]) : []);
 }
-/** Lists that have had at least one weekly check and have entries. */
-export const getLivePopularLists = () => getPopularLists().filter((l) => l.entries.length > 0 && !!l.checkedDate);
+let live: PopularList[] | undefined;
+/**
+ * Lists that have had at least one weekly check, showing only players with a jersey in the feed (a matched
+ * product in data/popular-products.json). Before the first product sync there is no file, and every entry shows.
+ * A list left with no entries is hidden. The full lists (getPopularLists) still drive the sync and old Shop links.
+ */
+export function getLivePopularLists(): PopularList[] {
+  if (live) return live;
+  const synced = fs.existsSync(path.join(process.cwd(), "data", "popular-products.json"));
+  return (live = getPopularLists()
+    .filter((l) => !!l.checkedDate)
+    .map((l) => (synced ? { ...l, entries: l.entries.filter((e) => !!getPopularProduct(l.id, e.id)) } : l))
+    .filter((l) => l.entries.length > 0));
+}
 export const getPopularList = (slug: string) => getLivePopularLists().find((l) => l.slug === slug);
 export const popularListPath = (l: Pick<PopularList, "slug">) => `/popular-jerseys/${l.slug}/`;
 
@@ -132,4 +144,10 @@ export function getLegendProduct(slug: string): PopularProduct | undefined {
     legendPhotos = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).products as Record<string, PopularProduct>) : {};
   }
   return legendPhotos[slug];
+}
+
+/** True when a legend's jersey is in the feed (has a photo), or before the first product sync, when there is no file yet. */
+export function hasLegendJersey(slug: string): boolean {
+  if (!fs.existsSync(path.join(process.cwd(), "data", "legend-products.json"))) return true;
+  return !!getLegendProduct(slug);
 }
