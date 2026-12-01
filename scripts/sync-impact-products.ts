@@ -185,6 +185,12 @@ async function main() {
  * their country, club or school (and, for the World Baseball Classic list, the tournament). Main Feed first, then
  * Lids Canada. Entries with no match keep the photo they had.
  */
+/**
+ * "Custom" and "Pick-A-Player" jerseys come with a photo drawn on the fly (feeds.frgimages.com/lf?...call=url[...]),
+ * often a blank or back-only shot. A regular product photo of the player's own jersey is ranked ahead of them.
+ */
+const isRender = (i: ImpactItem) => /\/lf\?|call=url/i.test(i.ImageUrl ?? "") || /\bcustom\b|pick-a-player/i.test(i.Name ?? "");
+
 async function syncPopular(dryRun: boolean) {
   const out = path.join(process.cwd(), "data", "popular-products.json");
   const prev: Record<string, PopularProduct> = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")).products : {};
@@ -202,7 +208,7 @@ async function syncPopular(dryRun: boolean) {
         String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
         !!i.Name && namesPlayer(i.Name, e.name) && isJersey(i.Name, e.name) && groupMatches(i.Name, e.group) &&
         (l.id !== "world-baseball-classic" || /world baseball classic|\bwbc\b/i.test(i.Name)) && !!https(i.ImageUrl) && !!https(i.Url);
-      const rank = (i: ImpactItem) => (/youth|toddler|infant|kid|preschool/i.test(i.Name!) ? 2 : 0) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 1 : 0);
+      const rank = (i: ImpactItem) => (/youth|toddler|infant|kid|preschool/i.test(i.Name!) ? 2 : 0) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 1 : 0) + (isRender(i) ? 4 : 0);
       let pick: ImpactItem | undefined;
       let merchantId = "lids";
       for (const [cat, m] of [[catalogId, "lids"], [canadaCatalogId, "lidsca"]] as const) {
@@ -239,7 +245,7 @@ async function syncLegends(dryRun: boolean) {
       String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
       !!i.Name && namesPlayer(i.Name, g.name) && isJersey(i.Name, g.name) && has(i.Name, nick) && !!https(i.ImageUrl) && !!https(i.Url);
     const rank = (i: ImpactItem) =>
-      (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0);
+      (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0) + (isRender(i) ? 8 : 0);
     let pick: ImpactItem | undefined;
     let merchantId = "lids";
     for (const q of [g.query ?? `${g.name} ${g.team} jersey`, `${g.name} throwback jersey`, `${g.name} jersey`]) {

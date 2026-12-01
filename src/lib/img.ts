@@ -16,7 +16,8 @@ export const bucketWidth = (w: number): number => IMAGE_WIDTHS.find((b) => b >= 
 
 /** The URL for a jersey photo shown at `w` CSS pixels wide. */
 export function jerseySrc(url: string, w: number): string {
-  if (!CDN || !ALLOWED.test(url)) return url;
+  // Photos drawn on the fly (lf?...call=url[...]) are left to the browser: the CDN can't always fetch them.
+  if (!CDN || !ALLOWED.test(url) || /\/lf\?/.test(url)) return url;
   return `/.netlify/images?url=${encodeURIComponent(url)}&w=${bucketWidth(Math.round(w))}&q=75`;
 }
 
