@@ -9,7 +9,7 @@ import { fmtDate } from "@/lib/format";
 
 export const metadata: Metadata = pageMeta({
   title: "Most Popular Soccer, College and World Baseball Classic Jerseys",
-  description: "The international soccer, Premier League, college and World Baseball Classic player jerseys fans are buying most, from published bestseller reports and weekly Fanatics sales.",
+  description: "The international soccer, Premier League, college and World Baseball Classic player jerseys fans are buying most, updated weekly by Fanatics sales.",
   path: "/popular-jerseys/",
 });
 
@@ -25,7 +25,7 @@ export default function PopularJerseysPage() {
           <div className="wrap">
             <p className="gd-kicker">Updated weekly</p>
             <h1 className="gd-band-h">Most popular soccer, college and World Baseball Classic jerseys</h1>
-            <p className="gd-band-dek">Each list starts from the latest published bestseller reports, then moves players up or down every week by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
+            <p className="gd-band-dek">Each list started with current stars picked by our editors, and every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
           </div>
         </header>
         <section className="wrap section">

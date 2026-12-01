@@ -23,16 +23,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lead = list.entries.slice(0, 3).map((e) => e.name).join(", ");
   return pageMeta({
     title: `Most Popular ${list.name} Jerseys Right Now`,
-    description: `The ${list.name} player jerseys fans are buying most, from published bestseller reports and weekly Fanatics sales. Leading this week: ${lead}.`,
+    description: `The ${list.name} player jerseys fans are buying most, updated weekly by Fanatics sales. Leading this week: ${lead}.`,
     path: popularListPath(list),
   });
 }
 
 /** The note shown on every list: how the order is set. */
-function OrderNote({ checkedDate }: { checkedDate: string }) {
+function OrderNote({ checkedDate, fromReports }: { checkedDate: string; fromReports: boolean }) {
   return (
     <p className="pop-note">
-      <strong>How we set the order:</strong> the list starts from the latest published bestseller reports (sources below). Every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. It&apos;s an order, not a ranking, so we don&apos;t number it. Last updated {fmtDate(checkedDate)}.
+      <strong>How we set the order:</strong> {fromReports ? "the list starts from the latest published bestseller reports (sources below)." : "the list started as a starter list of current stars picked by our editors."} Every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. It&apos;s an order, not a ranking, so we don&apos;t number it. Last updated {fmtDate(checkedDate)}.
     </p>
   );
 }
@@ -60,7 +60,7 @@ export default async function PopularListPage({ params }: Props) {
             <p className="gd-kicker">{list.kicker}</p>
             <h1 className="gd-band-h">Most popular {list.name} jerseys right now</h1>
             <p className="gd-band-dek">The {list.name} player jerseys fans are buying most, updated every week.</p>
-            <OrderNote checkedDate={list.checkedDate!} />
+            <OrderNote checkedDate={list.checkedDate!} fromReports={list.sources.length > 0} />
           </div>
         </header>
         <section className="wrap section" aria-labelledby="cl-h">

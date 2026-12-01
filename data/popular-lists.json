@@ -1,49 +1,263 @@
 {
-  "note": "Player jerseys for sections without a published league ranking. Each list starts in the order of its published sources, then scripts/weekly-popular-lists.ts reorders it every week by Fanatics sales through our links (Impact SubId1 = pl_<entry id>). Shown without numbers. A list with no entries is hidden until it has some.",
+  "note": "Player jerseys for sections without a published league ranking. Each list starts in an editor-picked order of current stars (or the order of its published sources, when it has any), then scripts/weekly-popular-lists.ts reorders it every week by Fanatics sales through our links (Impact SubId1 = pl_<entry id>). Shown without numbers. A list with no entries is hidden.",
   "lists": [
     {
       "id": "international-soccer",
       "name": "International Soccer",
       "slug": "international-soccer-jerseys",
       "accent": "#0f8a6a",
-      "kicker": "National teams \u00b7 Soccer",
+      "kicker": "National teams · Soccer",
       "groupLabel": "Country",
       "sources": [],
-      "checkedDate": null,
-      "entries": []
+      "checkedDate": "2026-12-01",
+      "entries": [
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "group": "Argentina"
+        },
+        {
+          "id": "christian-pulisic",
+          "name": "Christian Pulisic",
+          "group": "United States"
+        },
+        {
+          "id": "lamine-yamal",
+          "name": "Lamine Yamal",
+          "group": "Spain"
+        },
+        {
+          "id": "kylian-mbappe",
+          "name": "Kylian Mbappé",
+          "group": "France"
+        },
+        {
+          "id": "cristiano-ronaldo",
+          "name": "Cristiano Ronaldo",
+          "group": "Portugal"
+        },
+        {
+          "id": "vinicius-junior",
+          "name": "Vinícius Júnior",
+          "group": "Brazil"
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "group": "England"
+        },
+        {
+          "id": "michael-olise",
+          "name": "Michael Olise",
+          "group": "France"
+        },
+        {
+          "id": "weston-mckennie",
+          "name": "Weston McKennie",
+          "group": "United States"
+        },
+        {
+          "id": "santiago-gimenez",
+          "name": "Santiago Giménez",
+          "group": "Mexico"
+        }
+      ]
     },
     {
       "id": "premier-league",
       "name": "Premier League",
       "slug": "premier-league-jerseys",
       "accent": "#5b2a86",
-      "kicker": "English Premier League \u00b7 Soccer",
+      "kicker": "English Premier League · Soccer",
       "groupLabel": "Club",
       "sources": [],
-      "checkedDate": null,
-      "entries": []
+      "checkedDate": "2026-12-01",
+      "entries": [
+        {
+          "id": "erling-haaland",
+          "name": "Erling Haaland",
+          "group": "Manchester City"
+        },
+        {
+          "id": "bukayo-saka",
+          "name": "Bukayo Saka",
+          "group": "Arsenal"
+        },
+        {
+          "id": "cole-palmer",
+          "name": "Cole Palmer",
+          "group": "Chelsea"
+        },
+        {
+          "id": "bruno-fernandes",
+          "name": "Bruno Fernandes",
+          "group": "Manchester United"
+        },
+        {
+          "id": "florian-wirtz",
+          "name": "Florian Wirtz",
+          "group": "Liverpool"
+        },
+        {
+          "id": "alexander-isak",
+          "name": "Alexander Isak",
+          "group": "Liverpool"
+        },
+        {
+          "id": "declan-rice",
+          "name": "Declan Rice",
+          "group": "Arsenal"
+        },
+        {
+          "id": "kobbie-mainoo",
+          "name": "Kobbie Mainoo",
+          "group": "Manchester United"
+        },
+        {
+          "id": "bradley-barcola",
+          "name": "Bradley Barcola",
+          "group": "Liverpool"
+        },
+        {
+          "id": "enzo-fernandez",
+          "name": "Enzo Fernández",
+          "group": "Manchester City"
+        }
+      ]
     },
     {
       "id": "college",
       "name": "College",
       "slug": "college-jerseys",
       "accent": "#b5502b",
-      "kicker": "NCAA \u00b7 Football and basketball",
+      "kicker": "NCAA · College football",
       "groupLabel": "School",
       "sources": [],
-      "checkedDate": null,
-      "entries": []
+      "checkedDate": "2026-12-01",
+      "entries": [
+        {
+          "id": "arch-manning",
+          "name": "Arch Manning",
+          "group": "Texas"
+        },
+        {
+          "id": "jeremiah-smith",
+          "name": "Jeremiah Smith",
+          "group": "Ohio State"
+        },
+        {
+          "id": "cj-carr",
+          "name": "CJ Carr",
+          "group": "Notre Dame"
+        },
+        {
+          "id": "gunner-stockton",
+          "name": "Gunner Stockton",
+          "group": "Georgia"
+        },
+        {
+          "id": "keelon-russell",
+          "name": "Keelon Russell",
+          "group": "Alabama"
+        },
+        {
+          "id": "darian-mensah",
+          "name": "Darian Mensah",
+          "group": "Miami"
+        },
+        {
+          "id": "malachi-toney",
+          "name": "Malachi Toney",
+          "group": "Miami"
+        },
+        {
+          "id": "devon-dampier",
+          "name": "Devon Dampier",
+          "group": "Utah"
+        },
+        {
+          "id": "nate-sheppard",
+          "name": "Nate Sheppard",
+          "group": "Duke"
+        },
+        {
+          "id": "gio-lopez",
+          "name": "Gio Lopez",
+          "group": "Wake Forest"
+        }
+      ]
     },
     {
       "id": "world-baseball-classic",
       "name": "World Baseball Classic",
       "slug": "world-baseball-classic-jerseys",
       "accent": "#1c4f9c",
-      "kicker": "World Baseball Classic \u00b7 Baseball",
+      "kicker": "World Baseball Classic · Baseball",
       "groupLabel": "Country",
       "sources": [],
-      "checkedDate": null,
-      "entries": []
+      "checkedDate": "2026-12-01",
+      "entries": [
+        {
+          "id": "shohei-ohtani",
+          "name": "Shohei Ohtani",
+          "group": "Japan",
+          "shopQuery": "Shohei Ohtani World Baseball Classic jersey"
+        },
+        {
+          "id": "aaron-judge",
+          "name": "Aaron Judge",
+          "group": "United States",
+          "shopQuery": "Aaron Judge World Baseball Classic jersey"
+        },
+        {
+          "id": "juan-soto",
+          "name": "Juan Soto",
+          "group": "Dominican Republic",
+          "shopQuery": "Juan Soto World Baseball Classic jersey"
+        },
+        {
+          "id": "paul-skenes",
+          "name": "Paul Skenes",
+          "group": "United States",
+          "shopQuery": "Paul Skenes World Baseball Classic jersey"
+        },
+        {
+          "id": "bobby-witt-jr",
+          "name": "Bobby Witt Jr.",
+          "group": "United States",
+          "shopQuery": "Bobby Witt Jr. World Baseball Classic jersey"
+        },
+        {
+          "id": "fernando-tatis-jr",
+          "name": "Fernando Tatis Jr.",
+          "group": "Dominican Republic",
+          "shopQuery": "Fernando Tatis Jr. World Baseball Classic jersey"
+        },
+        {
+          "id": "ronald-acuna-jr",
+          "name": "Ronald Acuña Jr.",
+          "group": "Venezuela",
+          "shopQuery": "Ronald Acuña Jr. World Baseball Classic jersey"
+        },
+        {
+          "id": "bryce-harper",
+          "name": "Bryce Harper",
+          "group": "United States",
+          "shopQuery": "Bryce Harper World Baseball Classic jersey"
+        },
+        {
+          "id": "cal-raleigh",
+          "name": "Cal Raleigh",
+          "group": "United States",
+          "shopQuery": "Cal Raleigh World Baseball Classic jersey"
+        },
+        {
+          "id": "maikel-garcia",
+          "name": "Maikel Garcia",
+          "group": "Venezuela",
+          "shopQuery": "Maikel Garcia World Baseball Classic jersey"
+        }
+      ]
     }
   ]
 }

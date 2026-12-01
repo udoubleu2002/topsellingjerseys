@@ -20,8 +20,9 @@ describe("popular lists", () => {
     expect(o.href).toContain("fanatics.com");
     expect(o.href).toContain("Bukayo+Saka+Arsenal+jersey");
   });
-  it("does not resolve entries of hidden (empty) lists", () => {
-    expect(resolvePopularOffer("pop-premier-league--bukayo-saka")).toBeNull();
+  it("resolves listed players and rejects unknown ones", () => {
+    expect(resolvePopularOffer("pop-premier-league--bukayo-saka")?.label).toContain("Bukayo Saka");
+    expect(resolvePopularOffer("pop-premier-league--nobody")).toBeNull();
   });
 });
 
