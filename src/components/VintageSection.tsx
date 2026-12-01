@@ -1,18 +1,17 @@
 import { AffiliateNote } from "@/components/RankingHeader";
-import { ThrowbackCard, throwbackProducts, LegendCard } from "@/components/ShopBits";
+import { LegendCard } from "@/components/ShopBits";
 import { ShopButton } from "@/components/ShopButton";
 import { getCities } from "@/lib/cities";
 import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath } from "@/lib/affiliate";
 
 /** True when there is anything to show in the vintage section. */
 export function hasVintage() {
-  return !!partnerLink("vintage") || throwbackProducts().length > 0 || getLegends().length > 0;
+  return !!partnerLink("vintage") || getLegends().length > 0;
 }
 
 /** Legends, throwback listings and vintage collections. Lives on /popular-jerseys/throwback-jerseys/ (the "College & more" group). */
 export function VintageSection({ page = "vintage" }: { page?: string }) {
   const vintage = partnerLink("vintage");
-  const throwbacks = throwbackProducts();
   const all = getLegends();
   const legends = all.filter((l) => l.featured);
   const byCity = getCities()
@@ -21,7 +20,7 @@ export function VintageSection({ page = "vintage" }: { page?: string }) {
   const lidsThrowback = getPartnerLinks().filter((l) => l.group === "throwback").map(partnerOffer).filter((o) => !!o);
   return (
     <>
-        {(legends.length > 0 || vintage || throwbacks.length > 0 || lidsThrowback.length > 0) && (
+        {(legends.length > 0 || vintage || lidsThrowback.length > 0) && (
           <section className="wrap section" id="vintage" aria-labelledby="vt-h">
             <div className="sec-head">
               <p className="sec-k">Legends, old logos and retro colors</p>
@@ -51,11 +50,6 @@ export function VintageSection({ page = "vintage" }: { page?: string }) {
                   </div>
                 ))}
               </>
-            )}
-            {throwbacks.length > 0 && (
-              <ol className="shopcards" style={{ marginTop: 16 }}>
-                {throwbacks.map((p) => <ThrowbackCard key={p.id} product={p} page={page} placement="shop_throwback" />)}
-              </ol>
             )}
             {lidsThrowback.length > 0 && (
               <>
