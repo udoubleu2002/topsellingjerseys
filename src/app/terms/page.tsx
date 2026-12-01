@@ -12,7 +12,7 @@ export default function Terms() {
       <h2>Information only</h2>
       <p>Rankings and statistics are provided for information. We work to keep them accurate and sourced, but we do not guarantee they are complete or current.</p>
       <h2>Trademarks</h2>
-      <p>League, team and player names and logos are trademarks of their owners and are used only to identify them. {site.name} is not affiliated with, endorsed by or sponsored by the NFL, NBA, WNBA, MLB, NHL, MLS, any team or any player, or by Lids or any other retailer.</p>
+      <p>League, team and player names and logos are trademarks of their owners and are used only to identify them. {site.name} is not affiliated with, endorsed by or sponsored by the NFL, NBA, WNBA, MLB, NHL, MLS, any team or any player, or by Fanatics, Lids or any other retailer.</p>
       <h2>Purchases</h2>
       <p>Purchases happen on retailer sites under the retailer&apos;s terms. We are not responsible for products, prices, shipping or returns.</p>
       <h2>Affiliate links and ads</h2>

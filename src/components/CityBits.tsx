@@ -73,7 +73,7 @@ export function PlayerBanner({ row, league, cityName, page }: { row: Pick<CityRo
         league={league.id}
         playerId={row.player.id}
         className="pbanner"
-        label={`Shop ${row.player.name} jerseys at Lids`}
+        label={`Shop ${row.player.name} jerseys at ${offer.merchantName}`}
       >
         <span className="pbanner-bg" style={{ "--c1": c.primary, "--c2": c.accent } as React.CSSProperties} aria-hidden="true" />
         <span className="pbanner-img">
@@ -86,7 +86,7 @@ export function PlayerBanner({ row, league, cityName, page }: { row: Pick<CityRo
         </span>
         <span className="pbanner-cta">
           {price && <span className="pbanner-price">{price}</span>}
-          <span className="pbanner-btn">Shop at Lids</span>
+          <span className="pbanner-btn">Shop at {offer.merchantName}</span>
         </span>
       </OutLink>
     </div>
@@ -119,7 +119,7 @@ export function CityList({ rows, page, at, showLeague, start = 1 }: { rows: City
             <span className="crow-end">
               {price && <span className="crow-price">{price}</span>}
               {offer && (
-                <OutLink offer={offer} at={at} page={page} league={r.ranking.league} playerId={r.player.id} className="btn-shop btn-sm" label={`Shop ${r.player.name} jerseys at Lids`}>
+                <OutLink offer={offer} at={at} page={page} league={r.ranking.league} playerId={r.player.id} className="btn-shop btn-sm" label={`Shop ${r.player.name} jerseys at ${offer.merchantName}`}>
                   <span className="cta-text">Shop</span>
                 </OutLink>
               )}
@@ -207,8 +207,8 @@ export function CityPodium({ rows, page, at }: { rows: CityRow[]; page: string; 
               <span className="cpod-foot">
                 {price && <span className="cpod-price">{price}</span>}
                 {offer && (
-                  <OutLink offer={offer} at={at} page={page} league={r.ranking.league} playerId={r.player.id} className="cpod-shop" label={`Shop ${r.player.name} jerseys at Lids`}>
-                    Shop at Lids <span aria-hidden="true">→</span>
+                  <OutLink offer={offer} at={at} page={page} league={r.ranking.league} playerId={r.player.id} className="cpod-shop" label={`Shop ${r.player.name} jerseys at ${offer.merchantName}`}>
+                    Shop at {offer.merchantName} <span aria-hidden="true">→</span>
                   </OutLink>
                 )}
               </span>

@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMeta({ title: "Privacy Policy", descriptio
 
 export default function Privacy() {
   return (
-    <InfoPage title="Privacy Policy" path="/privacy/" lede="Last updated November 22, 2026.">
+    <InfoPage title="Privacy Policy" path="/privacy/" lede="Last updated December 1, 2026.">
       <h2>What we collect</h2>
       <p>With your consent, our analytics services record usage events such as which rankings are viewed and which shopping links are clicked. We never ask for payment details.</p>
       <p>Without cookies, we also count page views: the page, the site you came from, any campaign tags in the link, your rough location (country, state and city, worked out from your connection) and your type of device. Your IP address is used only to tell visitors apart within a single day and is not stored.</p>
@@ -21,7 +21,7 @@ export default function Privacy() {
       <h2>Cookies and local storage</h2>
       <p>We store your consent choice, an experiment assignment, your My Jerseys list and, if you log in, your account session in your browser&apos;s local storage. If analytics services are enabled, they may set their own cookies after you consent.</p>
       <h2>Retailer sites</h2>
-      <p>Shopping links take you to retailers whose own privacy policies apply. We use Impact&apos;s affiliate tracking tag, which may set cookies so a retailer can credit a purchase to this site. Affiliate networks may record that you arrived from this site.</p>
+      <p>Shopping links take you to retailers, mainly Fanatics and Lids, whose own privacy policies apply. We use Impact&apos;s affiliate tracking tag, which may set cookies so a retailer can credit a purchase to this site. The retailers and their affiliate networks, such as Impact and Sovrn Commerce, may record that you arrived from this site.</p>
       <h2>Advertising</h2>
       <p>
         We show ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to

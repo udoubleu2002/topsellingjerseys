@@ -87,7 +87,7 @@ export function ReportNotes({ ranking }: { ranking: Ranking }) {
 export function AffiliateNote() {
   return (
     <p className="disclosure">
-      Shopping links go to retailers, and we may earn a commission on qualifying purchases at no cost to you.{" "}
+      Shopping links go to retailers such as Fanatics and Lids, and we may earn a commission on qualifying purchases at no cost to you.{" "}
       <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.
     </p>
   );
