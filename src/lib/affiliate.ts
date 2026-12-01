@@ -14,7 +14,23 @@ export function getPartnerLinks(): PartnerLink[] {
   const f = path.join(process.cwd(), "data", "partner-links.json");
   return (partnerCache = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).links as PartnerLink[]) : []);
 }
-export const partnerLink = (id: string) => getPartnerLinks().find((l) => l.id === id);
+export const partnerLink = (id: string) => getPartnerLinks().find((l) => l.id === id) ?? legendLinks().find((l) => l.id === id);
+
+export type Legend = { slug: string; name: string; league: string; team: string; teamId: string; number: string; years: string };
+let legendCache: Legend[] | undefined;
+/** Past-era stars for the vintage section (data/legends.json). */
+export function getLegends(): Legend[] {
+  if (legendCache) return legendCache;
+  const f = path.join(process.cwd(), "data", "legends.json");
+  return (legendCache = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).legends as Legend[]) : []);
+}
+/** Each legend gets a jersey search at the primary shop (legend-<slug>) and at Lids (legend-<slug>-lids), through /out/link-<id>/. */
+function legendLinks(): PartnerLink[] {
+  return getLegends().flatMap((l) => [
+    { id: `legend-${l.slug}`, merchantId: "default", query: `${l.name} jersey`, label: `Shop ${l.name} jerseys` },
+    { id: `legend-${l.slug}-lids`, merchantId: "lids", query: `${l.name} jersey`, label: `${l.name} jerseys at Lids` },
+  ]);
+}
 
 export interface Offer {
   id: string;
@@ -148,7 +164,8 @@ export function storyOffer(s: Pick<Story, "slug" | "shopQuery" | "subject">, mer
 export function partnerOffer(l: PartnerLink): Offer | null {
   const id = `link-${l.id}`;
   if (l.merchantId && l.query) {
-    const merchant = getMerchant(l.merchantId);
+    // "default" follows the site's primary shop: Fanatics once its tracking is set, otherwise Lids.
+    const merchant = getMerchant(l.merchantId === "default" ? defaultMerchant() : l.merchantId);
     if (!merchant) return null;
     const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(l.query).replace(/%20/g, "+"));
     return { id, kind: "link", merchantId: merchant.id, merchantName: merchant.name, label: l.label, href: withAffiliate(raw, merchant.id) };

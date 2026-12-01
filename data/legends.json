@@ -1,0 +1,23 @@
+{
+  "_note": "Past-era stars shown in the Shop page's vintage section. Each card opens a jersey search at the primary shop (Fanatics once its tracking is set, else Lids) with Lids as the second link. team is the team as it was named then; teamId is only for colors. Keep to well-known facts: team, number and years with that team.",
+  "legends": [
+    { "slug": "michael-jordan", "name": "Michael Jordan", "league": "nba", "team": "Chicago Bulls", "teamId": "chicago-bulls", "number": "23", "years": "1984–1998" },
+    { "slug": "bo-jackson", "name": "Bo Jackson", "league": "nfl", "team": "Los Angeles Raiders", "teamId": "las-vegas-raiders", "number": "34", "years": "1987–1990" },
+    { "slug": "deion-sanders", "name": "Deion Sanders", "league": "nfl", "team": "Dallas Cowboys", "teamId": "dallas-cowboys", "number": "21", "years": "1995–1999" },
+    { "slug": "jerry-rice", "name": "Jerry Rice", "league": "nfl", "team": "San Francisco 49ers", "teamId": "san-francisco-49ers", "number": "80", "years": "1985–2000" },
+    { "slug": "joe-montana", "name": "Joe Montana", "league": "nfl", "team": "San Francisco 49ers", "teamId": "san-francisco-49ers", "number": "16", "years": "1979–1992" },
+    { "slug": "barry-sanders", "name": "Barry Sanders", "league": "nfl", "team": "Detroit Lions", "teamId": "detroit-lions", "number": "20", "years": "1989–1998" },
+    { "slug": "walter-payton", "name": "Walter Payton", "league": "nfl", "team": "Chicago Bears", "teamId": "chicago-bears", "number": "34", "years": "1975–1987" },
+    { "slug": "dan-marino", "name": "Dan Marino", "league": "nfl", "team": "Miami Dolphins", "teamId": "miami-dolphins", "number": "13", "years": "1983–1999" },
+    { "slug": "emmitt-smith", "name": "Emmitt Smith", "league": "nfl", "team": "Dallas Cowboys", "teamId": "dallas-cowboys", "number": "22", "years": "1990–2002" },
+    { "slug": "kobe-bryant", "name": "Kobe Bryant", "league": "nba", "team": "Los Angeles Lakers", "teamId": "los-angeles-lakers", "number": "8", "years": "1996–2006" },
+    { "slug": "allen-iverson", "name": "Allen Iverson", "league": "nba", "team": "Philadelphia 76ers", "teamId": "philadelphia-76ers", "number": "3", "years": "1996–2006" },
+    { "slug": "shaquille-oneal", "name": "Shaquille O'Neal", "league": "nba", "team": "Orlando Magic", "teamId": "orlando-magic", "number": "32", "years": "1992–1996" },
+    { "slug": "larry-bird", "name": "Larry Bird", "league": "nba", "team": "Boston Celtics", "teamId": "boston-celtics", "number": "33", "years": "1979–1992" },
+    { "slug": "magic-johnson", "name": "Magic Johnson", "league": "nba", "team": "Los Angeles Lakers", "teamId": "los-angeles-lakers", "number": "32", "years": "1979–1991" },
+    { "slug": "ken-griffey-jr", "name": "Ken Griffey Jr.", "league": "mlb", "team": "Seattle Mariners", "teamId": "seattle-mariners", "number": "24", "years": "1989–1999" },
+    { "slug": "derek-jeter", "name": "Derek Jeter", "league": "mlb", "team": "New York Yankees", "teamId": "new-york-yankees", "number": "2", "years": "1995–2014" },
+    { "slug": "wayne-gretzky", "name": "Wayne Gretzky", "league": "nhl", "team": "Edmonton Oilers", "teamId": "edmonton-oilers", "number": "99", "years": "1979–1988" },
+    { "slug": "mario-lemieux", "name": "Mario Lemieux", "league": "nhl", "team": "Pittsburgh Penguins", "teamId": "pittsburgh-penguins", "number": "66", "years": "1984–2006" }
+  ]
+}

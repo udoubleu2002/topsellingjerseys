@@ -4,13 +4,13 @@ import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { AffiliateNote } from "@/components/RankingHeader";
-import { ShopCard, TeamShopDirectory, ThrowbackCard, throwbackProducts } from "@/components/ShopBits";
+import { ShopCard, TeamShopDirectory, ThrowbackCard, throwbackProducts, LegendCard } from "@/components/ShopBits";
 import { DealsBar } from "@/components/Deals";
 import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { abs } from "@/lib/config";
-import { partnerLink, partnerOffer, getPartnerLinks, outPath } from "@/lib/affiliate";
+import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath } from "@/lib/affiliate";
 import { ShopButton } from "@/components/ShopButton";
 
 export const metadata: Metadata = pageMeta({
@@ -23,6 +23,7 @@ export default function ShopPage() {
   const leagues = getLeagues().map((league) => ({ league, ranking: getCurrentRanking(league.id) })).filter((x) => x.ranking);
   const vintage = partnerLink("vintage");
   const throwbacks = throwbackProducts();
+  const legends = getLegends();
   const lidsThrowback = getPartnerLinks().filter((l) => l.group === "throwback").map(partnerOffer).filter((o) => !!o);
   const crumbs = [{ name: "Home", href: "/" }, { name: "Shop", href: "/shop/" }];
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Shop the top selling jerseys", url: abs("/shop/") };
@@ -66,6 +67,14 @@ export default function ShopPage() {
               <h2 id="vt-h" className="sec-h">Vintage and throwback jerseys</h2>
             </div>
             <p style={{ maxWidth: 680 }}>A star&apos;s jersey can go out of date with one trade. A throwback never does: a legend&apos;s number, a logo the team retired, or the colors from a title run.</p>
+            {legends.length > 0 && (
+              <>
+                <h3 style={{ marginTop: 18 }}>Legends of the game</h3>
+                <ol className="shopcards" style={{ marginTop: 10 }}>
+                  {legends.map((l) => <LegendCard key={l.slug} legend={l} page="shop" placement="shop_legend" />)}
+                </ol>
+              </>
+            )}
             {throwbacks.length > 0 && (
               <ol className="shopcards" style={{ marginTop: 16 }}>
                 {throwbacks.map((p) => <ThrowbackCard key={p.id} product={p} page="shop" placement="shop_throwback" />)}

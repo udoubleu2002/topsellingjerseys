@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { League, Product, Ranking } from "@/lib/schema";
 import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
-import { teamOffer, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
+import { teamOffer, partnerLink, partnerOffer, type Legend, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
 import { productStyle, styleTags, productColor } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
 import { ShopButton, type TrackContext } from "./ShopButton";
@@ -181,6 +181,36 @@ export function ThrowbackCard({ product, page, placement }: { product: Product; 
         <span className="shopcard-ret">Sold by {offer.merchantName}</span>
       </span>
       <ShopButton offer={offer} variant="small" ctx={{ league: product.league, playerId: p.id, placement, page }}>Shop this jersey</ShopButton>
+    </li>
+  );
+}
+
+/** A past-era star: a jersey tile in the team's colors, then a search at the primary shop and a second link to Lids. */
+export function LegendCard({ legend, page, placement }: { legend: Legend; page: string; placement: string }) {
+  const main = partnerLink(`legend-${legend.slug}`);
+  const offer = main ? partnerOffer(main) : null;
+  if (!offer) return null;
+  const lidsLink = offer.merchantId === "lids" ? undefined : partnerLink(`legend-${legend.slug}-lids`);
+  const second = lidsLink ? partnerOffer(lidsLink) : null;
+  const team = getTeam(legend.teamId);
+  const league = getLeagues().find((l) => l.id === legend.league);
+  const c = team?.colors ?? { primary: "#dfe3e8", secondary: "#20252b", accent: "#9aa3ad" };
+  const ctx = { league: legend.league, playerId: "", placement, page };
+  return (
+    <li className="shopcard" style={{ "--tc": c.primary } as React.CSSProperties}>
+      <span className="shopcard-rank">Legend <small>{league?.name}</small></span>
+      <span className="shopcard-art">
+        <span className="jart is-tile" style={{ backgroundColor: c.primary, color: c.secondary, borderBottomColor: c.accent, width: "100%", aspectRatio: "1 / 1" }} role="img" aria-label={`${legend.name}, No. ${legend.number}`}>
+          <span>{legend.number}</span>
+        </span>
+      </span>
+      <span className="shopcard-body">
+        <span className="shopcard-name">{legend.name}</span>
+        <span className="shopcard-team">{legend.team} · No. {legend.number}</span>
+        <span className="shopcard-ret">{legend.years}</span>
+      </span>
+      <ShopButton offer={offer} variant="small" ctx={ctx}>{`See jerseys at ${offer.merchantName}`}</ShopButton>
+      {second && <AltShop offer={second} ctx={ctx} />}
     </li>
   );
 }
