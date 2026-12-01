@@ -45,7 +45,8 @@
       "number": "80",
       "years": "1985–2000",
       "city": "bay-area",
-      "featured": true
+      "featured": true,
+      "query": "Jerry Rice 49ers jersey"
     },
     {
       "slug": "joe-montana",
@@ -134,7 +135,8 @@
       "number": "32",
       "years": "1992–1996",
       "city": "orlando",
-      "featured": true
+      "featured": true,
+      "query": "Shaquille O'Neal Magic jersey"
     },
     {
       "slug": "larry-bird",
@@ -274,7 +276,8 @@
       "teamId": "chicago-bulls",
       "number": "33",
       "years": "1987–1998",
-      "city": "chicago"
+      "city": "chicago",
+      "query": "Scottie Pippen Bulls jersey"
     },
     {
       "slug": "ryne-sandberg",
@@ -536,7 +539,8 @@
       "teamId": "houston-astros",
       "number": "34",
       "years": "1980–1988",
-      "city": "houston"
+      "city": "houston",
+      "query": "Nolan Ryan Astros jersey"
     },
     {
       "slug": "craig-biggio",
@@ -810,7 +814,8 @@
       "teamId": "phoenix-suns",
       "number": "34",
       "years": "1992–1996",
-      "city": "phoenix"
+      "city": "phoenix",
+      "query": "Charles Barkley Suns jersey"
     },
     {
       "slug": "kevin-johnson",
@@ -984,7 +989,8 @@
       "teamId": "montreal-canadiens",
       "number": "33",
       "years": "1985–1995",
-      "city": "montreal"
+      "city": "montreal",
+      "query": "Patrick Roy Canadiens jersey"
     },
     {
       "slug": "guy-lafleur",
@@ -1144,7 +1150,8 @@
       "teamId": "las-vegas-raiders",
       "number": "32",
       "years": "1982–1992",
-      "city": "las-vegas"
+      "city": "las-vegas",
+      "query": "Marcus Allen Raiders jersey"
     },
     {
       "slug": "tim-brown",
@@ -1275,7 +1282,8 @@
       "teamId": "milwaukee-bucks",
       "number": "34",
       "years": "1996–2003",
-      "city": "milwaukee"
+      "city": "milwaukee",
+      "query": "Ray Allen Bucks jersey"
     },
     {
       "slug": "sidney-moncrief",
@@ -1538,7 +1546,8 @@
       "teamId": "portland-trail-blazers",
       "number": "22",
       "years": "1983–1995",
-      "city": "portland"
+      "city": "portland",
+      "query": "Clyde Drexler Blazers jersey"
     },
     {
       "slug": "bill-walton",
@@ -1839,6 +1848,2027 @@
       "teamId": "san-antonio-spurs",
       "number": "9",
       "years": "2001–2018",
+      "city": "san-antonio"
+    },
+    {
+      "slug": "joe-namath",
+      "name": "Joe Namath",
+      "league": "nfl",
+      "team": "New York Jets",
+      "teamId": "new-york-jets",
+      "number": "12",
+      "years": "1965–1976",
+      "city": "new-york"
+    },
+    {
+      "slug": "mariano-rivera",
+      "name": "Mariano Rivera",
+      "league": "mlb",
+      "team": "New York Yankees",
+      "teamId": "new-york-yankees",
+      "number": "42",
+      "years": "1995–2013",
+      "city": "new-york"
+    },
+    {
+      "slug": "mike-piazza",
+      "name": "Mike Piazza",
+      "league": "mlb",
+      "team": "New York Mets",
+      "teamId": "new-york-mets",
+      "number": "31",
+      "years": "1998–2005",
+      "city": "new-york"
+    },
+    {
+      "slug": "darryl-strawberry",
+      "name": "Darryl Strawberry",
+      "league": "mlb",
+      "team": "New York Mets",
+      "teamId": "new-york-mets",
+      "number": "18",
+      "years": "1983–1990",
+      "city": "new-york"
+    },
+    {
+      "slug": "martin-brodeur",
+      "name": "Martin Brodeur",
+      "league": "nhl",
+      "team": "New Jersey Devils",
+      "teamId": "new-jersey-devils",
+      "number": "30",
+      "years": "1991–2014",
+      "city": "new-york"
+    },
+    {
+      "slug": "shaquille-oneal-lakers",
+      "name": "Shaquille O'Neal",
+      "league": "nba",
+      "team": "Los Angeles Lakers",
+      "teamId": "los-angeles-lakers",
+      "number": "34",
+      "years": "1996–2004",
+      "city": "los-angeles",
+      "query": "Shaquille O'Neal Lakers jersey"
+    },
+    {
+      "slug": "kareem-abdul-jabbar",
+      "name": "Kareem Abdul-Jabbar",
+      "league": "nba",
+      "team": "Los Angeles Lakers",
+      "teamId": "los-angeles-lakers",
+      "number": "33",
+      "years": "1975–1989",
+      "city": "los-angeles",
+      "query": "Kareem Abdul-Jabbar Lakers jersey"
+    },
+    {
+      "slug": "fernando-valenzuela",
+      "name": "Fernando Valenzuela",
+      "league": "mlb",
+      "team": "Los Angeles Dodgers",
+      "teamId": "los-angeles-dodgers",
+      "number": "34",
+      "years": "1980–1990",
+      "city": "los-angeles"
+    },
+    {
+      "slug": "luc-robitaille",
+      "name": "Luc Robitaille",
+      "league": "nhl",
+      "team": "Los Angeles Kings",
+      "teamId": "los-angeles-kings",
+      "number": "20",
+      "years": "1986–1994",
+      "city": "los-angeles"
+    },
+    {
+      "slug": "kirk-gibson",
+      "name": "Kirk Gibson",
+      "league": "mlb",
+      "team": "Los Angeles Dodgers",
+      "teamId": "los-angeles-dodgers",
+      "number": "23",
+      "years": "1988–1990",
+      "city": "los-angeles"
+    },
+    {
+      "slug": "dennis-rodman",
+      "name": "Dennis Rodman",
+      "league": "nba",
+      "team": "Chicago Bulls",
+      "teamId": "chicago-bulls",
+      "number": "91",
+      "years": "1995–1998",
+      "city": "chicago",
+      "query": "Dennis Rodman Bulls jersey"
+    },
+    {
+      "slug": "sammy-sosa",
+      "name": "Sammy Sosa",
+      "league": "mlb",
+      "team": "Chicago Cubs",
+      "teamId": "chicago-cubs",
+      "number": "21",
+      "years": "1992–2004",
+      "city": "chicago"
+    },
+    {
+      "slug": "mike-singletary",
+      "name": "Mike Singletary",
+      "league": "nfl",
+      "team": "Chicago Bears",
+      "teamId": "chicago-bears",
+      "number": "50",
+      "years": "1981–1992",
+      "city": "chicago"
+    },
+    {
+      "slug": "jim-mcmahon",
+      "name": "Jim McMahon",
+      "league": "nfl",
+      "team": "Chicago Bears",
+      "teamId": "chicago-bears",
+      "number": "9",
+      "years": "1982–1988",
+      "city": "chicago"
+    },
+    {
+      "slug": "chris-chelios",
+      "name": "Chris Chelios",
+      "league": "nhl",
+      "team": "Chicago Blackhawks",
+      "teamId": "chicago-blackhawks",
+      "number": "7",
+      "years": "1990–1999",
+      "city": "chicago",
+      "query": "Chris Chelios Blackhawks jersey"
+    },
+    {
+      "slug": "nolan-ryan-rangers",
+      "name": "Nolan Ryan",
+      "league": "mlb",
+      "team": "Texas Rangers",
+      "teamId": "texas-rangers",
+      "number": "34",
+      "years": "1989–1993",
+      "city": "dallas",
+      "query": "Nolan Ryan Rangers jersey"
+    },
+    {
+      "slug": "ivan-rodriguez",
+      "name": "Ivan Rodriguez",
+      "league": "mlb",
+      "team": "Texas Rangers",
+      "teamId": "texas-rangers",
+      "number": "7",
+      "years": "1991–2002",
+      "city": "dallas"
+    },
+    {
+      "slug": "mike-modano",
+      "name": "Mike Modano",
+      "league": "nhl",
+      "team": "Dallas Stars",
+      "teamId": "dallas-stars",
+      "number": "9",
+      "years": "1993–2010",
+      "city": "dallas"
+    },
+    {
+      "slug": "tony-dorsett",
+      "name": "Tony Dorsett",
+      "league": "nfl",
+      "team": "Dallas Cowboys",
+      "teamId": "dallas-cowboys",
+      "number": "33",
+      "years": "1977–1987",
+      "city": "dallas"
+    },
+    {
+      "slug": "roger-staubach",
+      "name": "Roger Staubach",
+      "league": "nfl",
+      "team": "Dallas Cowboys",
+      "teamId": "dallas-cowboys",
+      "number": "12",
+      "years": "1969–1979",
+      "city": "dallas"
+    },
+    {
+      "slug": "charles-barkley-76ers",
+      "name": "Charles Barkley",
+      "league": "nba",
+      "team": "Philadelphia 76ers",
+      "teamId": "philadelphia-76ers",
+      "number": "34",
+      "years": "1984–1992",
+      "city": "philadelphia",
+      "query": "Charles Barkley 76ers jersey"
+    },
+    {
+      "slug": "moses-malone",
+      "name": "Moses Malone",
+      "league": "nba",
+      "team": "Philadelphia 76ers",
+      "teamId": "philadelphia-76ers",
+      "number": "2",
+      "years": "1982–1986",
+      "city": "philadelphia"
+    },
+    {
+      "slug": "eric-lindros",
+      "name": "Eric Lindros",
+      "league": "nhl",
+      "team": "Philadelphia Flyers",
+      "teamId": "philadelphia-flyers",
+      "number": "88",
+      "years": "1992–2000",
+      "city": "philadelphia"
+    },
+    {
+      "slug": "brian-dawkins",
+      "name": "Brian Dawkins",
+      "league": "nfl",
+      "team": "Philadelphia Eagles",
+      "teamId": "philadelphia-eagles",
+      "number": "20",
+      "years": "1996–2008",
+      "city": "philadelphia"
+    },
+    {
+      "slug": "donovan-mcnabb",
+      "name": "Donovan McNabb",
+      "league": "nfl",
+      "team": "Philadelphia Eagles",
+      "teamId": "philadelphia-eagles",
+      "number": "5",
+      "years": "1999–2009",
+      "city": "philadelphia"
+    },
+    {
+      "slug": "david-ortiz",
+      "name": "David Ortiz",
+      "league": "mlb",
+      "team": "Boston Red Sox",
+      "teamId": "boston-red-sox",
+      "number": "34",
+      "years": "2003–2016",
+      "city": "boston"
+    },
+    {
+      "slug": "carl-yastrzemski",
+      "name": "Carl Yastrzemski",
+      "league": "mlb",
+      "team": "Boston Red Sox",
+      "teamId": "boston-red-sox",
+      "number": "8",
+      "years": "1961–1983",
+      "city": "boston"
+    },
+    {
+      "slug": "cam-neely",
+      "name": "Cam Neely",
+      "league": "nhl",
+      "team": "Boston Bruins",
+      "teamId": "boston-bruins",
+      "number": "8",
+      "years": "1986–1996",
+      "city": "boston"
+    },
+    {
+      "slug": "robert-parish",
+      "name": "Robert Parish",
+      "league": "nba",
+      "team": "Boston Celtics",
+      "teamId": "boston-celtics",
+      "number": "00",
+      "years": "1980–1994",
+      "city": "boston"
+    },
+    {
+      "slug": "paul-pierce",
+      "name": "Paul Pierce",
+      "league": "nba",
+      "team": "Boston Celtics",
+      "teamId": "boston-celtics",
+      "number": "34",
+      "years": "1998–2013",
+      "city": "boston"
+    },
+    {
+      "slug": "bobby-orr",
+      "name": "Bobby Orr",
+      "league": "nhl",
+      "team": "Boston Bruins",
+      "teamId": "boston-bruins",
+      "number": "4",
+      "years": "1966–1976",
+      "city": "boston"
+    },
+    {
+      "slug": "ronnie-lott",
+      "name": "Ronnie Lott",
+      "league": "nfl",
+      "team": "San Francisco 49ers",
+      "teamId": "san-francisco-49ers",
+      "number": "42",
+      "years": "1981–1990",
+      "city": "bay-area"
+    },
+    {
+      "slug": "will-clark",
+      "name": "Will Clark",
+      "league": "mlb",
+      "team": "San Francisco Giants",
+      "teamId": "san-francisco-giants",
+      "number": "22",
+      "years": "1986–1993",
+      "city": "bay-area"
+    },
+    {
+      "slug": "tim-hardaway",
+      "name": "Tim Hardaway",
+      "league": "nba",
+      "team": "Golden State Warriors",
+      "teamId": "golden-state-warriors",
+      "number": "10",
+      "years": "1989–1996",
+      "city": "bay-area",
+      "query": "Tim Hardaway Warriors jersey"
+    },
+    {
+      "slug": "latrell-sprewell",
+      "name": "Latrell Sprewell",
+      "league": "nba",
+      "team": "Golden State Warriors",
+      "teamId": "golden-state-warriors",
+      "number": "15",
+      "years": "1993–1997",
+      "city": "bay-area"
+    },
+    {
+      "slug": "terrell-owens",
+      "name": "Terrell Owens",
+      "league": "nfl",
+      "team": "San Francisco 49ers",
+      "teamId": "san-francisco-49ers",
+      "number": "81",
+      "years": "1996–2003",
+      "city": "bay-area"
+    },
+    {
+      "slug": "sean-taylor",
+      "name": "Sean Taylor",
+      "league": "nfl",
+      "team": "Washington",
+      "teamId": "washington-commanders",
+      "number": "21",
+      "years": "2004–2007",
+      "city": "washington-dc"
+    },
+    {
+      "slug": "clinton-portis",
+      "name": "Clinton Portis",
+      "league": "nfl",
+      "team": "Washington",
+      "teamId": "washington-commanders",
+      "number": "26",
+      "years": "2004–2010",
+      "city": "washington-dc"
+    },
+    {
+      "slug": "doug-williams",
+      "name": "Doug Williams",
+      "league": "nfl",
+      "team": "Washington",
+      "teamId": "washington-commanders",
+      "number": "17",
+      "years": "1986–1989",
+      "city": "washington-dc"
+    },
+    {
+      "slug": "gilbert-arenas",
+      "name": "Gilbert Arenas",
+      "league": "nba",
+      "team": "Washington Wizards",
+      "teamId": "washington-wizards",
+      "number": "0",
+      "years": "2003–2010",
+      "city": "washington-dc"
+    },
+    {
+      "slug": "peter-bondra",
+      "name": "Peter Bondra",
+      "league": "nhl",
+      "team": "Washington Capitals",
+      "teamId": "washington-capitals",
+      "number": "12",
+      "years": "1990–2004",
+      "city": "washington-dc"
+    },
+    {
+      "slug": "damon-stoudamire",
+      "name": "Damon Stoudamire",
+      "league": "nba",
+      "team": "Toronto Raptors",
+      "teamId": "toronto-raptors",
+      "number": "20",
+      "years": "1995–1998",
+      "city": "toronto"
+    },
+    {
+      "slug": "wendel-clark",
+      "name": "Wendel Clark",
+      "league": "nhl",
+      "team": "Toronto Maple Leafs",
+      "teamId": "toronto-maple-leafs",
+      "number": "17",
+      "years": "1985–1994",
+      "city": "toronto"
+    },
+    {
+      "slug": "dave-stieb",
+      "name": "Dave Stieb",
+      "league": "mlb",
+      "team": "Toronto Blue Jays",
+      "teamId": "toronto-blue-jays",
+      "number": "37",
+      "years": "1979–1992",
+      "city": "toronto"
+    },
+    {
+      "slug": "carlos-delgado",
+      "name": "Carlos Delgado",
+      "league": "mlb",
+      "team": "Toronto Blue Jays",
+      "teamId": "toronto-blue-jays",
+      "number": "25",
+      "years": "1993–2004",
+      "city": "toronto"
+    },
+    {
+      "slug": "chris-bosh",
+      "name": "Chris Bosh",
+      "league": "nba",
+      "team": "Toronto Raptors",
+      "teamId": "toronto-raptors",
+      "number": "4",
+      "years": "2003–2010",
+      "city": "toronto"
+    },
+    {
+      "slug": "clyde-drexler-rockets",
+      "name": "Clyde Drexler",
+      "league": "nba",
+      "team": "Houston Rockets",
+      "teamId": "houston-rockets",
+      "number": "22",
+      "years": "1995–1998",
+      "city": "houston",
+      "query": "Clyde Drexler Rockets jersey"
+    },
+    {
+      "slug": "yao-ming",
+      "name": "Yao Ming",
+      "league": "nba",
+      "team": "Houston Rockets",
+      "teamId": "houston-rockets",
+      "number": "11",
+      "years": "2002–2011",
+      "city": "houston"
+    },
+    {
+      "slug": "warren-moon",
+      "name": "Warren Moon",
+      "league": "nfl",
+      "team": "Houston Oilers",
+      "teamId": "tennessee-titans",
+      "number": "1",
+      "years": "1984–1993",
+      "city": "houston"
+    },
+    {
+      "slug": "earl-campbell",
+      "name": "Earl Campbell",
+      "league": "nfl",
+      "team": "Houston Oilers",
+      "teamId": "tennessee-titans",
+      "number": "34",
+      "years": "1978–1984",
+      "city": "houston"
+    },
+    {
+      "slug": "andre-johnson",
+      "name": "Andre Johnson",
+      "league": "nfl",
+      "team": "Houston Texans",
+      "teamId": "houston-texans",
+      "number": "80",
+      "years": "2003–2014",
+      "city": "houston"
+    },
+    {
+      "slug": "hank-aaron",
+      "name": "Hank Aaron",
+      "league": "mlb",
+      "team": "Atlanta Braves",
+      "teamId": "atlanta-braves",
+      "number": "44",
+      "years": "1954–1974",
+      "city": "atlanta"
+    },
+    {
+      "slug": "tom-glavine",
+      "name": "Tom Glavine",
+      "league": "mlb",
+      "team": "Atlanta Braves",
+      "teamId": "atlanta-braves",
+      "number": "47",
+      "years": "1987–2002",
+      "city": "atlanta"
+    },
+    {
+      "slug": "john-smoltz",
+      "name": "John Smoltz",
+      "league": "mlb",
+      "team": "Atlanta Braves",
+      "teamId": "atlanta-braves",
+      "number": "29",
+      "years": "1988–2008",
+      "city": "atlanta"
+    },
+    {
+      "slug": "andruw-jones",
+      "name": "Andruw Jones",
+      "league": "mlb",
+      "team": "Atlanta Braves",
+      "teamId": "atlanta-braves",
+      "number": "25",
+      "years": "1996–2007",
+      "city": "atlanta"
+    },
+    {
+      "slug": "steve-bartkowski",
+      "name": "Steve Bartkowski",
+      "league": "nfl",
+      "team": "Atlanta Falcons",
+      "teamId": "atlanta-falcons",
+      "number": "10",
+      "years": "1975–1985",
+      "city": "atlanta"
+    },
+    {
+      "slug": "zach-thomas",
+      "name": "Zach Thomas",
+      "league": "nfl",
+      "team": "Miami Dolphins",
+      "teamId": "miami-dolphins",
+      "number": "54",
+      "years": "1996–2007",
+      "city": "miami"
+    },
+    {
+      "slug": "jason-taylor",
+      "name": "Jason Taylor",
+      "league": "nfl",
+      "team": "Miami Dolphins",
+      "teamId": "miami-dolphins",
+      "number": "99",
+      "years": "1997–2007",
+      "city": "miami"
+    },
+    {
+      "slug": "mark-duper",
+      "name": "Mark Duper",
+      "league": "nfl",
+      "team": "Miami Dolphins",
+      "teamId": "miami-dolphins",
+      "number": "85",
+      "years": "1982–1992",
+      "city": "miami"
+    },
+    {
+      "slug": "mark-clayton",
+      "name": "Mark Clayton",
+      "league": "nfl",
+      "team": "Miami Dolphins",
+      "teamId": "miami-dolphins",
+      "number": "83",
+      "years": "1983–1992",
+      "city": "miami"
+    },
+    {
+      "slug": "tim-hardaway-heat",
+      "name": "Tim Hardaway",
+      "league": "nba",
+      "team": "Miami Heat",
+      "teamId": "miami-heat",
+      "number": "10",
+      "years": "1996–2001",
+      "city": "miami",
+      "query": "Tim Hardaway Heat jersey"
+    },
+    {
+      "slug": "walter-jones",
+      "name": "Walter Jones",
+      "league": "nfl",
+      "team": "Seattle Seahawks",
+      "teamId": "seattle-seahawks",
+      "number": "71",
+      "years": "1997–2008",
+      "city": "seattle"
+    },
+    {
+      "slug": "shaun-alexander",
+      "name": "Shaun Alexander",
+      "league": "nfl",
+      "team": "Seattle Seahawks",
+      "teamId": "seattle-seahawks",
+      "number": "37",
+      "years": "2000–2007",
+      "city": "seattle"
+    },
+    {
+      "slug": "cortez-kennedy",
+      "name": "Cortez Kennedy",
+      "league": "nfl",
+      "team": "Seattle Seahawks",
+      "teamId": "seattle-seahawks",
+      "number": "96",
+      "years": "1990–2000",
+      "city": "seattle"
+    },
+    {
+      "slug": "jay-buhner",
+      "name": "Jay Buhner",
+      "league": "mlb",
+      "team": "Seattle Mariners",
+      "teamId": "seattle-mariners",
+      "number": "19",
+      "years": "1988–2001",
+      "city": "seattle"
+    },
+    {
+      "slug": "alex-rodriguez",
+      "name": "Alex Rodriguez",
+      "league": "mlb",
+      "team": "Seattle Mariners",
+      "teamId": "seattle-mariners",
+      "number": "3",
+      "years": "1994–2000",
+      "city": "seattle"
+    },
+    {
+      "slug": "joe-dumars",
+      "name": "Joe Dumars",
+      "league": "nba",
+      "team": "Detroit Pistons",
+      "teamId": "detroit-pistons",
+      "number": "4",
+      "years": "1985–1999",
+      "city": "detroit"
+    },
+    {
+      "slug": "dennis-rodman-pistons",
+      "name": "Dennis Rodman",
+      "league": "nba",
+      "team": "Detroit Pistons",
+      "teamId": "detroit-pistons",
+      "number": "10",
+      "years": "1986–1993",
+      "city": "detroit",
+      "query": "Dennis Rodman Pistons jersey"
+    },
+    {
+      "slug": "bill-laimbeer",
+      "name": "Bill Laimbeer",
+      "league": "nba",
+      "team": "Detroit Pistons",
+      "teamId": "detroit-pistons",
+      "number": "40",
+      "years": "1982–1993",
+      "city": "detroit"
+    },
+    {
+      "slug": "nicklas-lidstrom",
+      "name": "Nicklas Lidstrom",
+      "league": "nhl",
+      "team": "Detroit Red Wings",
+      "teamId": "detroit-red-wings",
+      "number": "5",
+      "years": "1991–2012",
+      "city": "detroit"
+    },
+    {
+      "slug": "sergei-fedorov",
+      "name": "Sergei Fedorov",
+      "league": "nhl",
+      "team": "Detroit Red Wings",
+      "teamId": "detroit-red-wings",
+      "number": "91",
+      "years": "1990–2003",
+      "city": "detroit"
+    },
+    {
+      "slug": "lou-whitaker",
+      "name": "Lou Whitaker",
+      "league": "mlb",
+      "team": "Detroit Tigers",
+      "teamId": "detroit-tigers",
+      "number": "1",
+      "years": "1977–1995",
+      "city": "detroit"
+    },
+    {
+      "slug": "kent-hrbek",
+      "name": "Kent Hrbek",
+      "league": "mlb",
+      "team": "Minnesota Twins",
+      "teamId": "minnesota-twins",
+      "number": "14",
+      "years": "1981–1994",
+      "city": "minneapolis"
+    },
+    {
+      "slug": "joe-mauer",
+      "name": "Joe Mauer",
+      "league": "mlb",
+      "team": "Minnesota Twins",
+      "teamId": "minnesota-twins",
+      "number": "7",
+      "years": "2004–2018",
+      "city": "minneapolis"
+    },
+    {
+      "slug": "adrian-peterson",
+      "name": "Adrian Peterson",
+      "league": "nfl",
+      "team": "Minnesota Vikings",
+      "teamId": "minnesota-vikings",
+      "number": "28",
+      "years": "2007–2016",
+      "city": "minneapolis"
+    },
+    {
+      "slug": "fran-tarkenton",
+      "name": "Fran Tarkenton",
+      "league": "nfl",
+      "team": "Minnesota Vikings",
+      "teamId": "minnesota-vikings",
+      "number": "10",
+      "years": "1961–1978",
+      "city": "minneapolis"
+    },
+    {
+      "slug": "daunte-culpepper",
+      "name": "Daunte Culpepper",
+      "league": "nfl",
+      "team": "Minnesota Vikings",
+      "teamId": "minnesota-vikings",
+      "number": "11",
+      "years": "1999–2005",
+      "city": "minneapolis"
+    },
+    {
+      "slug": "peter-forsberg",
+      "name": "Peter Forsberg",
+      "league": "nhl",
+      "team": "Colorado Avalanche",
+      "teamId": "colorado-avalanche",
+      "number": "21",
+      "years": "1995–2004",
+      "city": "denver"
+    },
+    {
+      "slug": "patrick-roy-avalanche",
+      "name": "Patrick Roy",
+      "league": "nhl",
+      "team": "Colorado Avalanche",
+      "teamId": "colorado-avalanche",
+      "number": "33",
+      "years": "1995–2003",
+      "city": "denver",
+      "query": "Patrick Roy Avalanche jersey"
+    },
+    {
+      "slug": "carmelo-anthony",
+      "name": "Carmelo Anthony",
+      "league": "nba",
+      "team": "Denver Nuggets",
+      "teamId": "denver-nuggets",
+      "number": "15",
+      "years": "2003–2011",
+      "city": "denver"
+    },
+    {
+      "slug": "alex-english",
+      "name": "Alex English",
+      "league": "nba",
+      "team": "Denver Nuggets",
+      "teamId": "denver-nuggets",
+      "number": "2",
+      "years": "1980–1990",
+      "city": "denver"
+    },
+    {
+      "slug": "todd-helton",
+      "name": "Todd Helton",
+      "league": "mlb",
+      "team": "Colorado Rockies",
+      "teamId": "colorado-rockies",
+      "number": "17",
+      "years": "1997–2013",
+      "city": "denver"
+    },
+    {
+      "slug": "steve-nash",
+      "name": "Steve Nash",
+      "league": "nba",
+      "team": "Phoenix Suns",
+      "teamId": "phoenix-suns",
+      "number": "13",
+      "years": "2004–2012",
+      "city": "phoenix"
+    },
+    {
+      "slug": "amare-stoudemire",
+      "name": "Amar'e Stoudemire",
+      "league": "nba",
+      "team": "Phoenix Suns",
+      "teamId": "phoenix-suns",
+      "number": "32",
+      "years": "2002–2010",
+      "city": "phoenix"
+    },
+    {
+      "slug": "larry-fitzgerald",
+      "name": "Larry Fitzgerald",
+      "league": "nfl",
+      "team": "Arizona Cardinals",
+      "teamId": "arizona-cardinals",
+      "number": "11",
+      "years": "2004–2020",
+      "city": "phoenix"
+    },
+    {
+      "slug": "pat-tillman",
+      "name": "Pat Tillman",
+      "league": "nfl",
+      "team": "Arizona Cardinals",
+      "teamId": "arizona-cardinals",
+      "number": "40",
+      "years": "1998–2001",
+      "city": "phoenix"
+    },
+    {
+      "slug": "curt-schilling",
+      "name": "Curt Schilling",
+      "league": "mlb",
+      "team": "Arizona Diamondbacks",
+      "teamId": "arizona-diamondbacks",
+      "number": "38",
+      "years": "2000–2003",
+      "city": "phoenix"
+    },
+    {
+      "slug": "martin-st-louis",
+      "name": "Martin St. Louis",
+      "league": "nhl",
+      "team": "Tampa Bay Lightning",
+      "teamId": "tampa-bay-lightning",
+      "number": "26",
+      "years": "2000–2014",
+      "city": "tampa-bay"
+    },
+    {
+      "slug": "john-lynch",
+      "name": "John Lynch",
+      "league": "nfl",
+      "team": "Tampa Bay Buccaneers",
+      "teamId": "tampa-bay-buccaneers",
+      "number": "47",
+      "years": "1993–2003",
+      "city": "tampa-bay"
+    },
+    {
+      "slug": "ronde-barber",
+      "name": "Ronde Barber",
+      "league": "nfl",
+      "team": "Tampa Bay Buccaneers",
+      "teamId": "tampa-bay-buccaneers",
+      "number": "20",
+      "years": "1997–2012",
+      "city": "tampa-bay"
+    },
+    {
+      "slug": "evan-longoria",
+      "name": "Evan Longoria",
+      "league": "mlb",
+      "team": "Tampa Bay Rays",
+      "teamId": "tampa-bay-rays",
+      "number": "3",
+      "years": "2008–2017",
+      "city": "tampa-bay"
+    },
+    {
+      "slug": "roberto-clemente",
+      "name": "Roberto Clemente",
+      "league": "mlb",
+      "team": "Pittsburgh Pirates",
+      "teamId": "pittsburgh-pirates",
+      "number": "21",
+      "years": "1955–1972",
+      "city": "pittsburgh"
+    },
+    {
+      "slug": "terry-bradshaw",
+      "name": "Terry Bradshaw",
+      "league": "nfl",
+      "team": "Pittsburgh Steelers",
+      "teamId": "pittsburgh-steelers",
+      "number": "12",
+      "years": "1970–1983",
+      "city": "pittsburgh"
+    },
+    {
+      "slug": "hines-ward",
+      "name": "Hines Ward",
+      "league": "nfl",
+      "team": "Pittsburgh Steelers",
+      "teamId": "pittsburgh-steelers",
+      "number": "86",
+      "years": "1998–2011",
+      "city": "pittsburgh"
+    },
+    {
+      "slug": "troy-polamalu",
+      "name": "Troy Polamalu",
+      "league": "nfl",
+      "team": "Pittsburgh Steelers",
+      "teamId": "pittsburgh-steelers",
+      "number": "43",
+      "years": "2003–2014",
+      "city": "pittsburgh"
+    },
+    {
+      "slug": "ron-francis",
+      "name": "Ron Francis",
+      "league": "nhl",
+      "team": "Pittsburgh Penguins",
+      "teamId": "pittsburgh-penguins",
+      "number": "10",
+      "years": "1991–1998",
+      "city": "pittsburgh"
+    },
+    {
+      "slug": "marcus-allen-chiefs",
+      "name": "Marcus Allen",
+      "league": "nfl",
+      "team": "Kansas City Chiefs",
+      "teamId": "kansas-city-chiefs",
+      "number": "32",
+      "years": "1993–1997",
+      "city": "kansas-city",
+      "query": "Marcus Allen Chiefs jersey"
+    },
+    {
+      "slug": "christian-okoye",
+      "name": "Christian Okoye",
+      "league": "nfl",
+      "team": "Kansas City Chiefs",
+      "teamId": "kansas-city-chiefs",
+      "number": "35",
+      "years": "1987–1992",
+      "city": "kansas-city"
+    },
+    {
+      "slug": "len-dawson",
+      "name": "Len Dawson",
+      "league": "nfl",
+      "team": "Kansas City Chiefs",
+      "teamId": "kansas-city-chiefs",
+      "number": "16",
+      "years": "1962–1975",
+      "city": "kansas-city"
+    },
+    {
+      "slug": "frank-white",
+      "name": "Frank White",
+      "league": "mlb",
+      "team": "Kansas City Royals",
+      "teamId": "kansas-city-royals",
+      "number": "20",
+      "years": "1973–1990",
+      "city": "kansas-city"
+    },
+    {
+      "slug": "bret-saberhagen",
+      "name": "Bret Saberhagen",
+      "league": "mlb",
+      "team": "Kansas City Royals",
+      "teamId": "kansas-city-royals",
+      "number": "31",
+      "years": "1984–1991",
+      "city": "kansas-city"
+    },
+    {
+      "slug": "jean-beliveau",
+      "name": "Jean Beliveau",
+      "league": "nhl",
+      "team": "Montreal Canadiens",
+      "teamId": "montreal-canadiens",
+      "number": "4",
+      "years": "1953–1971",
+      "city": "montreal"
+    },
+    {
+      "slug": "maurice-richard",
+      "name": "Maurice Richard",
+      "league": "nhl",
+      "team": "Montreal Canadiens",
+      "teamId": "montreal-canadiens",
+      "number": "9",
+      "years": "1942–1960",
+      "city": "montreal"
+    },
+    {
+      "slug": "ken-dryden",
+      "name": "Ken Dryden",
+      "league": "nhl",
+      "team": "Montreal Canadiens",
+      "teamId": "montreal-canadiens",
+      "number": "29",
+      "years": "1971–1979",
+      "city": "montreal"
+    },
+    {
+      "slug": "larry-robinson",
+      "name": "Larry Robinson",
+      "league": "nhl",
+      "team": "Montreal Canadiens",
+      "teamId": "montreal-canadiens",
+      "number": "19",
+      "years": "1972–1989",
+      "city": "montreal"
+    },
+    {
+      "slug": "chris-chelios-canadiens",
+      "name": "Chris Chelios",
+      "league": "nhl",
+      "team": "Montreal Canadiens",
+      "teamId": "montreal-canadiens",
+      "number": "24",
+      "years": "1984–1990",
+      "city": "montreal",
+      "query": "Chris Chelios Canadiens jersey"
+    },
+    {
+      "slug": "stan-musial",
+      "name": "Stan Musial",
+      "league": "mlb",
+      "team": "St. Louis Cardinals",
+      "teamId": "st-louis-cardinals",
+      "number": "6",
+      "years": "1941–1963",
+      "city": "st-louis"
+    },
+    {
+      "slug": "bob-gibson",
+      "name": "Bob Gibson",
+      "league": "mlb",
+      "team": "St. Louis Cardinals",
+      "teamId": "st-louis-cardinals",
+      "number": "45",
+      "years": "1959–1975",
+      "city": "st-louis"
+    },
+    {
+      "slug": "lou-brock",
+      "name": "Lou Brock",
+      "league": "mlb",
+      "team": "St. Louis Cardinals",
+      "teamId": "st-louis-cardinals",
+      "number": "20",
+      "years": "1964–1979",
+      "city": "st-louis"
+    },
+    {
+      "slug": "al-macinnis",
+      "name": "Al MacInnis",
+      "league": "nhl",
+      "team": "St. Louis Blues",
+      "teamId": "st-louis-blues",
+      "number": "2",
+      "years": "1994–2004",
+      "city": "st-louis"
+    },
+    {
+      "slug": "chris-pronger",
+      "name": "Chris Pronger",
+      "league": "nhl",
+      "team": "St. Louis Blues",
+      "teamId": "st-louis-blues",
+      "number": "44",
+      "years": "1995–2004",
+      "city": "st-louis"
+    },
+    {
+      "slug": "brooks-robinson",
+      "name": "Brooks Robinson",
+      "league": "mlb",
+      "team": "Baltimore Orioles",
+      "teamId": "baltimore-orioles",
+      "number": "5",
+      "years": "1955–1977",
+      "city": "baltimore"
+    },
+    {
+      "slug": "jim-palmer",
+      "name": "Jim Palmer",
+      "league": "mlb",
+      "team": "Baltimore Orioles",
+      "teamId": "baltimore-orioles",
+      "number": "22",
+      "years": "1965–1984",
+      "city": "baltimore"
+    },
+    {
+      "slug": "mike-mussina",
+      "name": "Mike Mussina",
+      "league": "mlb",
+      "team": "Baltimore Orioles",
+      "teamId": "baltimore-orioles",
+      "number": "35",
+      "years": "1991–2000",
+      "city": "baltimore"
+    },
+    {
+      "slug": "johnny-unitas",
+      "name": "Johnny Unitas",
+      "league": "nfl",
+      "team": "Baltimore Colts",
+      "teamId": "indianapolis-colts",
+      "number": "19",
+      "years": "1956–1972",
+      "city": "baltimore"
+    },
+    {
+      "slug": "jonathan-ogden",
+      "name": "Jonathan Ogden",
+      "league": "nfl",
+      "team": "Baltimore Ravens",
+      "teamId": "baltimore-ravens",
+      "number": "75",
+      "years": "1996–2007",
+      "city": "baltimore"
+    },
+    {
+      "slug": "brad-daugherty",
+      "name": "Brad Daugherty",
+      "league": "nba",
+      "team": "Cleveland Cavaliers",
+      "teamId": "cleveland-cavaliers",
+      "number": "43",
+      "years": "1986–1994",
+      "city": "cleveland"
+    },
+    {
+      "slug": "kenny-lofton",
+      "name": "Kenny Lofton",
+      "league": "mlb",
+      "team": "Cleveland Indians",
+      "teamId": "cleveland-guardians",
+      "number": "7",
+      "years": "1992–1996",
+      "city": "cleveland"
+    },
+    {
+      "slug": "manny-ramirez",
+      "name": "Manny Ramirez",
+      "league": "mlb",
+      "team": "Cleveland Indians",
+      "teamId": "cleveland-guardians",
+      "number": "24",
+      "years": "1993–2000",
+      "city": "cleveland"
+    },
+    {
+      "slug": "ozzie-newsome",
+      "name": "Ozzie Newsome",
+      "league": "nfl",
+      "team": "Cleveland Browns",
+      "teamId": "cleveland-browns",
+      "number": "82",
+      "years": "1978–1990",
+      "city": "cleveland"
+    },
+    {
+      "slug": "ken-stabler",
+      "name": "Ken Stabler",
+      "league": "nfl",
+      "team": "Oakland Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "12",
+      "years": "1970–1979",
+      "city": "las-vegas"
+    },
+    {
+      "slug": "jim-plunkett",
+      "name": "Jim Plunkett",
+      "league": "nfl",
+      "team": "Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "16",
+      "years": "1978–1986",
+      "city": "las-vegas"
+    },
+    {
+      "slug": "lester-hayes",
+      "name": "Lester Hayes",
+      "league": "nfl",
+      "team": "Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "37",
+      "years": "1977–1986",
+      "city": "las-vegas"
+    },
+    {
+      "slug": "rich-gannon",
+      "name": "Rich Gannon",
+      "league": "nfl",
+      "team": "Oakland Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "12",
+      "years": "1999–2004",
+      "city": "las-vegas"
+    },
+    {
+      "slug": "charles-woodson",
+      "name": "Charles Woodson",
+      "league": "nfl",
+      "team": "Oakland Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "24",
+      "years": "1998–2015",
+      "city": "las-vegas",
+      "query": "Charles Woodson Raiders jersey"
+    },
+    {
+      "slug": "jerry-rice-raiders",
+      "name": "Jerry Rice",
+      "league": "nfl",
+      "team": "Oakland Raiders",
+      "teamId": "las-vegas-raiders",
+      "number": "80",
+      "years": "2001–2004",
+      "city": "las-vegas",
+      "query": "Jerry Rice Raiders jersey"
+    },
+    {
+      "slug": "kellen-winslow",
+      "name": "Kellen Winslow",
+      "league": "nfl",
+      "team": "San Diego Chargers",
+      "teamId": "los-angeles-chargers",
+      "number": "80",
+      "years": "1979–1987",
+      "city": "san-diego"
+    },
+    {
+      "slug": "lance-alworth",
+      "name": "Lance Alworth",
+      "league": "nfl",
+      "team": "San Diego Chargers",
+      "teamId": "los-angeles-chargers",
+      "number": "19",
+      "years": "1962–1970",
+      "city": "san-diego"
+    },
+    {
+      "slug": "philip-rivers",
+      "name": "Philip Rivers",
+      "league": "nfl",
+      "team": "San Diego Chargers",
+      "teamId": "los-angeles-chargers",
+      "number": "17",
+      "years": "2004–2019",
+      "city": "san-diego"
+    },
+    {
+      "slug": "antonio-gates",
+      "name": "Antonio Gates",
+      "league": "nfl",
+      "team": "San Diego Chargers",
+      "teamId": "los-angeles-chargers",
+      "number": "85",
+      "years": "2003–2018",
+      "city": "san-diego"
+    },
+    {
+      "slug": "dave-winfield",
+      "name": "Dave Winfield",
+      "league": "mlb",
+      "team": "San Diego Padres",
+      "teamId": "san-diego-padres",
+      "number": "31",
+      "years": "1973–1980",
+      "city": "san-diego"
+    },
+    {
+      "slug": "henrik-sedin",
+      "name": "Henrik Sedin",
+      "league": "nhl",
+      "team": "Vancouver Canucks",
+      "teamId": "vancouver-canucks",
+      "number": "33",
+      "years": "2000–2018",
+      "city": "vancouver"
+    },
+    {
+      "slug": "daniel-sedin",
+      "name": "Daniel Sedin",
+      "league": "nhl",
+      "team": "Vancouver Canucks",
+      "teamId": "vancouver-canucks",
+      "number": "22",
+      "years": "2000–2018",
+      "city": "vancouver"
+    },
+    {
+      "slug": "roberto-luongo",
+      "name": "Roberto Luongo",
+      "league": "nhl",
+      "team": "Vancouver Canucks",
+      "teamId": "vancouver-canucks",
+      "number": "1",
+      "years": "2006–2014",
+      "city": "vancouver"
+    },
+    {
+      "slug": "stan-smyl",
+      "name": "Stan Smyl",
+      "league": "nhl",
+      "team": "Vancouver Canucks",
+      "teamId": "vancouver-canucks",
+      "number": "12",
+      "years": "1978–1991",
+      "city": "vancouver"
+    },
+    {
+      "slug": "kirk-mclean",
+      "name": "Kirk McLean",
+      "league": "nhl",
+      "team": "Vancouver Canucks",
+      "teamId": "vancouver-canucks",
+      "number": "1",
+      "years": "1987–1998",
+      "city": "vancouver"
+    },
+    {
+      "slug": "kareem-abdul-jabbar-bucks",
+      "name": "Kareem Abdul-Jabbar",
+      "league": "nba",
+      "team": "Milwaukee Bucks",
+      "teamId": "milwaukee-bucks",
+      "number": "33",
+      "years": "1969–1975",
+      "city": "milwaukee",
+      "query": "Kareem Abdul-Jabbar Bucks jersey"
+    },
+    {
+      "slug": "glenn-robinson",
+      "name": "Glenn Robinson",
+      "league": "nba",
+      "team": "Milwaukee Bucks",
+      "teamId": "milwaukee-bucks",
+      "number": "13",
+      "years": "1994–2002",
+      "city": "milwaukee"
+    },
+    {
+      "slug": "marques-johnson",
+      "name": "Marques Johnson",
+      "league": "nba",
+      "team": "Milwaukee Bucks",
+      "teamId": "milwaukee-bucks",
+      "number": "8",
+      "years": "1977–1984",
+      "city": "milwaukee"
+    },
+    {
+      "slug": "prince-fielder",
+      "name": "Prince Fielder",
+      "league": "mlb",
+      "team": "Milwaukee Brewers",
+      "teamId": "milwaukee-brewers",
+      "number": "28",
+      "years": "2005–2011",
+      "city": "milwaukee"
+    },
+    {
+      "slug": "cecil-cooper",
+      "name": "Cecil Cooper",
+      "league": "mlb",
+      "team": "Milwaukee Brewers",
+      "teamId": "milwaukee-brewers",
+      "number": "15",
+      "years": "1977–1987",
+      "city": "milwaukee"
+    },
+    {
+      "slug": "ray-nitschke",
+      "name": "Ray Nitschke",
+      "league": "nfl",
+      "team": "Green Bay Packers",
+      "teamId": "green-bay-packers",
+      "number": "66",
+      "years": "1958–1972",
+      "city": "green-bay"
+    },
+    {
+      "slug": "paul-hornung",
+      "name": "Paul Hornung",
+      "league": "nfl",
+      "team": "Green Bay Packers",
+      "teamId": "green-bay-packers",
+      "number": "5",
+      "years": "1957–1966",
+      "city": "green-bay"
+    },
+    {
+      "slug": "leroy-butler",
+      "name": "LeRoy Butler",
+      "league": "nfl",
+      "team": "Green Bay Packers",
+      "teamId": "green-bay-packers",
+      "number": "36",
+      "years": "1990–2001",
+      "city": "green-bay"
+    },
+    {
+      "slug": "donald-driver",
+      "name": "Donald Driver",
+      "league": "nfl",
+      "team": "Green Bay Packers",
+      "teamId": "green-bay-packers",
+      "number": "80",
+      "years": "1999–2012",
+      "city": "green-bay"
+    },
+    {
+      "slug": "charles-woodson-packers",
+      "name": "Charles Woodson",
+      "league": "nfl",
+      "team": "Green Bay Packers",
+      "teamId": "green-bay-packers",
+      "number": "21",
+      "years": "2006–2012",
+      "city": "green-bay",
+      "query": "Charles Woodson Packers jersey"
+    },
+    {
+      "slug": "johnny-bench",
+      "name": "Johnny Bench",
+      "league": "mlb",
+      "team": "Cincinnati Reds",
+      "teamId": "cincinnati-reds",
+      "number": "5",
+      "years": "1967–1983",
+      "city": "cincinnati"
+    },
+    {
+      "slug": "joe-morgan",
+      "name": "Joe Morgan",
+      "league": "mlb",
+      "team": "Cincinnati Reds",
+      "teamId": "cincinnati-reds",
+      "number": "8",
+      "years": "1972–1979",
+      "city": "cincinnati"
+    },
+    {
+      "slug": "eric-davis",
+      "name": "Eric Davis",
+      "league": "mlb",
+      "team": "Cincinnati Reds",
+      "teamId": "cincinnati-reds",
+      "number": "44",
+      "years": "1984–1991",
+      "city": "cincinnati"
+    },
+    {
+      "slug": "chad-johnson",
+      "name": "Chad Johnson",
+      "league": "nfl",
+      "team": "Cincinnati Bengals",
+      "teamId": "cincinnati-bengals",
+      "number": "85",
+      "years": "2001–2010",
+      "city": "cincinnati"
+    },
+    {
+      "slug": "ken-anderson",
+      "name": "Ken Anderson",
+      "league": "nfl",
+      "team": "Cincinnati Bengals",
+      "teamId": "cincinnati-bengals",
+      "number": "14",
+      "years": "1971–1986",
+      "city": "cincinnati"
+    },
+    {
+      "slug": "rik-smits",
+      "name": "Rik Smits",
+      "league": "nba",
+      "team": "Indiana Pacers",
+      "teamId": "indiana-pacers",
+      "number": "45",
+      "years": "1988–2000",
+      "city": "indianapolis"
+    },
+    {
+      "slug": "jermaine-oneal",
+      "name": "Jermaine O'Neal",
+      "league": "nba",
+      "team": "Indiana Pacers",
+      "teamId": "indiana-pacers",
+      "number": "7",
+      "years": "2000–2008",
+      "city": "indianapolis"
+    },
+    {
+      "slug": "dwight-freeney",
+      "name": "Dwight Freeney",
+      "league": "nfl",
+      "team": "Indianapolis Colts",
+      "teamId": "indianapolis-colts",
+      "number": "93",
+      "years": "2002–2012",
+      "city": "indianapolis"
+    },
+    {
+      "slug": "reggie-wayne",
+      "name": "Reggie Wayne",
+      "league": "nfl",
+      "team": "Indianapolis Colts",
+      "teamId": "indianapolis-colts",
+      "number": "87",
+      "years": "2001–2014",
+      "city": "indianapolis"
+    },
+    {
+      "slug": "tamika-catchings",
+      "name": "Tamika Catchings",
+      "league": "wnba",
+      "team": "Indiana Fever",
+      "teamId": "indiana-fever",
+      "number": "24",
+      "years": "2002–2016",
+      "city": "indianapolis"
+    },
+    {
+      "slug": "frank-wycheck",
+      "name": "Frank Wycheck",
+      "league": "nfl",
+      "team": "Houston Oilers / Tennessee Titans",
+      "teamId": "tennessee-titans",
+      "number": "89",
+      "years": "1995–2003",
+      "city": "nashville"
+    },
+    {
+      "slug": "jevon-kearse",
+      "name": "Jevon Kearse",
+      "league": "nfl",
+      "team": "Tennessee Titans",
+      "teamId": "tennessee-titans",
+      "number": "90",
+      "years": "1999–2003",
+      "city": "nashville"
+    },
+    {
+      "slug": "bruce-matthews",
+      "name": "Bruce Matthews",
+      "league": "nfl",
+      "team": "Houston Oilers / Tennessee Titans",
+      "teamId": "tennessee-titans",
+      "number": "74",
+      "years": "1983–2001",
+      "city": "nashville"
+    },
+    {
+      "slug": "shea-weber",
+      "name": "Shea Weber",
+      "league": "nhl",
+      "team": "Nashville Predators",
+      "teamId": "nashville-predators",
+      "number": "6",
+      "years": "2005–2016",
+      "city": "nashville"
+    },
+    {
+      "slug": "david-legwand",
+      "name": "David Legwand",
+      "league": "nhl",
+      "team": "Nashville Predators",
+      "teamId": "nashville-predators",
+      "number": "11",
+      "years": "1998–2014",
+      "city": "nashville"
+    },
+    {
+      "slug": "glen-rice",
+      "name": "Glen Rice",
+      "league": "nba",
+      "team": "Charlotte Hornets",
+      "teamId": "charlotte-hornets",
+      "number": "41",
+      "years": "1995–1998",
+      "city": "charlotte"
+    },
+    {
+      "slug": "dell-curry",
+      "name": "Dell Curry",
+      "league": "nba",
+      "team": "Charlotte Hornets",
+      "teamId": "charlotte-hornets",
+      "number": "30",
+      "years": "1988–1998",
+      "city": "charlotte"
+    },
+    {
+      "slug": "jake-delhomme",
+      "name": "Jake Delhomme",
+      "league": "nfl",
+      "team": "Carolina Panthers",
+      "teamId": "carolina-panthers",
+      "number": "17",
+      "years": "2003–2009",
+      "city": "charlotte"
+    },
+    {
+      "slug": "sam-mills",
+      "name": "Sam Mills",
+      "league": "nfl",
+      "team": "Carolina Panthers",
+      "teamId": "carolina-panthers",
+      "number": "51",
+      "years": "1995–1997",
+      "city": "charlotte",
+      "query": "Sam Mills Panthers jersey"
+    },
+    {
+      "slug": "nick-anderson",
+      "name": "Nick Anderson",
+      "league": "nba",
+      "team": "Orlando Magic",
+      "teamId": "orlando-magic",
+      "number": "25",
+      "years": "1989–1999",
+      "city": "orlando"
+    },
+    {
+      "slug": "grant-hill",
+      "name": "Grant Hill",
+      "league": "nba",
+      "team": "Orlando Magic",
+      "teamId": "orlando-magic",
+      "number": "33",
+      "years": "2000–2007",
+      "city": "orlando"
+    },
+    {
+      "slug": "horace-grant",
+      "name": "Horace Grant",
+      "league": "nba",
+      "team": "Orlando Magic",
+      "teamId": "orlando-magic",
+      "number": "54",
+      "years": "1994–1999",
+      "city": "orlando"
+    },
+    {
+      "slug": "dennis-scott",
+      "name": "Dennis Scott",
+      "league": "nba",
+      "team": "Orlando Magic",
+      "teamId": "orlando-magic",
+      "number": "3",
+      "years": "1990–1997",
+      "city": "orlando"
+    },
+    {
+      "slug": "brandon-roy",
+      "name": "Brandon Roy",
+      "league": "nba",
+      "team": "Portland Trail Blazers",
+      "teamId": "portland-trail-blazers",
+      "number": "7",
+      "years": "2006–2011",
+      "city": "portland"
+    },
+    {
+      "slug": "scottie-pippen-blazers",
+      "name": "Scottie Pippen",
+      "league": "nba",
+      "team": "Portland Trail Blazers",
+      "teamId": "portland-trail-blazers",
+      "number": "33",
+      "years": "1999–2003",
+      "city": "portland",
+      "query": "Scottie Pippen Blazers jersey"
+    },
+    {
+      "slug": "rasheed-wallace",
+      "name": "Rasheed Wallace",
+      "league": "nba",
+      "team": "Portland Trail Blazers",
+      "teamId": "portland-trail-blazers",
+      "number": "30",
+      "years": "1996–2004",
+      "city": "portland"
+    },
+    {
+      "slug": "maurice-lucas",
+      "name": "Maurice Lucas",
+      "league": "nba",
+      "team": "Portland Trail Blazers",
+      "teamId": "portland-trail-blazers",
+      "number": "20",
+      "years": "1976–1980",
+      "city": "portland"
+    },
+    {
+      "slug": "adrian-dantley",
+      "name": "Adrian Dantley",
+      "league": "nba",
+      "team": "Utah Jazz",
+      "teamId": "utah-jazz",
+      "number": "4",
+      "years": "1979–1986",
+      "city": "salt-lake-city"
+    },
+    {
+      "slug": "mark-eaton",
+      "name": "Mark Eaton",
+      "league": "nba",
+      "team": "Utah Jazz",
+      "teamId": "utah-jazz",
+      "number": "53",
+      "years": "1982–1993",
+      "city": "salt-lake-city"
+    },
+    {
+      "slug": "darrell-griffith",
+      "name": "Darrell Griffith",
+      "league": "nba",
+      "team": "Utah Jazz",
+      "teamId": "utah-jazz",
+      "number": "35",
+      "years": "1980–1991",
+      "city": "salt-lake-city"
+    },
+    {
+      "slug": "andrei-kirilenko",
+      "name": "Andrei Kirilenko",
+      "league": "nba",
+      "team": "Utah Jazz",
+      "teamId": "utah-jazz",
+      "number": "47",
+      "years": "2001–2011",
+      "city": "salt-lake-city"
+    },
+    {
+      "slug": "deron-williams",
+      "name": "Deron Williams",
+      "league": "nba",
+      "team": "Utah Jazz",
+      "teamId": "utah-jazz",
+      "number": "8",
+      "years": "2005–2011",
+      "city": "salt-lake-city"
+    },
+    {
+      "slug": "pat-lafontaine",
+      "name": "Pat LaFontaine",
+      "league": "nhl",
+      "team": "Buffalo Sabres",
+      "teamId": "buffalo-sabres",
+      "number": "16",
+      "years": "1991–1997",
+      "city": "buffalo"
+    },
+    {
+      "slug": "gilbert-perreault",
+      "name": "Gilbert Perreault",
+      "league": "nhl",
+      "team": "Buffalo Sabres",
+      "teamId": "buffalo-sabres",
+      "number": "11",
+      "years": "1970–1987",
+      "city": "buffalo"
+    },
+    {
+      "slug": "alexander-mogilny",
+      "name": "Alexander Mogilny",
+      "league": "nhl",
+      "team": "Buffalo Sabres",
+      "teamId": "buffalo-sabres",
+      "number": "89",
+      "years": "1989–1995",
+      "city": "buffalo"
+    },
+    {
+      "slug": "darryl-talley",
+      "name": "Darryl Talley",
+      "league": "nfl",
+      "team": "Buffalo Bills",
+      "teamId": "buffalo-bills",
+      "number": "56",
+      "years": "1983–1994",
+      "city": "buffalo"
+    },
+    {
+      "slug": "morten-andersen",
+      "name": "Morten Andersen",
+      "league": "nfl",
+      "team": "New Orleans Saints",
+      "teamId": "new-orleans-saints",
+      "number": "7",
+      "years": "1982–1994",
+      "city": "new-orleans"
+    },
+    {
+      "slug": "pat-swilling",
+      "name": "Pat Swilling",
+      "league": "nfl",
+      "team": "New Orleans Saints",
+      "teamId": "new-orleans-saints",
+      "number": "56",
+      "years": "1986–1992",
+      "city": "new-orleans"
+    },
+    {
+      "slug": "sam-mills-saints",
+      "name": "Sam Mills",
+      "league": "nfl",
+      "team": "New Orleans Saints",
+      "teamId": "new-orleans-saints",
+      "number": "51",
+      "years": "1986–1994",
+      "city": "new-orleans",
+      "query": "Sam Mills Saints jersey"
+    },
+    {
+      "slug": "marques-colston",
+      "name": "Marques Colston",
+      "league": "nfl",
+      "team": "New Orleans Saints",
+      "teamId": "new-orleans-saints",
+      "number": "12",
+      "years": "2006–2015",
+      "city": "new-orleans"
+    },
+    {
+      "slug": "frankie-hejduk",
+      "name": "Frankie Hejduk",
+      "league": "mls",
+      "team": "Columbus Crew",
+      "teamId": "columbus-crew",
+      "number": "2",
+      "years": "2003–2010",
+      "city": "columbus"
+    },
+    {
+      "slug": "federico-higuain",
+      "name": "Federico Higuain",
+      "league": "mls",
+      "team": "Columbus Crew",
+      "teamId": "columbus-crew",
+      "number": "10",
+      "years": "2012–2019",
+      "city": "columbus"
+    },
+    {
+      "slug": "glenn-anderson",
+      "name": "Glenn Anderson",
+      "league": "nhl",
+      "team": "Edmonton Oilers",
+      "teamId": "edmonton-oilers",
+      "number": "9",
+      "years": "1980–1991",
+      "city": "edmonton"
+    },
+    {
+      "slug": "kevin-lowe",
+      "name": "Kevin Lowe",
+      "league": "nhl",
+      "team": "Edmonton Oilers",
+      "teamId": "edmonton-oilers",
+      "number": "4",
+      "years": "1979–1992",
+      "city": "edmonton"
+    },
+    {
+      "slug": "ryan-smyth",
+      "name": "Ryan Smyth",
+      "league": "nhl",
+      "team": "Edmonton Oilers",
+      "teamId": "edmonton-oilers",
+      "number": "94",
+      "years": "1994–2007",
+      "city": "edmonton"
+    },
+    {
+      "slug": "doug-weight",
+      "name": "Doug Weight",
+      "league": "nhl",
+      "team": "Edmonton Oilers",
+      "teamId": "edmonton-oilers",
+      "number": "39",
+      "years": "1993–2001",
+      "city": "edmonton"
+    },
+    {
+      "slug": "andy-moog",
+      "name": "Andy Moog",
+      "league": "nhl",
+      "team": "Edmonton Oilers",
+      "teamId": "edmonton-oilers",
+      "number": "35",
+      "years": "1980–1987",
+      "city": "edmonton"
+    },
+    {
+      "slug": "gary-payton",
+      "name": "Gary Payton",
+      "league": "nba",
+      "team": "Seattle SuperSonics",
+      "teamId": "oklahoma-city-thunder",
+      "number": "20",
+      "years": "1990–2003",
+      "city": "oklahoma-city"
+    },
+    {
+      "slug": "shawn-kemp",
+      "name": "Shawn Kemp",
+      "league": "nba",
+      "team": "Seattle SuperSonics",
+      "teamId": "oklahoma-city-thunder",
+      "number": "40",
+      "years": "1989–1997",
+      "city": "oklahoma-city"
+    },
+    {
+      "slug": "ray-allen-supersonics",
+      "name": "Ray Allen",
+      "league": "nba",
+      "team": "Seattle SuperSonics",
+      "teamId": "oklahoma-city-thunder",
+      "number": "34",
+      "years": "2003–2007",
+      "city": "oklahoma-city",
+      "query": "Ray Allen SuperSonics jersey"
+    },
+    {
+      "slug": "nick-collison",
+      "name": "Nick Collison",
+      "league": "nba",
+      "team": "Oklahoma City Thunder",
+      "teamId": "oklahoma-city-thunder",
+      "number": "4",
+      "years": "2008–2018",
+      "city": "oklahoma-city"
+    },
+    {
+      "slug": "sean-elliott",
+      "name": "Sean Elliott",
+      "league": "nba",
+      "team": "San Antonio Spurs",
+      "teamId": "san-antonio-spurs",
+      "number": "32",
+      "years": "1989–2001",
+      "city": "san-antonio"
+    },
+    {
+      "slug": "bruce-bowen",
+      "name": "Bruce Bowen",
+      "league": "nba",
+      "team": "San Antonio Spurs",
+      "teamId": "san-antonio-spurs",
+      "number": "12",
+      "years": "2001–2009",
+      "city": "san-antonio"
+    },
+    {
+      "slug": "avery-johnson",
+      "name": "Avery Johnson",
+      "league": "nba",
+      "team": "San Antonio Spurs",
+      "teamId": "san-antonio-spurs",
+      "number": "6",
+      "years": "1991–2001",
       "city": "san-antonio"
     }
   ]
