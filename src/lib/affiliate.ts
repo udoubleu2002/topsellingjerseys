@@ -6,7 +6,7 @@ import { bannerLink, lidsBanner } from "./lidsAds";
 import fs from "node:fs";
 import path from "node:path";
 
-export type PartnerLink = { id: string; merchantName: string; label: string; url: string };
+export type PartnerLink = { id: string; label: string; merchantName?: string; url?: string; merchantId?: string; query?: string; group?: string };
 let partnerCache: PartnerLink[] | undefined;
 /** Fixed affiliate links from data/partner-links.json (for example the vintage jerseys link on /shop/). */
 export function getPartnerLinks(): PartnerLink[] {
@@ -112,6 +112,18 @@ export function storyOffer(s: Pick<Story, "slug" | "shopQuery" | "subject">, mer
 }
 
 /** Outbound links go through /out/ so destinations and tracking can change without rebuilding pages. */
+/** A fixed link: a retailer search with our affiliate tracking (merchantId + query), or a ready-made affiliate URL. */
+export function partnerOffer(l: PartnerLink): Offer | null {
+  const id = `link-${l.id}`;
+  if (l.merchantId && l.query) {
+    const merchant = getMerchant(l.merchantId);
+    if (!merchant) return null;
+    const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(l.query).replace(/%20/g, "+"));
+    return { id, kind: "link", merchantId: merchant.id, merchantName: merchant.name, label: l.label, href: withAffiliate(raw, merchant.id) };
+  }
+  return l.url ? { id, kind: "link", merchantId: l.id, merchantName: l.merchantName ?? l.label, label: l.label, href: l.url } : null;
+}
+
 export const outPath = (offerId: string) => `/out/${offerId}/`;
 
 /** Resolves an offer id at request time, so affiliate parameters live only in server env and can change without a rebuild. */
@@ -131,7 +143,7 @@ export function resolveOffer(offerId: string): Offer | null {
   const link = /^link-([a-z0-9-]+)$/.exec(offerId);
   if (link) {
     const l = partnerLink(link[1]);
-    return l ? { id: offerId, kind: "link", merchantId: l.id, merchantName: l.merchantName, label: l.label, href: l.url } : null;
+    return l ? partnerOffer(l) : null;
   }
   const t = /^team-([a-z0-9]+)-([a-z0-9-]+)$/.exec(offerId);
   if (t) {
