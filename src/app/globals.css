@@ -2554,3 +2554,17 @@ body:has(.mobile-menu[open]) .consent { display: none; }
 .alt-shop b { color: var(--ink); }
 .alt-shop s { font-weight: 400; margin-left: 5px; }
 .alt-shop:hover { color: var(--ink); }
+
+/* "In carts" lists (/popular-jerseys/): unnumbered, ordered by Fanatics cart count. */
+.pop-note { margin-top: .8rem; padding: .6rem .8rem; border-left: 4px solid var(--lg, var(--gold)); background: rgba(255,255,255,.08); font-size: .95rem; max-width: 60ch; }
+.pop-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.pop-row { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name shop" "group shop"; align-items: center; gap: .1rem 1rem; padding: .75rem 1rem; border: 1px solid #dde3ea; border-radius: 10px; background: #fff; }
+.pop-name { grid-area: name; font-weight: 700; font-size: 1.05rem; }
+.pop-group { grid-area: group; color: #5a6675; font-size: .9rem; }
+.pop-shop { grid-area: shop; padding: .5rem .9rem; border-radius: 8px; background: #0b2545; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.pop-shop:hover { background: #13396b; }
+.pop-aff { margin-top: 1rem; color: #5a6675; font-size: .85rem; }
+.pop-more, .pop-index { list-style: none; padding: 0; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.pop-index li { display: grid; gap: .25rem; padding: 1rem; border: 1px solid #dde3ea; border-top: 4px solid var(--lg, #0b2545); border-radius: 10px; background: #fff; }
+.pop-index small { color: #5a6675; }
+.pop-src { margin-top: 1rem; color: #5a6675; font-size: .85rem; }

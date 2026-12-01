@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site, backend, backendEnabled } from "@/lib/config";
 import { getLeagues } from "@/lib/data";
+import { getLivePopularLists } from "@/lib/popularLists";
 import { JerseyIcon } from "./Brand";
 import { MobileMenu } from "./MobileMenu";
 
@@ -20,6 +21,9 @@ export function SiteHeader({ active }: { active?: string }) {
               {l.name}
             </Link>
           ))}
+          {getLivePopularLists().length > 0 && (
+            <Link href="/popular-jerseys/" className="nav-x nav-popular" aria-current={active === "popular" ? "page" : undefined}>Soccer &amp; more</Link>
+          )}
           <span className="nav-sep" aria-hidden="true" />
           <Link href="/cities/" className="nav-cities" aria-current={active === "cities" ? "page" : undefined}>Cities</Link>
           <Link href="/shop/" className="nav-x nav-shop" aria-current={active === "shop" ? "page" : undefined}>Shop</Link>

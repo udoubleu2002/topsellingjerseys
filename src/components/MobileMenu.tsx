@@ -2,6 +2,7 @@ import Link from "next/link";
 import { backendEnabled } from "@/lib/config";
 import { getCurrentRanking, getLeagues, getPlayer } from "@/lib/data";
 import { BLACK_FRIDAY_PATH, BLACK_FRIDAY_STRIP_ENDS } from "@/lib/blackFriday";
+import { getLivePopularLists } from "@/lib/popularLists";
 
 const Chevron = () => (
   <svg className="mm-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
@@ -61,6 +62,7 @@ export function MobileMenu() {
         <ul className="mm-list">
           <li><Link href="/shop/">Shop all jerseys<Chevron /></Link></li>
           <li><Link href="/best-selling-jerseys/">Best selling jerseys<Chevron /></Link></li>
+          {getLivePopularLists().length > 0 && <li><Link href="/popular-jerseys/">Soccer, college &amp; WBC jerseys<Chevron /></Link></li>}
           <li><Link href={BLACK_FRIDAY_PATH}>Black Friday deals{blackFriday && <span className="mm-pill">Sale</span>}<Chevron /></Link></li>
           <li><Link href="/jersey-gift-guide/">Jersey gift guide<Chevron /></Link></li>
         </ul>
