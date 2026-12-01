@@ -164,7 +164,7 @@ export default async function CityPage({ params }: Props) {
               return legends.length > 0 ? (
                 <section className="section city-sec" id="vintage" aria-labelledby="vintage-h">
                   <p className="cx-kicker">Throwbacks</p>
-                  <div className="section-head"><h2 id="vintage-h">Vintage {city.name} jerseys</h2><Link href="/shop/#vintage">All vintage jerseys →</Link></div>
+                  <div className="section-head"><h2 id="vintage-h">Vintage {city.name} jerseys</h2><Link href="/popular-jerseys/throwback-jerseys/">All throwback jerseys →</Link></div>
                   <p>The {city.name} legends fans still wear: the player, the number and the years they made it famous.</p>
                   <ol className="shopcards">
                     {legends.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="city_legend" />)}

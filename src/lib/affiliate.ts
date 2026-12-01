@@ -3,7 +3,7 @@ import { getAnyTeam, getMerchant, getPlayer, getTeam, loadStore } from "./data";
 import { getArticle, type Article } from "./articles";
 import { getStory, type Story } from "./stories";
 import { bannerLink, lidsBanner } from "./lidsAds";
-import { resolvePopularOffer } from "./popularLists";
+import { resolvePopularOffer, hasLegendJersey } from "./popularLists";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -27,8 +27,8 @@ export type Legend = {
   query?: string;
 };
 let legendCache: Legend[] | undefined;
-/** Legends listed on a city page, in file order. */
-export const getCityLegends = (citySlug: string) => getLegends().filter((l) => l.city === citySlug);
+/** Legends listed on a city page, in file order: only those whose jersey is in the feed. */
+export const getCityLegends = (citySlug: string) => getLegends().filter((l) => l.city === citySlug && hasLegendJersey(l.slug));
 
 /** Past-era stars for the vintage section (data/legends.json). */
 export function getLegends(): Legend[] {

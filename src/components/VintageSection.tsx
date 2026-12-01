@@ -1,3 +1,4 @@
+import { hasLegendJersey } from "@/lib/popularLists";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { LegendCard } from "@/components/ShopBits";
 import { ShopButton } from "@/components/ShopButton";
@@ -39,7 +40,8 @@ function faqItems(top: Legend[]) {
 /** Legends, throwback listings and vintage collections. Lives on /popular-jerseys/throwback-jerseys/ (the "College & more" group). Ordered by the keyword research in data/throwback-demand.json. */
 export function VintageSection({ page = "vintage" }: { page?: string }) {
   const vintage = partnerLink("vintage");
-  const all = getLegends();
+  // Only legends whose jersey is in the feed (a photo in data/legend-products.json).
+  const all = getLegends().filter((l) => hasLegendJersey(l.slug));
   const top = byDemand(all).filter((l) => legendSearches(l) > 0).slice(0, TOP);
   const shown = new Set(top.map((l) => l.slug));
   const sports = THROWBACK_SPORTS

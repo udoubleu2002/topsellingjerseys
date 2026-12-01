@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getLivePopularLists, popularListPath, getPopularProduct, getLegendProduct } from "@/lib/popularLists";
+import { getLivePopularLists, popularListPath, getPopularProduct, getLegendProduct, hasLegendJersey } from "@/lib/popularLists";
 import { jerseyImg } from "@/lib/img";
 import { fmtDate } from "@/lib/format";
 import { hasVintage } from "@/components/VintageSection";
@@ -51,7 +51,7 @@ export default function PopularJerseysPage() {
                   return ph.length > 0 && <span className="pl-thumbs">{ph.map((x) => <img key={x!.image} {...jerseyImg(x!.image, 96)} alt={x!.title} width={96} height={96} decoding="async" />)}</span>;
                 })()}
                 <Link href="/popular-jerseys/throwback-jerseys/"><strong>Throwback</strong></Link>
-                <span>Legends: {getLegends().slice(0, 3).map((l) => l.name).join(", ")}</span>
+                <span>Legends: {getLegends().filter((l) => hasLegendJersey(l.slug)).slice(0, 3).map((l) => l.name).join(", ")}</span>
                 <small>Legends and vintage classics</small>
               </li>
             )}
