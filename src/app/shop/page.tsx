@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { abs } from "@/lib/config";
+import { partnerLink, outPath } from "@/lib/affiliate";
 
 export const metadata: Metadata = pageMeta({
   title: "Shop the Top Selling Jerseys in Every League",
@@ -19,6 +20,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function ShopPage() {
   const leagues = getLeagues().map((league) => ({ league, ranking: getCurrentRanking(league.id) })).filter((x) => x.ranking);
+  const vintage = partnerLink("vintage");
   const crumbs = [{ name: "Home", href: "/" }, { name: "Shop", href: "/shop/" }];
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Shop the top selling jerseys", url: abs("/shop/") };
   return (
@@ -34,6 +36,7 @@ export default function ShopPage() {
             <nav className="gd-chips" aria-label="Jump to a league">
               {leagues.map(({ league }) => <a key={league.id} href={`#shop-${league.id}`} style={{ "--lg": league.accent } as React.CSSProperties}>{league.name}</a>)}
               <a href="#by-team">By team</a>
+              {vintage && <a href="#vintage">Vintage</a>}
               <Link href="/black-friday-jersey-deals/">Black Friday deals</Link>
               <Link href="/jersey-gift-guide/">Gift guide</Link>
             </nav>
@@ -53,6 +56,18 @@ export default function ShopPage() {
             </ol>
           </section>
         ))}
+        {vintage && (
+          <section className="wrap section" id="vintage" aria-labelledby="vt-h">
+            <div className="sec-head">
+              <p className="sec-k">Legends, old logos and retro colors</p>
+              <h2 id="vt-h" className="sec-h">Vintage and throwback jerseys</h2>
+            </div>
+            <p style={{ maxWidth: 680 }}>A star&apos;s jersey can go out of date with one trade. A vintage jersey never does: a legend&apos;s number, a logo the team retired, or the colors from a title run. Browse vintage and throwback jerseys across the leagues.</p>
+            <p style={{ marginTop: 14, maxWidth: 320 }}>
+              <a className="btn-shop" href={`${outPath(`link-${vintage.id}`)}?at=shop_vintage`} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-offer={`link-${vintage.id}`} data-offer-kind="link" data-merchant={vintage.id} data-placement="shop_vintage" data-page="shop">{vintage.label}</a>
+            </p>
+          </section>
+        )}
         <section className="wrap section" id="by-team" aria-labelledby="bt-h">
           <div className="sec-head">
             <p className="sec-k">Every team in every league</p>

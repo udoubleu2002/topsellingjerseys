@@ -1,0 +1,12 @@
+{
+  "_note": "Fixed affiliate links shown on the site. Each one goes out through /out/link-<id>/ (noindex, counted on the editor desk).",
+  "links": [
+    {
+      "id": "vintage",
+      "merchantName": "Vintage jerseys",
+      "label": "Shop vintage jerseys",
+      "url": "https://sovrn.co/1bzhbto",
+      "added": "2026-12-01"
+    }
+  ]
+}

@@ -3,10 +3,22 @@ import { getAnyTeam, getMerchant, getPlayer, getTeam, loadStore } from "./data";
 import { getArticle, type Article } from "./articles";
 import { getStory, type Story } from "./stories";
 import { bannerLink, lidsBanner } from "./lidsAds";
+import fs from "node:fs";
+import path from "node:path";
+
+export type PartnerLink = { id: string; merchantName: string; label: string; url: string };
+let partnerCache: PartnerLink[] | undefined;
+/** Fixed affiliate links from data/partner-links.json (for example the vintage jerseys link on /shop/). */
+export function getPartnerLinks(): PartnerLink[] {
+  if (partnerCache) return partnerCache;
+  const f = path.join(process.cwd(), "data", "partner-links.json");
+  return (partnerCache = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).links as PartnerLink[]) : []);
+}
+export const partnerLink = (id: string) => getPartnerLinks().find((l) => l.id === id);
 
 export interface Offer {
   id: string;
-  kind: "product" | "search" | "team" | "promo" | "ad";
+  kind: "product" | "search" | "team" | "promo" | "ad" | "link";
   merchantId: string;
   merchantName: string;
   label: string;
@@ -115,6 +127,11 @@ export function resolveOffer(offerId: string): Offer | null {
   if (ad) {
     const b = lidsBanner(ad[1]);
     return b ? { id: offerId, kind: "ad", merchantId: "lids", merchantName: "Lids", label: b.alt, href: bannerLink(b) } : null;
+  }
+  const link = /^link-([a-z0-9-]+)$/.exec(offerId);
+  if (link) {
+    const l = partnerLink(link[1]);
+    return l ? { id: offerId, kind: "link", merchantId: l.id, merchantName: l.merchantName, label: l.label, href: l.url } : null;
   }
   const t = /^team-([a-z0-9]+)-([a-z0-9-]+)$/.exec(offerId);
   if (t) {
