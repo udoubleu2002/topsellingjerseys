@@ -1,7 +1,7 @@
-# Refreshes data/promotions.json (Lids deals in the top bar) and data/products.json (Lids jersey photos, prices and
+# Refreshes data/promotions.json (Fanatics and Lids deals and promo codes, shown in the top bar and beside shop buttons) and data/products.json (Lids jersey photos, prices and
 # links on player pages) from the Impact.com partner API every morning and commits them, which redeploys the site.
 # Repository secrets: IMPACT_ACCOUNT_SID, IMPACT_AUTH_TOKEN, and IMPACT_LIDS_CAMPAIGN_ID (or AFFILIATE_DEEPLINK_LIDS).
-name: Daily Lids deals
+name: Daily Fanatics and Lids deals
 on:
   schedule:
     - cron: "15 11 * * *" # 6:15am US Eastern (standard time)
@@ -29,6 +29,7 @@ jobs:
           IMPACT_AUTH_TOKEN: ${{ secrets.IMPACT_AUTH_TOKEN }}
           IMPACT_LIDS_CAMPAIGN_ID: ${{ secrets.IMPACT_LIDS_CAMPAIGN_ID }}
           AFFILIATE_DEEPLINK_LIDS: ${{ secrets.AFFILIATE_DEEPLINK_LIDS }}
+          IMPACT_FANATICS_CAMPAIGN_ID: ${{ secrets.IMPACT_FANATICS_CAMPAIGN_ID }}
       - run: npm run products:sync -- --all
         if: ${{ !inputs.deals_only }}
         env:
@@ -44,6 +45,6 @@ jobs:
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"
           git add data/promotions.json data/products.json
-          git commit -m "Refresh Lids deals and jerseys $(date -u +%F)"
+          git commit -m "Refresh Fanatics and Lids deals and Lids jerseys $(date -u +%F)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

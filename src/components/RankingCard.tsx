@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "./DealNote";
 import type { Ranking } from "@/lib/schema";
 import { getPlayer, getTeam, getStatLine, getProducts, rankMovement, entryTeams } from "@/lib/data";
 import { playerOffers } from "@/lib/affiliate";
@@ -82,6 +83,7 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
             )}
             {products[0] && offer?.kind === "product" && <PriceTag product={products[0]} />}
             {secondary && <AltShop offer={secondary} product={products[0]} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_alt", page }} />}
+            {offer && <DealNote merchantId={offer.merchantId} league={ranking.league} />}
             <TrustNote merchant={offer?.merchantName} />
             <HaveJersey name={player.name} league={ranking.league} />
             <Link className="btn-ghost" href={href}>Player profile</Link>

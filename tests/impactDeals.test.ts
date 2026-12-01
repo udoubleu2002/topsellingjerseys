@@ -1,11 +1,23 @@
 import { describe, it, expect } from "vitest";
-import { adsToPromotions, campaignFromLink, mergePromotions, IMPACT_SOURCE, type ImpactAd } from "@/lib/impactDeals";
+import { adsToPromotions, FANATICS_DEALS, campaignFromLink, mergePromotions, IMPACT_SOURCE, type ImpactAd } from "@/lib/impactDeals";
 import { resolveOffer } from "@/lib/affiliate";
 import type { Promotion } from "@/lib/schema";
 
 const ad = (o: Partial<ImpactAd>): ImpactAd => ({ Id: 1, DealId: 10, DealState: "ACTIVE", DealName: "Deal", LandingPageUrl: "https://www.lids.com/nfl", StartDate: "2026-10-01T00:00:00-04:00", EndDate: null, ...o });
 
 describe("Impact Lids deals", () => {
+  it("turns Fanatics deals into Fanatics promotions and drops ones that land off fanatics.com", () => {
+    const out = adsToPromotions([
+      ad({ Id: 1, DealId: 77, DealName: "Cyber Week: 25% off sitewide", DealDefaultPromoCode: "CYBER25", DiscountPercent: 25, LandingPageUrl: "https://www.fanatics.com/", EndDate: "2026-12-07T23:59:00-05:00" }),
+      ad({ Id: 2, DealId: 78, DealName: "Lids page", LandingPageUrl: "https://www.lids.com/" }),
+    ], "2026-12-01", "2026-12-01", 8, FANATICS_DEALS);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toMatchObject({ id: "fanatics-deal-77", merchantId: "fanatics", code: "CYBER25", endDate: "2026-12-07" });
+  });
+  it("replaces deals saved under the old Lids-only marker", () => {
+    const old = { id: "lids-deal-1", merchantId: "lids", headline: "x", details: null, code: null, url: "https://www.lids.com/", startDate: "2026-11-28", endDate: "2026-12-05", leagues: [], source: "Impact.com partner API (Lids deals)", lastVerified: "2026-11-28" };
+    expect(mergePromotions([old], [], "2026-12-01")).toEqual([]);
+  });
   it("keeps active, running Lids deals once each, best savings first", () => {
     const out = adsToPromotions([
       ad({ Id: 1, DealId: 1, DealName: "Free shipping", DealType: "FREE_SHIPPING" }),

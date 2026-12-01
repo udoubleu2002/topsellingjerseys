@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "./DealNote";
 import type { League, Ranking } from "@/lib/schema";
 import { getLeagues, getCurrentRanking, getPlayer, getTeam, getProducts, entryTeams, reportStatus } from "@/lib/data";
 import { playerOffers } from "@/lib/affiliate";
@@ -225,6 +226,7 @@ function RailShop({ league, ranking, page }: { league: League; ranking: Ranking;
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank: 1, placement: "rail_shop", page }}>
         {offer.kind === "product" ? "Shop this jersey" : product ? `Shop at ${offer.merchantName}` : "Find this jersey"}
       </ShopButton>
+      <DealNote merchantId={offer.merchantId} league={league.id} compact />
       {secondary && <AltShop offer={secondary} product={product} ctx={{ league: league.id, playerId: p.id, rank: 1, placement: "rail_shop_alt", page }} />}
       <Link className="rail-more" href="/shop/">Shop every league&apos;s top sellers →</Link>
     </section>

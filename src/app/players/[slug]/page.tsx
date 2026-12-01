@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "@/components/DealNote";
 import { JerseyThumb } from "@/components/HomeBits";
 import { cityOfTeam, cityPath } from "@/lib/cities";
 import { StyleCompare, priceRange, ctaLabel, AltShop } from "@/components/ShopBits";
@@ -213,7 +214,9 @@ export default async function PlayerPage({ params }: Props) {
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
                     {ctaLabel(primary, jersey)}
                   </ShopButton>
+                  <DealNote merchantId={primary.merchantId} league={league.id} />
                   {secondary && <AltShop offer={secondary} product={jersey} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_alt", page }} />}
+                  {secondary && <DealNote merchantId={secondary.merchantId} league={league.id} compact />}
                   <TrustNote merchant={primary.merchantName} />
                   <GiftNote merchant={primary.merchantName} />
                   {primary.kind === "search" && <p className="shop-note">Opens {primary.merchantName} with every {player.name} jersey style, size and price.</p>}
