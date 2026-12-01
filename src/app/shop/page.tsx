@@ -4,14 +4,12 @@ import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { AffiliateNote } from "@/components/RankingHeader";
-import { ShopCard, TeamShopDirectory, ThrowbackCard, throwbackProducts, LegendCard } from "@/components/ShopBits";
+import { ShopCard, TeamShopDirectory } from "@/components/ShopBits";
 import { DealsBar } from "@/components/Deals";
 import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { abs } from "@/lib/config";
-import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath } from "@/lib/affiliate";
-import { ShopButton } from "@/components/ShopButton";
 
 export const metadata: Metadata = pageMeta({
   title: "Shop the Top Selling Jerseys in Every League",
@@ -21,10 +19,6 @@ export const metadata: Metadata = pageMeta({
 
 export default function ShopPage() {
   const leagues = getLeagues().map((league) => ({ league, ranking: getCurrentRanking(league.id) })).filter((x) => x.ranking);
-  const vintage = partnerLink("vintage");
-  const throwbacks = throwbackProducts();
-  const legends = getLegends().filter((l) => l.featured);
-  const lidsThrowback = getPartnerLinks().filter((l) => l.group === "throwback").map(partnerOffer).filter((o) => !!o);
   const crumbs = [{ name: "Home", href: "/" }, { name: "Shop", href: "/shop/" }];
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Shop the top selling jerseys", url: abs("/shop/") };
   return (

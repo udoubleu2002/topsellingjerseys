@@ -1,6 +1,7 @@
 import { AffiliateNote } from "@/components/RankingHeader";
 import { ThrowbackCard, throwbackProducts, LegendCard } from "@/components/ShopBits";
 import { ShopButton } from "@/components/ShopButton";
+import { getCities } from "@/lib/cities";
 import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath } from "@/lib/affiliate";
 
 /** True when there is anything to show in the vintage section. */
@@ -12,7 +13,11 @@ export function hasVintage() {
 export function VintageSection({ page = "vintage" }: { page?: string }) {
   const vintage = partnerLink("vintage");
   const throwbacks = throwbackProducts();
-  const legends = getLegends();
+  const all = getLegends();
+  const legends = all.filter((l) => l.featured);
+  const byCity = getCities()
+    .map((c) => ({ city: c, legends: all.filter((l) => l.city === c.slug) }))
+    .filter((x) => x.legends.length > 0);
   const lidsThrowback = getPartnerLinks().filter((l) => l.group === "throwback").map(partnerOffer).filter((o) => !!o);
   return (
     <>
@@ -29,6 +34,22 @@ export function VintageSection({ page = "vintage" }: { page?: string }) {
                 <ol className="shopcards" style={{ marginTop: 10 }}>
                   {legends.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="shop_legend" />)}
                 </ol>
+              </>
+            )}
+            {byCity.length > 0 && (
+              <>
+                <h3 style={{ marginTop: 28 }}>Throwback jerseys by city</h3>
+                <nav className="gd-chips" aria-label="Jump to a city" style={{ marginTop: 10 }}>
+                  {byCity.map(({ city }) => <a key={city.slug} href={`#tb-${city.slug}`}>{city.name}</a>)}
+                </nav>
+                {byCity.map(({ city, legends: ls }) => (
+                  <div key={city.slug} id={`tb-${city.slug}`} style={{ marginTop: 22, scrollMarginTop: 80 }}>
+                    <h4 style={{ fontSize: 20 }}>{city.name}</h4>
+                    <ol className="shopcards" style={{ marginTop: 10 }}>
+                      {ls.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="city_legend" />)}
+                    </ol>
+                  </div>
+                ))}
               </>
             )}
             {throwbacks.length > 0 && (
