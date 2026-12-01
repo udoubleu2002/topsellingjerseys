@@ -83,3 +83,39 @@ export function resolvePopularOffer(offerId: string): Offer | null {
   const entry = list?.entries.find((e) => e.id === m[2]);
   return list && entry ? popularOffer(list, entry) : null;
 }
+
+/** A jersey photo for one popular-list player, from the Lids Impact feeds (data/popular-products.json). */
+export interface PopularProduct {
+  title: string;
+  image: string;
+  merchantId: string;
+  affiliateUrl: string;
+  lastVerified: string;
+}
+let photos: Record<string, PopularProduct> | undefined;
+export function getPopularProduct(listId: string, entryId: string): PopularProduct | undefined {
+  if (!photos) {
+    const f = path.join(process.cwd(), "data", "popular-products.json");
+    photos = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).products as Record<string, PopularProduct>) : {};
+  }
+  return photos[`${listId}--${entryId}`];
+}
+
+const strip = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+/** Other ways a feed title names a country, club or school. */
+const GROUP_ALIASES: Record<string, string[]> = {
+  "united states": ["usa", "usmnt", "united states"],
+  "manchester city": ["manchester city", "man city"],
+  "manchester united": ["manchester united", "man utd", "man united"],
+  "dominican republic": ["dominican republic", "republica dominicana"],
+  "miami": ["miami hurricanes"],
+  "texas": ["texas longhorns"],
+  "duke": ["duke blue devils"],
+  "utah": ["utah utes"],
+};
+/** True when a feed title names the entry's country, club or school. */
+export function groupMatches(title: string, group: string): boolean {
+  const t = ` ${strip(title)} `;
+  const g = strip(group);
+  return (GROUP_ALIASES[g] ?? [g]).some((a) => t.includes(` ${a} `));
+}

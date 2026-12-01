@@ -19,17 +19,17 @@ export default function PopularJerseysPage() {
   return (
     <>
       <SiteHeader active="popular" />
-      <main id="main" data-page-type="pop-lists">
-        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Soccer & more", href: "/popular-jerseys/" }]} />
+      <main id="main" data-page-type="pl-lists">
+        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }]} />
         <header className="gd-band">
           <div className="wrap">
             <p className="gd-kicker">Updated weekly</p>
-            <h1 className="gd-band-h">Most popular soccer, college and World Baseball Classic jerseys</h1>
+            <h1 className="gd-band-h">Soccer, college &amp; WBC jerseys</h1>
             <p className="gd-band-dek">Each list started with current stars picked by our editors, and every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
           </div>
         </header>
         <section className="wrap section">
-          <ul className="pop-index">
+          <ul className="pl-index">
             {lists.map((l) => (
               <li key={l.id} style={{ "--lg": l.accent } as React.CSSProperties}>
                 <Link href={popularListPath(l)}><strong>{l.name}</strong></Link>
