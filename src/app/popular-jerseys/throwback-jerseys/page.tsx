@@ -7,8 +7,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { VintageSection, hasVintage } from "@/components/VintageSection";
 
 export const metadata: Metadata = pageMeta({
-  title: "Throwback Jerseys: Legends and Vintage Classics",
-  description: "Throwback and vintage jerseys of legends like Bo Jackson, Deion Sanders, Jerry Rice and Joe Montana, plus retro logos and colors.",
+  title: "Throwback Sports Jerseys: Vintage NFL, NBA, MLB & NHL Legends",
+  description: "The most searched throwback sports jerseys, from Deion Sanders's Cowboys and Michael Jordan's Bulls to Bo Jackson's Raiders. Vintage football, basketball, baseball and hockey jerseys by team and city.",
   path: "/popular-jerseys/throwback-jerseys/",
 });
 
@@ -21,9 +21,9 @@ export default function ThrowbackPage() {
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }, { name: "Throwback Jerseys", href: "/popular-jerseys/throwback-jerseys/" }]} />
         <header className="gd-band">
           <div className="wrap">
-            <p className="gd-kicker">Legends · Vintage</p>
-            <h1 className="gd-band-h">Throwback jerseys</h1>
-            <p className="gd-band-dek">Vintage jerseys of the legends and the retro logos fans still wear, from Bo Jackson to Joe Montana.</p>
+            <p className="gd-kicker">Vintage · Retro · Classic</p>
+            <h1 className="gd-band-h">Throwback sports jerseys</h1>
+            <p className="gd-band-dek">Vintage football, basketball, baseball and hockey jerseys of the legends, ordered by what fans search for most. Jump to <a href="#tb-nfl">NFL</a>, <a href="#tb-nba">NBA</a>, <a href="#tb-mlb">MLB</a> or <a href="#tb-nhl">NHL</a>.</p>
           </div>
         </header>
         <VintageSection page="vintage" />
