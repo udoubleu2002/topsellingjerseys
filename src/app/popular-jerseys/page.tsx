@@ -6,6 +6,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getLivePopularLists, popularListPath } from "@/lib/popularLists";
 import { fmtDate } from "@/lib/format";
+import { hasVintage } from "@/components/VintageSection";
+import { getLegends } from "@/lib/affiliate";
 
 export const metadata: Metadata = pageMeta({
   title: "Most Popular Soccer, College and World Baseball Classic Jerseys",
@@ -24,7 +26,7 @@ export default function PopularJerseysPage() {
         <header className="gd-band">
           <div className="wrap">
             <p className="gd-kicker">Updated weekly</p>
-            <h1 className="gd-band-h">Soccer, college &amp; WBC jerseys</h1>
+            <h1 className="gd-band-h">Soccer, college, WBC &amp; throwback jerseys</h1>
             <p className="gd-band-dek">Each list started with current stars picked by our editors, and every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
           </div>
         </header>
@@ -37,6 +39,13 @@ export default function PopularJerseysPage() {
                 <small>Updated {fmtDate(l.checkedDate!)}</small>
               </li>
             ))}
+            {hasVintage() && (
+              <li style={{ "--lg": "#d7a849" } as React.CSSProperties}>
+                <Link href="/popular-jerseys/throwback-jerseys/"><strong>Throwback</strong></Link>
+                <span>Legends: {getLegends().slice(0, 3).map((l) => l.name).join(", ")}</span>
+                <small>Legends and vintage classics</small>
+              </li>
+            )}
           </ul>
         </section>
       </main>
