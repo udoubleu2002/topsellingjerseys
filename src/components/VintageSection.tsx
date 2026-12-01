@@ -2,6 +2,7 @@ import { AffiliateNote } from "@/components/RankingHeader";
 import { LegendCard } from "@/components/ShopBits";
 import { ShopButton } from "@/components/ShopButton";
 import { getCities } from "@/lib/cities";
+import { CityJump } from "@/components/CityJump";
 import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath } from "@/lib/affiliate";
 
 /** True when there is anything to show in the vintage section. */
@@ -38,9 +39,9 @@ export function VintageSection({ page = "vintage" }: { page?: string }) {
             {byCity.length > 0 && (
               <>
                 <h3 style={{ marginTop: 28 }}>Throwback jerseys by city</h3>
-                <nav className="gd-chips" aria-label="Jump to a city" style={{ marginTop: 10 }}>
-                  {byCity.map(({ city }) => <a key={city.slug} href={`#tb-${city.slug}`}>{city.name}</a>)}
-                </nav>
+                <div style={{ marginTop: 10, maxWidth: 460, "--cx-char": "#20252b", "--cx-gold": "#d7a849", "--cx-navy-2": "#0f2236" } as React.CSSProperties}>
+                  <CityJump cities={byCity.map(({ city }) => ({ name: city.name, region: city.region, href: `#tb-${city.slug}` }))} />
+                </div>
                 {byCity.map(({ city, legends: ls }) => (
                   <div key={city.slug} id={`tb-${city.slug}`} style={{ marginTop: 22, scrollMarginTop: 80 }}>
                     <h4 style={{ fontSize: 20 }}>{city.name}</h4>
