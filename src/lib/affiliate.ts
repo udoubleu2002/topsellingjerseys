@@ -27,8 +27,26 @@ export interface Offer {
   product?: Product;
 }
 
-/** The retailer every Shop button uses unless a product listing names another. */
-export const DEFAULT_MERCHANT = "lids";
+/** The preferred retailer: Fanatics, the leagues' official online store. */
+export const PRIMARY_MERCHANT = "fanatics";
+/** The second choice, shown beside the primary link. Its product feed supplies the jersey photos and prices on file. */
+export const SECONDARY_MERCHANT = "lids";
+
+/** True when approved affiliate tracking for the merchant is set in the environment. */
+export function hasTracking(merchantId: string): boolean {
+  const merchant = getMerchant(merchantId);
+  if (!merchant) return false;
+  return !!process.env[`AFFILIATE_DEEPLINK_${merchant.id.toUpperCase()}`]?.includes("{url}") || !!process.env[merchant.affiliateEnv];
+}
+
+/**
+ * The retailer every Shop button uses unless a product listing names another. Fanatics takes over only once its tracking
+ * (AFFILIATE_DEEPLINK_FANATICS or AFFILIATE_PARAMS_FANATICS) is set, so the switch never sends untracked clicks;
+ * until then shop links stay with Lids exactly as before.
+ */
+export function defaultMerchant(): string {
+  return hasTracking(PRIMARY_MERCHANT) ? PRIMARY_MERCHANT : SECONDARY_MERCHANT;
+}
 
 /**
  * Applies approved affiliate tracking from the environment. Never invents parameters.
@@ -52,20 +70,34 @@ export function withAffiliate(rawUrl: string, merchantId: string): string {
  * slide sandals and socks when it has no jersey for that player, so when the team is known this opens the team's
  * jersey search instead: shoppers land on jerseys, never on other items.
  */
-export function searchOffer(player: Player, team: Team | undefined, merchantId = DEFAULT_MERCHANT): Offer | null {
+export function searchOffer(player: Player, team: Team | undefined, merchantId = defaultMerchant()): Offer | null {
   const merchant = getMerchant(merchantId);
   if (!merchant) return null;
-  const q = team ? `${team.name} jerseys` : `${player.name} jersey`;
+  // Fanatics' search finds player jerseys reliably, so it gets the player's name; at Lids the team search stays safer.
+  const byPlayer = !team || merchant.id === PRIMARY_MERCHANT;
+  const q = byPlayer ? `${player.name} jersey` : `${team.name} jerseys`;
   const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(q).replace(/%20/g, "+"));
   return {
     id: `search-${merchantId}-${player.id}`,
     kind: "search",
     merchantId,
     merchantName: merchant.name,
-    label: team ? `Shop ${team.name} jerseys at ${merchant.name}` : `Search ${player.name} jerseys at ${merchant.name}`,
+    label: byPlayer ? `Search ${player.name} jerseys at ${merchant.name}` : `Shop ${team.name} jerseys at ${merchant.name}`,
     href: withAffiliate(raw, merchantId),
   };
 }
+
+/**
+ * The shop links for one player. Primary: a listing from the default retailer when one is on file, otherwise that
+ * retailer's search for the player's jerseys. Secondary: a listing from another retailer (the Lids feed), with its photo
+ * and price, offered as the alternative. While Lids is the default this is the same single link as before.
+ */
+export function playerOffers(player: Player, team: Team | undefined, product?: Product): { primary: Offer | null; secondary: Offer | null } {
+  const main = defaultMerchant();
+  if (product && product.merchantId === main) return { primary: productOffer(product), secondary: null };
+  return { primary: searchOffer(player, team, main), secondary: product ? productOffer(product) : null };
+}
+export const playerOffer = (player: Player, team: Team | undefined, product?: Product) => playerOffers(player, team, product).primary;
 
 export function productOffer(p: Product): Offer | null {
   const merchant = getMerchant(p.merchantId);
@@ -82,7 +114,7 @@ export function productOffer(p: Product): Offer | null {
 }
 
 /** A retailer search for a team's jerseys and gear. */
-export function teamOffer(team: Pick<Team, "id" | "name">, merchantId = DEFAULT_MERCHANT): Offer | null {
+export function teamOffer(team: Pick<Team, "id" | "name">, merchantId = defaultMerchant()): Offer | null {
   const merchant = getMerchant(merchantId);
   if (!merchant) return null;
   const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(`${team.name} jerseys`).replace(/%20/g, "+"));
@@ -96,7 +128,7 @@ export function promoOffer(p: Promotion): Offer | null {
 }
 
 /** A retailer search for the player an article covers (the player may not be in players.json). */
-export function articleOffer(a: Pick<Article, "slug" | "shopQuery" | "player">, merchantId = DEFAULT_MERCHANT): Offer | null {
+export function articleOffer(a: Pick<Article, "slug" | "shopQuery" | "player">, merchantId = defaultMerchant()): Offer | null {
   const merchant = getMerchant(merchantId);
   if (!merchant) return null;
   const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(a.shopQuery).replace(/%20/g, "+"));
@@ -104,7 +136,7 @@ export function articleOffer(a: Pick<Article, "slug" | "shopQuery" | "player">, 
 }
 
 /** A retailer search for the player or team a daily story covers. */
-export function storyOffer(s: Pick<Story, "slug" | "shopQuery" | "subject">, merchantId = DEFAULT_MERCHANT): Offer | null {
+export function storyOffer(s: Pick<Story, "slug" | "shopQuery" | "subject">, merchantId = defaultMerchant()): Offer | null {
   const merchant = getMerchant(merchantId);
   if (!merchant) return null;
   const raw = merchant.searchUrlTemplate.replace("{query}", encodeURIComponent(s.shopQuery).replace(/%20/g, "+"));

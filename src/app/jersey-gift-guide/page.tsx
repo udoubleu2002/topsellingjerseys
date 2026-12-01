@@ -11,7 +11,8 @@ import { Faq } from "@/components/Faq";
 import { DealsBar } from "@/components/Deals";
 import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking, getPlayer, getProducts, getTeam } from "@/lib/data";
-import { productOffer } from "@/lib/affiliate";
+import { playerOffers } from "@/lib/affiliate";
+import { AltShop } from "@/components/ShopBits";
 import { productStyle } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
 import { fmtShortDate } from "@/lib/format";
@@ -69,8 +70,8 @@ function PickCards({ picks, placement, tag }: { picks: Pick[]; placement: string
     <ol className="shopcards">
       {picks.map(({ league, rank, product: prod }) => {
         const p = getPlayer(prod.playerId)!;
-        const offer = productOffer(prod);
         const team = getTeam(prod.teamId ?? p.teamId ?? p.lastTeamId);
+        const { primary: offer, secondary } = playerOffers(p, team, prod);
         if (!offer) return null;
         const label = tag?.(prod);
         return (
@@ -81,9 +82,10 @@ function PickCards({ picks, placement, tag }: { picks: Pick[]; placement: string
               <Link className="shopcard-name" href={`/players/${p.slug}/`}>{p.name}</Link>
               <span className="shopcard-team">{team?.name}</span>
               {label && <span className="shopcard-tags"><span>{label}</span></span>}
-              <PriceTag product={prod} />
+              {offer.kind === "product" && <PriceTag product={prod} />}
             </span>
-            <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page: "gift_guide" }}>Shop this jersey</ShopButton>
+            <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page: "gift_guide" }}>{offer.kind === "product" ? "Shop this jersey" : `Shop at ${offer.merchantName}`}</ShopButton>
+            {secondary && <AltShop offer={secondary} product={prod} ctx={{ league: league.id, playerId: p.id, rank, placement: `${placement}_alt`, page: "gift_guide" }} />}
           </li>
         );
       })}

@@ -2548,3 +2548,9 @@ body:has(.mobile-menu[open]) .consent { display: none; }
 .gift-note { display: grid; gap: 6px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
 .gift-note strong { color: var(--ink); }
 .gift-ship { padding: 6px 10px; border-radius: 6px; background: color-mix(in srgb, var(--accent, #d9a441) 14%, transparent); }
+
+/* Second-choice retailer under a primary shop button ("Also at Lids: $124.99"). */
+.alt-shop { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin-top: 6px; font: 600 13px/1.3 var(--f-body); color: var(--muted, #475569); text-decoration: underline; text-underline-offset: 2px; }
+.alt-shop b { color: var(--ink); }
+.alt-shop s { font-weight: 400; margin-left: 5px; }
+.alt-shop:hover { color: var(--ink); }

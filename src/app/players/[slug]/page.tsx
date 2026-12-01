@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { JerseyThumb } from "@/components/HomeBits";
 import { cityOfTeam, cityPath } from "@/lib/cities";
-import { StyleCompare, priceRange, ctaLabel } from "@/components/ShopBits";
+import { StyleCompare, priceRange, ctaLabel, AltShop } from "@/components/ShopBits";
 import { getStories, storyPath } from "@/lib/stories";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -34,7 +34,7 @@ import {
   getPlayers, getPlayerBySlug, getLeague, getTeam, getMerchant, getAppearances, getLatestAppearance, getStatLine, getProducts, getPlayer,
   isIndexable, teamLabel, teamPlayers, loadStore, reportStatus,
 } from "@/lib/data";
-import { productOffer, searchOffer } from "@/lib/affiliate";
+import { productOffer, searchOffer, playerOffers } from "@/lib/affiliate";
 import { abs, site } from "@/lib/config";
 import { age, fmtDate, fmtShortDate, period } from "@/lib/format";
 import { getProfile } from "@/lib/profiles";
@@ -81,7 +81,7 @@ export default async function PlayerPage({ params }: Props) {
   const current = jerseys.filter((p) => p.teamId === player.teamId);
   const pool = current.length ? current : jerseys;
   const jersey = [...pool].filter((p) => p.price !== null && p.image).sort((a, b) => a.price! - b.price!)[0] ?? pool[0];
-  const primary = jersey ? productOffer(jersey) : searchOffer(player, team);
+  const { primary, secondary } = playerOffers(player, team, jersey);
   const search = searchOffer(player, team);
   const page = `player_${player.id}`;
   const profile = getProfile(player.id);
@@ -204,7 +204,7 @@ export default async function PlayerPage({ params }: Props) {
             </div>
             <aside className="buybox" aria-labelledby="buy-h">
               <h2 id="buy-h">Shop {player.name} Jerseys</h2>
-              {jersey && <PriceTag product={jersey} />}
+              {jersey && primary?.kind === "product" && <PriceTag product={jersey} />}
               {range && range.count > 1 && (
                 <p className="buy-range">{range.count} jersey styles{range.priced > 1 && range.min !== range.max ? `, ${money(range.min)} to ${money(range.max)}` : ""} · <a href="#shop-h">compare</a></p>
               )}
@@ -213,8 +213,9 @@ export default async function PlayerPage({ params }: Props) {
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
                     {ctaLabel(primary, jersey)}
                   </ShopButton>
+                  {secondary && <AltShop offer={secondary} product={jersey} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_alt", page }} />}
                   <TrustNote merchant={primary.merchantName} />
-                  <GiftNote />
+                  <GiftNote merchant={primary.merchantName} />
                   {primary.kind === "search" && <p className="shop-note">Opens {primary.merchantName} with every {player.name} jersey style, size and price.</p>}
                 </>
               ) : (

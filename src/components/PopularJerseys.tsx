@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getProducts, getTeam } from "@/lib/data";
-import { productOffer } from "@/lib/affiliate";
+import { playerOffer } from "@/lib/affiliate";
 import { priorityPlayers } from "@/lib/buyerIntent";
 import { promotableJerseys } from "@/lib/stories";
 import { ShopButton } from "./ShopButton";
@@ -20,7 +20,7 @@ export function PopularJerseys({ league, exclude = [], page, boxClass = "rail-bo
       <ul className="pop-list">
         {players.map((p) => {
           const product = promotableJerseys(getProducts(p.id), p)[0];
-          const offer = product ? productOffer(product) : null;
+          const offer = product ? playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), product) : null;
           return (
             <li key={p.id}>
               <JerseyThumb player={p} teamId={p.teamId} size={40} className="pop-thumb" />

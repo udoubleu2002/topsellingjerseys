@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { League, Ranking } from "@/lib/schema";
 import { getLeagues, getCurrentRanking, getPlayer, getTeam, getProducts, entryTeams, reportStatus } from "@/lib/data";
-import { productOffer, searchOffer } from "@/lib/affiliate";
+import { playerOffers } from "@/lib/affiliate";
 import { jerseyImg } from "@/lib/img";
 import { topRisers, pageviewTrending } from "@/lib/trending";
 import { ShopButton } from "./ShopButton";
+import { AltShop } from "./ShopBits";
 import { JerseyThumb } from "./HomeBits";
 import { fmtShortDate } from "@/lib/format";
 import { getLatestNews } from "@/lib/news";
@@ -206,7 +207,7 @@ function RailShop({ league, ranking, page }: { league: League; ranking: Ranking;
   const p = getPlayer(e.playerId)!;
   const jerseys = getProducts(p.id).filter((x) => x.productType === "jersey");
   const product = jerseys.find((x) => x.image && x.teamId === (p.teamId ?? e.teamIdAtReport)) ?? jerseys.find((x) => x.image) ?? jerseys[0];
-  const offer = product ? productOffer(product) : searchOffer(p, getTeam(p.teamId ?? p.lastTeamId));
+  const { primary: offer, secondary } = playerOffers(p, getTeam(p.teamId ?? p.lastTeamId), product);
   if (!offer) return null;
   const team = getTeam(product?.teamId ?? p.teamId ?? p.lastTeamId);
   const price = product?.price && product.currency ? new Intl.NumberFormat("en-US", { style: "currency", currency: product.currency }).format(product.price) : null;
@@ -218,12 +219,13 @@ function RailShop({ league, ranking, page }: { league: League; ranking: Ranking;
         <div>
           <Link className="rail-shop-name" href={`/players/${p.slug}/`}>{p.name}</Link>
           <span className="rail-team">{team?.name}</span>
-          {price && <span className="rail-shop-price">{price} <small>checked {fmtShortDate(product!.lastVerified)}</small></span>}
+          {price && offer.kind === "product" && <span className="rail-shop-price">{price} <small>checked {fmtShortDate(product!.lastVerified)}</small></span>}
         </div>
       </div>
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank: 1, placement: "rail_shop", page }}>
-        {product ? "Shop this jersey" : "Find this jersey"}
+        {offer.kind === "product" ? "Shop this jersey" : product ? `Shop at ${offer.merchantName}` : "Find this jersey"}
       </ShopButton>
+      {secondary && <AltShop offer={secondary} product={product} ctx={{ league: league.id, playerId: p.id, rank: 1, placement: "rail_shop_alt", page }} />}
       <Link className="rail-more" href="/shop/">Shop every league&apos;s top sellers →</Link>
     </section>
   );
