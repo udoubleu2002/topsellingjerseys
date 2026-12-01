@@ -24,7 +24,7 @@ async function fetchAds(campaign: string): Promise<ImpactAd[]> {
   const ads: ImpactAd[] = [];
   const auth = `Basic ${Buffer.from(`${sid}:${token}`).toString("base64")}`;
   let next: string | null = `/Mediapartners/${sid}/Ads?CampaignId=${campaign}&PageSize=200`;
-  for (let page = 0; next && page < 10; page++) {
+  for (let page = 0; next && page < 25; page++) {
     const res = await fetch(`https://api.impact.com${next}`, { headers: { Authorization: auth, Accept: "application/json" } });
     if (!res.ok) throw new Error(`Impact API ${res.status}: ${(await res.text()).slice(0, 300)}`);
     const body = (await res.json()) as { Ads?: ImpactAd[]; "@nextpageuri"?: string };
@@ -79,6 +79,11 @@ async function main() {
     console.log(`ad types: ${count(ads.map((a) => a.Type))}`);
     console.log(`${withDeal.length} ads carry a deal; deal states: ${count(withDeal.map((a) => a.DealState))}; deal types: ${count(withDeal.map((a) => a.DealType))}`);
     for (const a of withDeal.slice(0, 15)) console.log(`deal  ${a.DealId} | ${clip(a.DealName)} | code ${a.DealDefaultPromoCode ?? "-"} | ${day(a.StartDate)} to ${day(a.EndDate)} | ${host(a.LandingPageUrl)}`);
+    // Coupon ads can carry a code without a deal; list their fields so the log shows what Impact sends.
+    for (const c of ads.filter((a) => a.Type === "COUPON").slice(0, 5)) {
+      const fields = Object.entries(c as unknown as Record<string, unknown>).filter(([k, v]) => v !== null && v !== "" && typeof v !== "object" && !/^(TrackingLink|Code|Uri|IFrame|.*Html)$/i.test(k)).map(([k, v]) => `${k}=${clip(v)}`);
+      console.log(`coupon ${c.Id} | ${fields.join(" | ")}`);
+    }
     await probe("Deals", r.campaign);
     await probe("PromoCodes", r.campaign);
     const mine = adsToPromotions(ads, today, today, 8, r);
