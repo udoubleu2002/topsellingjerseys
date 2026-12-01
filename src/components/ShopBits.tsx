@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "./DealNote";
 import type { League, Product, Ranking } from "@/lib/schema";
 import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
 import { teamOffer, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
@@ -70,6 +71,7 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page }}>
         {own ? "Shop this jersey" : `Shop at ${offer.merchantName}`}
       </ShopButton>
+      <DealNote merchantId={offer.merchantId} league={league.id} compact />
       {secondary && <AltShop offer={secondary} product={product} ctx={{ league: league.id, playerId: p.id, rank, placement: `${placement}_alt`, page }} />}
     </li>
   );

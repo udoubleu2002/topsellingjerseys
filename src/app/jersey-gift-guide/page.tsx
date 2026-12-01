@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "@/components/DealNote";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -85,6 +86,7 @@ function PickCards({ picks, placement, tag }: { picks: Pick[]; placement: string
               {offer.kind === "product" && <PriceTag product={prod} />}
             </span>
             <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page: "gift_guide" }}>{offer.kind === "product" ? "Shop this jersey" : `Shop at ${offer.merchantName}`}</ShopButton>
+            <DealNote merchantId={offer.merchantId} league={league.id} compact />
             {secondary && <AltShop offer={secondary} product={prod} ctx={{ league: league.id, playerId: p.id, rank, placement: `${placement}_alt`, page: "gift_guide" }} />}
           </li>
         );

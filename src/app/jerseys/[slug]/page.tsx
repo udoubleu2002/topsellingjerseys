@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DealNote } from "@/components/DealNote";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
@@ -99,6 +100,7 @@ export default async function ArticlePage({ params }: Props) {
               {offer ? (
                 <>
                   <ShopButton offer={offer} ctx={{ league: league.id, playerId: a.slug, placement: "article_shop", page }}>{a.shopLabel.replace(/\bat Lids\b/, `at ${offer.merchantName}`)}</ShopButton>
+                  <DealNote merchantId={offer.merchantId} league={league.id} />
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {a.player} jerseys, with every style, size and price they carry.</p>
                 </>
