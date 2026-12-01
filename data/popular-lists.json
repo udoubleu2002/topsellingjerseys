@@ -1,0 +1,49 @@
+{
+  "note": "Player jerseys for sections without a published league ranking. Each list starts in the order of its published sources, then scripts/weekly-popular-lists.ts reorders it every week by Fanatics sales through our links (Impact SubId1 = pl_<entry id>). Shown without numbers. A list with no entries is hidden until it has some.",
+  "lists": [
+    {
+      "id": "international-soccer",
+      "name": "International Soccer",
+      "slug": "international-soccer-jerseys",
+      "accent": "#0f8a6a",
+      "kicker": "National teams \u00b7 Soccer",
+      "groupLabel": "Country",
+      "sources": [],
+      "checkedDate": null,
+      "entries": []
+    },
+    {
+      "id": "premier-league",
+      "name": "Premier League",
+      "slug": "premier-league-jerseys",
+      "accent": "#5b2a86",
+      "kicker": "English Premier League \u00b7 Soccer",
+      "groupLabel": "Club",
+      "sources": [],
+      "checkedDate": null,
+      "entries": []
+    },
+    {
+      "id": "college",
+      "name": "College",
+      "slug": "college-jerseys",
+      "accent": "#b5502b",
+      "kicker": "NCAA \u00b7 Football and basketball",
+      "groupLabel": "School",
+      "sources": [],
+      "checkedDate": null,
+      "entries": []
+    },
+    {
+      "id": "world-baseball-classic",
+      "name": "World Baseball Classic",
+      "slug": "world-baseball-classic-jerseys",
+      "accent": "#1c4f9c",
+      "kicker": "World Baseball Classic \u00b7 Baseball",
+      "groupLabel": "Country",
+      "sources": [],
+      "checkedDate": null,
+      "entries": []
+    }
+  ]
+}

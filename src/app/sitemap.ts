@@ -5,6 +5,7 @@ import { isSearchIndexable } from "@/lib/indexing";
 import { articlePath, getArticles } from "@/lib/articles";
 import { getStories, storyPath } from "@/lib/stories";
 import { getCities, cityPath } from "@/lib/cities";
+import { getLivePopularLists, popularListPath } from "@/lib/popularLists";
 
 export const dynamic = "force-static";
 
@@ -15,6 +16,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (r) out.push({ url: abs(`/${l.slug}/`), lastModified: r.lastVerified, changeFrequency: "weekly", priority: 0.9 });
   }
   for (const p of getPlayers().filter(isSearchIndexable)) out.push({ url: abs(`/players/${p.slug}/`), lastModified: p.lastVerified, changeFrequency: "weekly", priority: 0.7 });
+  const carts = getLivePopularLists();
+  if (carts.length) out.push({ url: abs("/popular-jerseys/"), lastModified: carts.map((l) => l.checkedDate!).sort().at(-1), changeFrequency: "weekly", priority: 0.8 });
+  for (const l of carts) out.push({ url: abs(popularListPath(l)), lastModified: l.checkedDate!, changeFrequency: "weekly", priority: 0.85 });
   out.push({ url: abs("/best-selling-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.85 });
   const articles = getArticles();
   if (articles.length) out.push({ url: abs("/jerseys/"), lastModified: articles.map((a) => a.lastVerified).sort().at(-1), changeFrequency: "weekly", priority: 0.7 });

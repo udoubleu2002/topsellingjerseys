@@ -4,6 +4,7 @@
  */
 import { loadStore } from "../src/lib/data";
 import { checkStore, checkArticles, checkProfiles, checkNews, checkStories } from "../src/lib/validate";
+import { checkPopularLists } from "../src/lib/popularLists";
 import { loadArticles } from "../src/lib/articles";
 import { loadProfiles } from "../src/lib/profiles";
 import { loadNews } from "../src/lib/news";
@@ -24,6 +25,7 @@ try {
   errors.push(...art.errors);
   warnings.push(...art.warnings);
   errors.push(...checkProfiles(profiles, store).errors);
+  errors.push(...checkPopularLists().map((e) => `data/popular-lists.json: ${e}`));
   const stories = checkStories(loadStories(), store, loadArticles());
   errors.push(...stories.errors);
   warnings.push(...stories.warnings);

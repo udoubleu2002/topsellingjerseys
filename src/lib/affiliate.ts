@@ -3,6 +3,7 @@ import { getAnyTeam, getMerchant, getPlayer, getTeam, loadStore } from "./data";
 import { getArticle, type Article } from "./articles";
 import { getStory, type Story } from "./stories";
 import { bannerLink, lidsBanner } from "./lidsAds";
+import { resolvePopularOffer } from "./popularLists";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -172,6 +173,7 @@ export function resolveOffer(offerId: string): Offer | null {
     const b = lidsBanner(ad[1]);
     return b ? { id: offerId, kind: "ad", merchantId: "lids", merchantName: "Lids", label: b.alt, href: bannerLink(b) } : null;
   }
+  if (offerId.startsWith("pop-")) return resolvePopularOffer(offerId);
   const link = /^link-([a-z0-9-]+)$/.exec(offerId);
   if (link) {
     const l = partnerLink(link[1]);

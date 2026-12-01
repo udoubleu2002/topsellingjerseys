@@ -1,0 +1,38 @@
+# Weekly popular lists (international soccer, Premier League, college, World Baseball Classic): reorders
+# data/popular-lists.json by the last 28 days of Fanatics sales through our links (Impact), then commits, which
+# redeploys the site. Needs IMPACT_ACCOUNT_SID and IMPACT_AUTH_TOKEN as repository secrets.
+name: Weekly popular lists
+on:
+  schedule:
+    - cron: "30 12 * * 1" # Mondays, 7:30am US Eastern (standard time)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run popular:weekly
+        env:
+          IMPACT_ACCOUNT_SID: ${{ secrets.IMPACT_ACCOUNT_SID }}
+          IMPACT_AUTH_TOKEN: ${{ secrets.IMPACT_AUTH_TOKEN }}
+          IMPACT_FANATICS_CAMPAIGN_ID: ${{ vars.IMPACT_FANATICS_CAMPAIGN_ID }}
+      - run: npm run validate
+      - name: Commit if the lists changed
+        run: |
+          git add data/popular-lists.json
+          git diff --cached --quiet && { echo "No change."; exit 0; }
+          git config user.name "popular-lists-bot"
+          git config user.email "popular-lists-bot@users.noreply.github.com"
+          git commit -m "Weekly popular lists $(date -u +%F)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+concurrency:
+  group: weekly-popular-lists
+  cancel-in-progress: true
