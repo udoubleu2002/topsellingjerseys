@@ -170,7 +170,8 @@
       "years": "1989–1999",
       "city": "seattle",
       "featured": true,
-      "query": "Ken Griffey Jr. Mariners jersey"
+      "query": "Ken Griffey Jr. Mariners jersey",
+      "photoPrefer": "Cooperstown|19\\d\\d|Authentic Jersey|Home"
     },
     {
       "slug": "derek-jeter",
@@ -1303,7 +1304,8 @@
       "teamId": "green-bay-packers",
       "number": "4",
       "years": "1992–2007",
-      "city": "green-bay"
+      "city": "green-bay",
+      "photoPrefer": "Favre Green "
     },
     {
       "slug": "reggie-white-packers",

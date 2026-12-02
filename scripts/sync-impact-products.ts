@@ -240,12 +240,17 @@ async function syncLegends(dryRun: boolean) {
   let found = 0;
   for (const g of getLegends()) {
     const nick = g.team.split(" ").pop()!;
+    const prefer = g.photoPrefer ? new RegExp(g.photoPrefer, "i") : null;
     let items: ImpactItem[] = [];
     const ok = (i: ImpactItem, cat: string) =>
       String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
       !!i.Name && namesPlayer(i.Name, g.name) && isJersey(i.Name, g.name) && has(i.Name, nick) && !!https(i.ImageUrl) && !!https(i.Url);
     const rank = (i: ImpactItem) =>
-      (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0) + (isRender(i) ? 8 : 0);
+      (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0) + (isRender(i) ? 8 : 0) +
+      // Game jerseys over practice and fashion tops; a legend's preferred look (data/legends.json photoPrefer) first.
+      (/batting practice|\bpractice\b|pullover|warm-?up|hoodie|t-shirt|fashion|salute to service/i.test(i.Name!) ? 3 : 0) +
+      (/big ?& ?tall/i.test(i.Name!) ? 1 : 0) +
+      (prefer && !prefer.test(i.Name!) ? 1 : 0);
     let pick: ImpactItem | undefined;
     let merchantId = "lids";
     for (const q of [g.query ?? `${g.name} ${g.team} jersey`, `${g.name} throwback jersey`, `${g.name} jersey`]) {
