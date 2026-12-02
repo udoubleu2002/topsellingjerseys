@@ -25,6 +25,8 @@ export type Legend = {
   featured?: boolean;
   /** Retailer search, when the name alone would mix up teams (e.g. "Joe Montana Chiefs jersey"). */
   query?: string;
+  /** Words (a regular expression) the jersey photo should match, e.g. "Green" for Favre's home jersey. Used by the product sync. */
+  photoPrefer?: string;
 };
 let legendCache: Legend[] | undefined;
 /** Legends listed on a city page, in file order: only those whose jersey is in the feed. */
