@@ -3,6 +3,7 @@ import path from "node:path";
 import { getLegends, type Legend } from "@/lib/affiliate";
 import { hasLegendJersey } from "@/lib/popularLists";
 import { getTeam } from "@/lib/data";
+import { abs } from "@/lib/config";
 
 type Demand = { players: Record<string, number>; teams: Record<string, number> };
 const teamIds = () => Object.keys(demand().teams);
@@ -128,3 +129,45 @@ export const THROWBACK_LINES: Record<string, string> = {
   mlb: "Throwback baseball jerseys come from the Cooperstown Collection, made by Mitchell & Ness and Nike, with the logos and colors the team wore in that player's years.",
   nhl: "Mitchell & Ness Blue Line and Power Play jerseys are the NHL's licensed throwbacks, with the crest and colors of the player's era.",
 };
+
+// ---- Decade pages: "90s jerseys" and "80s jerseys" ----------------------------------------------------------------
+
+export type Decade = { start: number; slug: string; label: string; title: string; h1: string; dek: string };
+export const DECADES: Decade[] = [
+  {
+    start: 1990, slug: "90s-jerseys", label: "90s jerseys",
+    title: "90s Jerseys: Vintage 1990s NFL, NBA, MLB & NHL Throwbacks",
+    h1: "90s jerseys: throwbacks of the 1990s legends",
+    dek: "The decade of Jordan's Bulls, the Cowboys dynasty, Griffey's swing and baggy Champion jerseys. Every 1990s legend with a throwback in stock today, most searched first.",
+  },
+  {
+    start: 1980, slug: "80s-jerseys", label: "80s jerseys",
+    title: "80s Jerseys: Vintage 1980s NFL, NBA, MLB & NHL Throwbacks",
+    h1: "80s jerseys: throwbacks of the 1980s legends",
+    dek: "Magic and Bird, Montana and Payton, Gretzky's Oilers and Bo Jackson's Raiders. Every 1980s legend with a throwback in stock today, most searched first.",
+  },
+];
+const yearSpan = (years: string) => { const m = years.match(/\d{4}/g); return m ? [Number(m[0]), Number(m[m.length - 1])] : null; };
+/** Legends who played at least three seasons of the decade with that team, most searched first. */
+export function decadeLegends(start: number): Legend[] {
+  return byDemand(getLegends().filter((l) => {
+    const s = yearSpan(l.years);
+    return !!s && hasLegendJersey(l.slug) && Math.min(s[1], start + 9) - Math.max(s[0], start) >= 2;
+  }));
+}
+export const decadeBySlug = (slug: string) => DECADES.find((d) => d.slug === slug);
+export const decadePath = (d: Decade) => `${THROWBACK_BASE}${d.slug}/`;
+
+/** "Michael Jordan's Bulls No. 23, Deion Sanders's Cowboys No. 21 and Bo Jackson's Raiders No. 34": a quotable answer line. */
+export function topLine(ls: Legend[], n = 3): string {
+  const parts = ls.slice(0, n).map((l) => `${l.name}'s ${teamNickname(l.team)} No. ${l.number}`);
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}` : parts[0] ?? "";
+}
+
+/** schema.org ItemList of legend pages (or searches), for search engines and AI answers. */
+export function legendItemList(name: string, url: string, ls: Legend[]) {
+  return {
+    "@context": "https://schema.org", "@type": "ItemList", name, url: abs(url),
+    itemListElement: ls.slice(0, 30).map((l, i) => ({ "@type": "ListItem", position: i + 1, name: legendJerseyName(l), ...(legendPagePath(l) ? { url: abs(legendPagePath(l)!) } : {}) })),
+  };
+}
