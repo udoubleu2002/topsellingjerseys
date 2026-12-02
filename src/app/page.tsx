@@ -36,8 +36,8 @@ export default function Home() {
   const stories = getStories().slice(0, 5);
   const throwbacks = getLegendPages();
   const lists = getLivePopularLists();
-  // Shop cards: a jersey photo of each league's No. 1, one per College / Premier League / WBC list, and the deepest discounts.
-  const leaders = leagues.flatMap(({ league, ranking }) => {
+  // Shop cards: a jersey photo of the NFL, NBA and MLB No. 1, one per College / Premier League / WBC list, and the deepest discounts.
+  const leaders = leagues.filter(({ league }) => ["nfl", "nba", "mlb"].includes(league.id)).flatMap(({ league, ranking }) => {
     const p = getPlayer(ranking!.entries[0]?.playerId ?? "");
     const j = p ? getProducts(p.id).filter((x) => x.productType === "jersey" && x.image) : [];
     const prod = j.find((x) => x.teamId === p?.teamId) ?? j[0];
@@ -91,7 +91,7 @@ export default function Home() {
         <section className="wrap section home-shop" aria-labelledby="shop-now-h" style={{ paddingBottom: 0 }}>
           <div className="sec-head">
             <p className="sec-k">Shop jerseys</p>
-            <h2 id="shop-now-h" className="sec-h">Deals, current stars and throwbacks</h2>
+            <h2 id="shop-now-h" className="sec-h">Current deals, throwbacks and stars</h2>
           </div>
           <ul className="pl-index">
             <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
@@ -104,7 +104,7 @@ export default function Home() {
             <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>
               {leaders.length > 0 && <span className="pl-thumbs">{leaders.map((x) => <img key={x.league.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.player.name}, No. 1 in the ${x.league.name}`} width={96} height={96} decoding="async" />)}</span>}
               <Link href="/best-selling-jerseys/"><strong>Best sellers now</strong></Link>
-              <span>No. 1 in each league: {leaders.map((x) => x.player.name).join(", ")}</span>
+              <span>No. 1 in the NFL, NBA and MLB: {leaders.map((x) => x.player.name).join(", ")}</span>
               <small>The top sellers in every league</small>
             </li>
             {throwbacks.length > 0 && (
