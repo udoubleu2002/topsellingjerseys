@@ -94,8 +94,9 @@ export default function Home() {
             <h2 id="shop-now-h" className="sec-h">Current deals, throwbacks and stars</h2>
           </div>
           <ul className="pl-index">
-            <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
+            <li className="pl-deals" style={{ "--lg": "#d7a849" } as React.CSSProperties}>
               {deals.length > 0 && <span className="pl-thumbs">{deals.map((x) => <img key={x.id} {...jerseyImg(x.image!.url, 96)} alt={x.image!.alt || x.title} width={96} height={96} decoding="async" />)}</span>}
+              <span className="pl-deals-tag">Today&apos;s deals</span>
               <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
               {codes.map((p) => <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline} at {getMerchant(p.merchantId)?.name}</span>)}
               <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
