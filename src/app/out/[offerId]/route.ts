@@ -6,7 +6,10 @@ import { fromPage, isAutomated, sendClick } from "@/lib/deskClick";
 export const dynamic = "force-dynamic";
 
 
-const IMPACT = /(^|\.)7q8j\.net$/i;
+/** Impact click hosts: Lids' 7q8j.net, a brand's "<brand>.<6 letters>.net" vanity domain (Fanatics), or sjv.io / pxf.io. */
+const IMPACT = /(^|\.)(7q8j\.net|sjv\.io|pxf\.io)$|^[a-z0-9-]+\.[a-z0-9]{6}\.net$/i;
+/** Impact tracking links on any brand's own short domain (Fanatics uses its own): /c/<partner>/<ad>/<campaign>. */
+const IMPACT_PATH = /^\/c\/\d+\/\d+\/\d+\/?$/;
 const CJ = /(^|\.)(kqzyfj\.com|anrdoezrs\.net|jdoqocy\.com|tkqlhce\.com|dpbolvw\.net)$/i;
 
 /** A short random click reference: "t" for TopSellingJerseys, then 11 letters and digits. */
@@ -28,8 +31,9 @@ function setParam(href: string, name: string, value: string) {
  */
 function tagged(href: string, page: string, at: string): { href: string; ref: string } {
   let host = "";
-  try { host = new URL(href).hostname; } catch { return { href, ref: "" }; }
-  if (IMPACT.test(host)) {
+  let pathname = "";
+  try { ({ hostname: host, pathname } = new URL(href)); } catch { return { href, ref: "" }; }
+  if (IMPACT.test(host) || IMPACT_PATH.test(pathname)) {
     const ref = newRef();
     let h = setParam(setParam(href, "subId2", ref), "subId3", page.toLowerCase().replace(/(.)\/+$/, "$1").replace(/\//g, "~").slice(0, 80));
     // subId1 is the button that was clicked (player_hero, story_shop, sticky_mobile...), so Impact's reports show which placements sell.
