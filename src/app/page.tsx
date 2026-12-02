@@ -91,9 +91,16 @@ export default function Home() {
         <section className="wrap section home-shop" aria-labelledby="shop-now-h" style={{ paddingBottom: 0 }}>
           <div className="sec-head">
             <p className="sec-k">Shop jerseys</p>
-            <h2 id="shop-now-h" className="sec-h">Current stars, throwbacks and deals</h2>
+            <h2 id="shop-now-h" className="sec-h">Deals, current stars and throwbacks</h2>
           </div>
           <ul className="pl-index">
+            <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
+              {deals.length > 0 && <span className="pl-thumbs">{deals.map((x) => <img key={x.id} {...jerseyImg(x.image!.url, 96)} alt={x.image!.alt || x.title} width={96} height={96} decoding="async" />)}</span>}
+              <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
+              {codes.map((p) => <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline} at {getMerchant(p.merchantId)?.name}</span>)}
+              <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
+              <small>Checked daily</small>
+            </li>
             <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>
               {leaders.length > 0 && <span className="pl-thumbs">{leaders.map((x) => <img key={x.league.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.player.name}, No. 1 in the ${x.league.name}`} width={96} height={96} decoding="async" />)}</span>}
               <Link href="/best-selling-jerseys/"><strong>Best sellers now</strong></Link>
@@ -116,13 +123,6 @@ export default function Home() {
                 <small>Updated weekly</small>
               </li>
             )}
-            <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
-              {deals.length > 0 && <span className="pl-thumbs">{deals.map((x) => <img key={x.id} {...jerseyImg(x.image!.url, 96)} alt={x.image!.alt || x.title} width={96} height={96} decoding="async" />)}</span>}
-              <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
-              {codes.map((p) => <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline} at {getMerchant(p.merchantId)?.name}</span>)}
-              <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
-              <small>Checked daily</small>
-            </li>
           </ul>
         </section>
 
