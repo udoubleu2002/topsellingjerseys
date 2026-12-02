@@ -11,7 +11,10 @@ import { CityCard } from "@/components/CityCards";
 import "./cities.css";
 import { getStories, storyPath } from "@/lib/stories";
 import { fmtShortDate } from "@/lib/format";
-import { TeamShopDirectory } from "@/components/ShopBits";
+import { TeamShopDirectory, LegendCard } from "@/components/ShopBits";
+import { getLegendPages, THROWBACK_BASE } from "@/lib/throwbacks";
+import { getLegendProduct, getLivePopularLists } from "@/lib/popularLists";
+import { jerseyImg } from "@/lib/img";
 import { DealsBar } from "@/components/Deals";
 import { BlackFridayStrip } from "@/components/BlackFridayStrip";
 import { SideRail } from "@/components/SideRail";
@@ -29,6 +32,8 @@ export default function Home() {
   const verified = leagues.map(({ ranking }) => ranking!.lastVerified).sort().pop();
   const cities = ["new-york", "los-angeles", "chicago", "dallas", "boston", "bay-area", "philadelphia", "washington-dc", "toronto"].map(getCity).filter((c) => !!c);
   const stories = getStories().slice(0, 5);
+  const throwbacks = getLegendPages();
+  const lists = getLivePopularLists();
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -60,6 +65,40 @@ export default function Home() {
           </div>
         </div>
 
+        <section className="wrap section home-shop" aria-labelledby="shop-now-h" style={{ paddingBottom: 0 }}>
+          <div className="sec-head">
+            <p className="sec-k">Shop jerseys</p>
+            <h2 id="shop-now-h" className="sec-h">Current stars, throwbacks and deals</h2>
+          </div>
+          <ul className="pl-index">
+            <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>
+              <Link href="/best-selling-jerseys/"><strong>Best sellers now</strong></Link>
+              <span>Leading: {leagues.slice(0, 3).map(({ ranking }) => getPlayer(ranking!.entries[0]?.playerId ?? "")?.name).filter(Boolean).join(", ")}</span>
+              <small>The top sellers in every league</small>
+            </li>
+            {throwbacks.length > 0 && (
+              <li style={{ "--lg": "#d7a849" } as React.CSSProperties}>
+                <span className="pl-thumbs">{throwbacks.slice(0, 3).map((l) => { const ph = getLegendProduct(l.slug)!; return <img key={l.slug} {...jerseyImg(ph.image, 96)} alt={ph.title} width={96} height={96} decoding="async" />; })}</span>
+                <Link href={THROWBACK_BASE}><strong>Throwback jerseys</strong></Link>
+                <span>Most searched: {throwbacks.slice(0, 3).map((l) => l.name).join(", ")}</span>
+                <small>Vintage NFL, NBA, MLB and NHL legends</small>
+              </li>
+            )}
+            {lists.length > 0 && (
+              <li style={{ "--lg": "#0f7a6c" } as React.CSSProperties}>
+                <Link href="/popular-jerseys/"><strong>College, soccer &amp; WBC</strong></Link>
+                <span>{lists.map((l) => l.name).join(", ")}</span>
+                <small>Updated weekly</small>
+              </li>
+            )}
+            <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
+              <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
+              <span>Current codes and sales at Fanatics and Lids</span>
+              <small>Checked daily</small>
+            </li>
+          </ul>
+        </section>
+
         <div className="wrap with-rail home-main">
           <div className="lists" id="rankings">
             <div className="sec-head">
@@ -72,6 +111,19 @@ export default function Home() {
           </div>
           <SideRail hideStories hideLists />
         </div>
+
+        {throwbacks.length > 0 && (
+          <section className="wrap section" aria-labelledby="tb-home-h">
+            <div className="sec-head">
+              <p className="sec-k">Vintage, retro and classic</p>
+              <h2 id="tb-home-h" className="sec-h">Most searched throwback jerseys</h2>
+              <Link className="sec-more" href={THROWBACK_BASE}>All throwbacks →</Link>
+            </div>
+            <ol className="shopcards">
+              {throwbacks.slice(0, 5).map((l) => <LegendCard key={l.slug} legend={l} page="home" placement="home_legend" />)}
+            </ol>
+          </section>
+        )}
 
         <section className="cities-sec is-compact" aria-labelledby="cities-h">
           <div className="wrap">

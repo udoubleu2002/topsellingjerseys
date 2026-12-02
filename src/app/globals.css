@@ -2585,3 +2585,5 @@ body:has(.mobile-menu[open]) .consent { display: none; }
 .pl-list > li.pl-row { padding: 14px 16px; }
 .pl-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 6px; }
 .pl-thumbs img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border-radius: 8px; }
+@media (max-width: 720px) { .legend-hero { grid-template-columns: minmax(0, 1fr) !important; } }
+.legend-facts dt { font-weight: 700; color: var(--muted, #5b6573); }

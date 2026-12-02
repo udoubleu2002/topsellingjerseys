@@ -1,5 +1,5 @@
 {
-  "_note": "Monthly US searches from the keyword sheet of 2026-12-01 (vintage_jerseys xlsx). players: '<name> <team> jersey' plus '<name> vintage jersey'. teams: 'vintage <team> jerseys'. Orders the throwback page; legends not listed count as 0.",
+  "_note": "Monthly US searches from the keyword sheet of 2026-12-01 (vintage_jerseys xlsx). players: '<name> <team> jersey' plus '<name> vintage jersey'. teams: 'vintage <team> jerseys' (0 = in the sheet but no volume reported); each team with two or more legends in stock gets its own page. Orders the throwback pages; legends not listed count as 0.",
   "checked": "2026-12-01",
   "players": {
     "michael-jordan": 1710,
@@ -38,6 +38,7 @@
     "roberto-clemente": 70,
     "cris-carter": 50,
     "franco-harris": 50,
+    "jackie-robinson": 40,
     "karl-malone": 30,
     "charles-barkley": 30,
     "dennis-rodman": 20,
@@ -45,6 +46,7 @@
     "john-stockton": 20,
     "reggie-miller": 20,
     "scottie-pippen": 20,
+    "babe-ruth": 20,
     "hank-aaron": 10,
     "martin-brodeur": 10,
     "brett-hull": 10,
@@ -55,7 +57,8 @@
     "ryne-sandberg": 10,
     "tracy-mcgrady": 10,
     "roger-staubach": 10,
-    "tony-dorsett": 10
+    "tony-dorsett": 10,
+    "gordie-howe": 10
   },
   "teams": {
     "miami-dolphins": 590,
@@ -64,6 +67,12 @@
     "green-bay-packers": 880,
     "las-vegas-raiders": 590,
     "chicago-bulls": 210,
-    "dallas-cowboys": 720
+    "dallas-cowboys": 720,
+    "boston-celtics": 0,
+    "detroit-red-wings": 0,
+    "edmonton-oilers": 0,
+    "los-angeles-lakers": 0,
+    "seattle-mariners": 0,
+    "san-francisco-49ers": 0
   }
 }
