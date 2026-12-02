@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { adsToPromotions, campaignFromLink, mergePromotions, IMPACT_SOURCE, type ImpactAd } from "@/lib/impactDeals";
+import { adsToPromotions, campaignFromLink, codesFromHtml, mergePromotions, IMPACT_SOURCE, type ImpactAd } from "@/lib/impactDeals";
 import { resolveOffer } from "@/lib/affiliate";
 import type { Promotion } from "@/lib/schema";
 
@@ -38,5 +38,19 @@ describe("Impact Lids deals", () => {
     expect(resolveOffer("ad-lids-1907269")?.href).toBe("https://lids.7q8j.net/c/6755530/1907269/9679");
     expect(resolveOffer("ad-lids-1907274")).toBeNull();
     expect(resolveOffer("ad-lids-123")).toBeNull();
+  });
+});
+
+describe("codesFromHtml", () => {
+  it("reads a pop-up code next to its offer", () => {
+    const html = `<div class="modal"><h2>Up to 50% Off.</h2><p>Offer expires 12/2/26 @ 11:59 PM EST</p><button>CODE: ADVENT</button></div>`;
+    expect(codesFromHtml(html)).toEqual([{ code: "ADVENT", headline: "Up to 50% Off" }]);
+  });
+  it("ignores codes with no offer and generic words", () => {
+    expect(codesFromHtml(`<p>Enter code: SAVE at checkout</p><p>zip code 12345</p>`)).toEqual([]);
+    expect(codesFromHtml(`<p>25% off with code: SALE</p>`)).toEqual([]);
+  });
+  it("reads codes from embedded JSON", () => {
+    expect(codesFromHtml(`<script>{"title":"Extra 30% off sitewide","promoCode":"HOLIDAY30"}</script>`)).toEqual([{ code: "HOLIDAY30", headline: "Extra 30% off sitewide" }]);
   });
 });

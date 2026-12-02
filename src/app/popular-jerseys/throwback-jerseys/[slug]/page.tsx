@@ -65,7 +65,7 @@ export default async function ThrowbackSubPage({ params }: Params) {
 }
 
 const crumbs = (last?: { name: string; href: string }) => [
-  { name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }, { name: "Throwback Jerseys", href: THROWBACK_BASE }, ...(last ? [last] : []),
+  { name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }, { name: "Throwback Jerseys", href: THROWBACK_BASE }, ...(last ? [last] : []),
 ];
 
 function TeamLinks({ league, except }: { league?: string; except?: string }) {

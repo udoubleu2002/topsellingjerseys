@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { FeaturedPlayer, LeagueBoard, HeroStory, TrendingNow, TopTeams, JerseyThumb } from "@/components/HomeBits";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { JsonLd } from "@/components/JsonLd";
-import { getLeagues, getCurrentRanking, getRankings, reportStatus, getPlayer } from "@/lib/data";
+import { getLeagues, getCurrentRanking, getRankings, reportStatus, getPlayer, getProducts, loadStore, getScheduledPromotions, getMerchant } from "@/lib/data";
 import { getCity, getCities } from "@/lib/cities";
 import { CityCard } from "@/components/CityCards";
 import "./cities.css";
@@ -13,7 +13,9 @@ import { getStories, storyPath } from "@/lib/stories";
 import { fmtShortDate } from "@/lib/format";
 import { TeamShopDirectory, LegendCard } from "@/components/ShopBits";
 import { getLegendPages, THROWBACK_BASE } from "@/lib/throwbacks";
-import { getLegendProduct, getLivePopularLists } from "@/lib/popularLists";
+import { getLegendProduct, getLivePopularLists, getPopularProduct } from "@/lib/popularLists";
+import { promoDay } from "@/lib/promoDay";
+import type { Product } from "@/lib/schema";
 import { jerseyImg } from "@/lib/img";
 import { DealsBar } from "@/components/Deals";
 import { BlackFridayStrip } from "@/components/BlackFridayStrip";
@@ -34,6 +36,27 @@ export default function Home() {
   const stories = getStories().slice(0, 5);
   const throwbacks = getLegendPages();
   const lists = getLivePopularLists();
+  // Shop cards: a jersey photo of each league's No. 1, one per College / Premier League / WBC list, and the deepest discounts.
+  const leaders = leagues.flatMap(({ league, ranking }) => {
+    const p = getPlayer(ranking!.entries[0]?.playerId ?? "");
+    const j = p ? getProducts(p.id).filter((x) => x.productType === "jersey" && x.image) : [];
+    const prod = j.find((x) => x.teamId === p?.teamId) ?? j[0];
+    return p && prod ? [{ league, player: p, image: prod.image!.url, title: prod.image!.alt || prod.title }] : [];
+  });
+  const listThumbs = ["college", "premier-league", "world-baseball-classic"].flatMap((id) => {
+    const l = lists.find((x) => x.id === id);
+    const e = l?.entries[0];
+    const ph = l && e ? getPopularProduct(l.id, e.id) : undefined;
+    return l && e && ph ? [{ id, name: e.name, list: l.name, image: ph.image, title: ph.title }] : [];
+  });
+  const pctOff = (x: Product) => Math.round(100 - (100 * x.price!) / x.listPrice!);
+  const seenDeal = new Set<string>();
+  const deals = loadStore().products
+    .filter((x) => !x.flagged && x.productType === "jersey" && x.image && x.playerId && x.currency === "USD" && x.price && x.listPrice && x.price < x.listPrice && !/custom/i.test(x.title))
+    .sort((a, b) => pctOff(b) - pctOff(a))
+    .filter((x) => !seenDeal.has(x.playerId!) && !!seenDeal.add(x.playerId!))
+    .slice(0, 3);
+  const codes = getScheduledPromotions(undefined, promoDay(), 0).filter((p) => p.code);
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -72,8 +95,9 @@ export default function Home() {
           </div>
           <ul className="pl-index">
             <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>
+              {leaders.length > 0 && <span className="pl-thumbs">{leaders.map((x) => <img key={x.league.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.player.name}, No. 1 in the ${x.league.name}`} width={96} height={96} decoding="async" />)}</span>}
               <Link href="/best-selling-jerseys/"><strong>Best sellers now</strong></Link>
-              <span>Leading: {leagues.slice(0, 3).map(({ ranking }) => getPlayer(ranking!.entries[0]?.playerId ?? "")?.name).filter(Boolean).join(", ")}</span>
+              <span>No. 1 in each league: {leaders.map((x) => x.player.name).join(", ")}</span>
               <small>The top sellers in every league</small>
             </li>
             {throwbacks.length > 0 && (
@@ -86,14 +110,17 @@ export default function Home() {
             )}
             {lists.length > 0 && (
               <li style={{ "--lg": "#0f7a6c" } as React.CSSProperties}>
+                {listThumbs.length > 0 && <span className="pl-thumbs">{listThumbs.map((x) => <img key={x.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.name}, ${x.list}`} width={96} height={96} decoding="async" />)}</span>}
                 <Link href="/popular-jerseys/"><strong>College, soccer &amp; WBC</strong></Link>
-                <span>{lists.map((l) => l.name).join(", ")}</span>
+                <span>{listThumbs.length ? `Top picks: ${listThumbs.map((x) => `${x.name} (${x.list})`).join(", ")}` : lists.map((l) => l.name).join(", ")}</span>
                 <small>Updated weekly</small>
               </li>
             )}
             <li style={{ "--lg": "#b23a2a" } as React.CSSProperties}>
+              {deals.length > 0 && <span className="pl-thumbs">{deals.map((x) => <img key={x.id} {...jerseyImg(x.image!.url, 96)} alt={x.image!.alt || x.title} width={96} height={96} decoding="async" />)}</span>}
               <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
-              <span>Current codes and sales at Fanatics and Lids</span>
+              {codes.map((p) => <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline} at {getMerchant(p.merchantId)?.name}</span>)}
+              <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
               <small>Checked daily</small>
             </li>
           </ul>

@@ -23,7 +23,7 @@ export default function PopularJerseysPage() {
     <>
       <SiteHeader active="popular" />
       <main id="main" data-page-type="pl-lists">
-        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }]} />
+        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }]} />
         <header className="gd-band">
           <div className="wrap">
             <p className="gd-kicker">Updated weekly</p>

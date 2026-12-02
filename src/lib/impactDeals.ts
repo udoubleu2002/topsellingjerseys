@@ -77,9 +77,38 @@ export function adsToPromotions(ads: ImpactAd[], today: string, verifiedOn = tod
   return out;
 }
 
-/** Replaces the previous Impact deals with fresh ones and keeps hand-entered promotions that have not ended. */
+/** Marks promotions read from a retailer's own home page (scripts/fetch-lids-deals.ts), replaced on every run. */
+export const SITE_SOURCE = "Retailer home page (daily check)";
+
+/**
+ * Finds promo codes in a retailer's home page HTML: "CODE: ADVENT" or "use code ADVENT" near an offer such as
+ * "Up to 50% Off". Returns at most `limit` codes, each with the offer text found next to it.
+ */
+export function codesFromHtml(html: string, limit = 3): { code: string; headline: string }[] {
+  const text = html
+    .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'")
+    .replace(/\s+/g, " ");
+  // Also look inside JSON the page embeds for its promo banner ("promoCode":"ADVENT").
+  const raw = html.replace(/\\u002F/g, "/").replace(/\\"/g, '"');
+  const out: { code: string; headline: string }[] = [];
+  const add = (code: string, around: string) => {
+    if (out.some((x) => x.code === code) || out.length >= limit) return;
+    if (!/[A-Z]/.test(code) || /^(OFF|SALE|SHOP|FREE|CODE|PROMO|DETAILS|TERMS|APPLY|COPY|COPIED|NULL|NONE|TRUE|FALSE)$/.test(code)) return;
+    const offer = /((?:extra |up to )?(?:\d{1,2}% off|\$\d{1,3} off|free shipping|buy one,? get one|bogo)[^.!|"{}<>]{0,40})/i.exec(around);
+    if (!offer) return; // A code with no offer next to it is likely not a promotion.
+    out.push({ code, headline: offer[1].replace(/\s+/g, " ").trim().replace(/^./, (c) => c.toUpperCase()).slice(0, 80) });
+  };
+  for (const m of text.matchAll(/\b(?:[Pp]romo |[Uu]se |[Ww]ith )?[Cc][Oo][Dd][Ee]\s*:?\s*([A-Z][A-Z0-9]{3,14})\b/g)) add(m[1], text.slice(Math.max(0, m.index! - 220), m.index! + 220));
+  for (const m of raw.matchAll(/"(?:promoCode|promotionCode|couponCode|offerCode)"\s*:\s*"([A-Z][A-Z0-9]{3,14})"/g)) add(m[1], raw.slice(Math.max(0, m.index! - 600), m.index! + 600).replace(/<[^>]*>/g, " "));
+  return out;
+}
+
+/** Replaces the previous Impact and home-page deals with fresh ones and keeps hand-entered promotions that have not ended. */
 export function mergePromotions(existing: Promotion[], fresh: Promotion[], today: string): Promotion[] {
-  const manual = existing.filter((p) => p.source !== IMPACT_SOURCE && p.endDate >= today);
+  const freshCodes = new Set(fresh.map((p) => `${p.merchantId}:${p.code ?? ""}`));
+  const manual = existing.filter((p) => p.source !== IMPACT_SOURCE && p.source !== SITE_SOURCE && p.endDate >= today && !(p.code && freshCodes.has(`${p.merchantId}:${p.code}`)));
   return [...manual, ...fresh];
 }
 
