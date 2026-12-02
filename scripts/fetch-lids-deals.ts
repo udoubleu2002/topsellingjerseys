@@ -7,7 +7,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { adsToPromotions, campaignFromLink, mergePromotions, type ImpactAd } from "../src/lib/impactDeals";
+import { adsToPromotions, campaignFromLink, codesFromHtml, mergePromotions, SITE_SOURCE, type ImpactAd } from "../src/lib/impactDeals";
 import type { Promotion } from "../src/lib/schema";
 
 const sid = process.env.IMPACT_ACCOUNT_SID;
@@ -49,13 +49,54 @@ async function probe(kind: "Deals" | "PromoCodes") {
   }
 }
 
-async function main() {
-  if (!sid || !token || !campaign) {
-    console.log("Skipping: set IMPACT_ACCOUNT_SID, IMPACT_AUTH_TOKEN and IMPACT_LIDS_CAMPAIGN_ID (or AFFILIATE_DEEPLINK_LIDS).");
-    return;
+const SITES = [
+  { merchantId: "fanatics", url: "https://www.fanatics.com/" },
+  { merchantId: "lids", url: "https://www.lids.com/" },
+];
+const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+
+/** Today's codes from each retailer's own home page (the promo pop-up and banner). A blocked page is logged and skipped. */
+async function siteCodes(today: string): Promise<Promotion[]> {
+  const out: Promotion[] = [];
+  const tomorrow = new Date(Date.parse(today) + 86400000).toISOString().slice(0, 10);
+  for (const s of SITES) {
+    try {
+      const res = await fetch(s.url, { headers: { "User-Agent": UA, Accept: "text/html", "Accept-Language": "en-US,en;q=0.9" }, signal: AbortSignal.timeout(30000) });
+      const html = await res.text();
+      const codes = res.ok ? codesFromHtml(html) : [];
+      console.log(`${s.merchantId} home page: HTTP ${res.status}, ${html.length} bytes, codes: ${codes.map((c) => `${c.code} (${c.headline})`).join("; ") || "none"}`);
+      for (const c of codes) {
+        out.push({
+          id: `${s.merchantId}-code-${c.code.toLowerCase()}`,
+          merchantId: s.merchantId,
+          headline: c.headline,
+          details: null,
+          code: c.code,
+          url: s.url,
+          startDate: today,
+          // Shown until tomorrow; the next morning's check keeps it only if the site still shows it.
+          endDate: tomorrow,
+          leagues: [],
+          source: SITE_SOURCE,
+          lastVerified: today,
+        });
+      }
+    } catch (e) {
+      console.log(`${s.merchantId} home page: ${(e as Error).message}`);
+    }
   }
+  return out;
+}
+
+async function main() {
   const today = new Date().toISOString().slice(0, 10);
-  const ads = await fetchAds();
+  const fromSites = await siteCodes(today);
+  if (!sid || !token || !campaign) {
+    console.log("Skipping Impact: set IMPACT_ACCOUNT_SID, IMPACT_AUTH_TOKEN and IMPACT_LIDS_CAMPAIGN_ID (or AFFILIATE_DEEPLINK_LIDS).");
+    return write(fromSites, today);
+  }
+  let ads: ImpactAd[] = [];
+  try { ads = await fetchAds(); } catch (e) { console.warn(`Impact deals not refreshed: ${(e as Error).message}`); }
   // Diagnostics: show why ads were or were not kept, so a run's log answers "why no deals?".
   const withDeal = ads.filter((a) => a.DealId);
   const count = (xs: (string | null | undefined)[]) => Object.entries(xs.reduce<Record<string, number>>((m, x) => ((m[x ?? "none"] = (m[x ?? "none"] ?? 0) + 1), m), {})).map(([k, v]) => `${k}=${v}`).join(", ");
@@ -65,10 +106,15 @@ async function main() {
   await probe("Deals");
   await probe("PromoCodes");
   const fresh = adsToPromotions(ads, today);
+  console.log(`${ads.length} Lids ads from Impact, ${fresh.length} active deals.`);
+  write([...fromSites, ...fresh], today);
+}
+
+function write(fresh: Promotion[], today: string) {
   const existing: Promotion[] = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : [];
   const merged = mergePromotions(existing, fresh, today);
   fs.writeFileSync(file, `${JSON.stringify(merged, null, 2)}\n`);
-  console.log(`${ads.length} Lids ads from Impact, ${fresh.length} active deals written (${merged.length} promotions total).`);
+  console.log(`${fresh.length} fresh deals written (${merged.length} promotions total).`);
 }
 
 main().catch((e) => {

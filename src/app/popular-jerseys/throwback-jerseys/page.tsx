@@ -20,7 +20,7 @@ export default function ThrowbackPage() {
     <>
       <SiteHeader active="popular" />
       <main id="main" data-page-type="throwback">
-        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }, { name: "Throwback Jerseys", href: "/popular-jerseys/throwback-jerseys/" }]} />
+        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }, { name: "Throwback Jerseys", href: "/popular-jerseys/throwback-jerseys/" }]} />
         <header className="gd-band">
           <div className="wrap">
             <p className="gd-kicker">Vintage · Retro · Classic</p>

@@ -55,7 +55,7 @@ export default async function PopularListPage({ params }: Props) {
     <>
       <SiteHeader active="popular" />
       <main id="main" data-page-type="pl-list" data-list={list.id}>
-        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & more", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }]} />
+        <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }]} />
         <header className="gd-band" style={{ "--lg": list.accent } as React.CSSProperties}>
           <div className="wrap">
             <p className="gd-kicker">{list.kicker}</p>

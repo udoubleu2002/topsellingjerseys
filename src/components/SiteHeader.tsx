@@ -22,7 +22,7 @@ export function SiteHeader({ active }: { active?: string }) {
             </Link>
           ))}
           {getLivePopularLists().length > 0 && (
-            <Link href="/popular-jerseys/" className="nav-x nav-popular" aria-current={active === "popular" ? "page" : undefined}>College &amp; more</Link>
+            <Link href="/popular-jerseys/" className="nav-x nav-popular" aria-current={active === "popular" ? "page" : undefined}>College &amp; More</Link>
           )}
           <span className="nav-sep" aria-hidden="true" />
           <Link href="/cities/" className="nav-cities" aria-current={active === "cities" ? "page" : undefined}>Cities</Link>
