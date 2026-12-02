@@ -12,7 +12,8 @@ import { DealsBar } from "@/components/Deals";
 import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking, getPlayer, getProducts, getTeam } from "@/lib/data";
 import { playerOffers } from "@/lib/affiliate";
-import { AltShop } from "@/components/ShopBits";
+import { AltShop, LegendCard } from "@/components/ShopBits";
+import { getLegendPages, THROWBACK_BASE } from "@/lib/throwbacks";
 import { productStyle } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
 import { fmtShortDate } from "@/lib/format";
@@ -100,6 +101,7 @@ export default function GiftGuidePage() {
     { id: "under-100", kicker: "On a budget", title: "Top-seller jerseys under $100", picks: budgetPicks(0, 100), placement: "gift_under_100" },
     { id: "100-175", kicker: "Mid-range", title: "Top-seller jerseys from $100 to $175", picks: budgetPicks(100, 175), placement: "gift_100_175" },
   ].filter((b) => b.picks.length >= 3);
+  const throwbacks = getLegendPages().slice(0, 5);
   const crumbs = [{ name: "Home", href: "/" }, { name: "Shop", href: "/shop/" }, { name: "Jersey gift guide", href: PATH }];
   const nfl = leagues.find((x) => x.league.id === "nfl");
   const nflTop = nfl ? getPlayer(nfl.ranking!.entries[0].playerId) : undefined;
@@ -107,7 +109,7 @@ export default function GiftGuidePage() {
     ...(nfl && nflTop ? [{ q: "What is the best jersey gift for a football fan?", a: `If they have a favorite team, get that team's star. If not, a safe pick is the NFL's top seller: ${nflTop.name} was No. 1 on ${nfl.ranking!.title}. The football section above shows the top five with photos and links.` }] : []),
     { q: "What's the difference between a replica and an authentic jersey?", a: "Replica (or fan) jerseys are cut for everyday wear, lighter and lower priced, usually with printed or heat-pressed lettering. Authentic jerseys match what the players wear on the field, with a tighter athletic cut, stitched numbers and a higher price. Brands use their own names for each level: Nike's NFL jerseys come as Game, Limited and Elite, NBA jerseys as Swingman and Authentic." },
     { q: "What size jersey should I buy as a gift?", a: "Most fans wear their usual T-shirt size in a replica jersey. Authentic jerseys run slimmer, so go up a size if they like a looser fit. Youth jerseys use youth sizes (S, M, L, XL) rather than ages, so check the retailer's size chart." },
-    { q: "Should I get a current player or a team jersey?", a: "A current star is the most popular choice, but a player can be traded. A legend's throwback, or a jersey with no name, never goes out of date. Our player pages show each player's current team and number so you don't buy the wrong one." },
+    { q: "Should I get a current player or a team jersey?", a: "A current star is the most popular choice, but a player can be traded. A legend's throwback, or a jersey with no name, never goes out of date: see the throwback picks above. Our player pages show each player's current team and number so you don't buy the wrong one." },
     { q: "Do you earn money from these links?", a: `Some links are affiliate links, so ${site.name} may earn a commission when you buy, at no extra cost to you. Picks come from the published sales lists, not from commissions.` },
   ];
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Jersey gift guide", url: abs(PATH) };
@@ -123,6 +125,7 @@ export default function GiftGuidePage() {
             <p className="gd-band-dek">Not sure which jersey to get? Start with the players fans are buying most. Every pick below comes from its league&apos;s latest published sales list, with the retailer&apos;s photo and a link to every size and style.</p>
             <nav className="gd-chips" aria-label="Jump to a fan">
               {leagues.map(({ league }) => <a key={league.id} href={`#gift-${league.id}`} style={{ "--lg": league.accent } as React.CSSProperties}>{league.name}</a>)}
+              {throwbacks.length > 0 && <a href="#gift-throwback">Throwbacks</a>}
               {youth.length > 0 && <a href="#gift-youth">Kids &amp; youth</a>}
               <a href="#gift-tips">Sizing &amp; styles</a>
             </nav>
@@ -153,6 +156,20 @@ export default function GiftGuidePage() {
             <PickCards picks={b.picks} placement={b.placement} tag={(x) => productStyle(x).tier} />
           </section>
         ))}
+
+        {throwbacks.length > 0 && (
+          <section id="gift-throwback" className="wrap section shop-sec" aria-labelledby="gg-throwback">
+            <div className="sec-head">
+              <p className="sec-k">For the fan who has everything</p>
+              <h2 id="gg-throwback" className="sec-h">Throwback jersey gifts: the legends fans search for most</h2>
+              <Link className="sec-more" href={THROWBACK_BASE}>All throwback jerseys →</Link>
+            </div>
+            <p style={{ margin: "0 0 14px" }}>A retired legend&apos;s jersey never gets traded or goes out of date, which makes it a safe gift for a longtime fan. These are the most searched throwbacks that are in stock now.</p>
+            <ol className="shopcards">
+              {throwbacks.map((l) => <LegendCard key={l.slug} legend={l} page="gift_guide" placement="gift_legend" />)}
+            </ol>
+          </section>
+        )}
 
         {youth.length > 0 && (
           <section id="gift-youth" className="wrap section shop-sec" aria-labelledby="gg-youth">

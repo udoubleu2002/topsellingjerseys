@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { hasLegendJersey } from "@/lib/popularLists";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { LegendCard } from "@/components/ShopBits";
@@ -6,7 +7,7 @@ import { getCities } from "@/lib/cities";
 import { CityJump } from "@/components/CityJump";
 import { partnerLink, partnerOffer, getPartnerLinks, getLegends, outPath, type Legend } from "@/lib/affiliate";
 import { Faq } from "@/components/Faq";
-import { THROWBACK_SPORTS, byDemand, legendJerseyName, legendSearches, teamNickname, teamSearches } from "@/lib/throwbacks";
+import { THROWBACK_SPORTS, leaguePagePath, byDemand, legendJerseyName, legendSearches, teamNickname, teamSearches } from "@/lib/throwbacks";
 
 /** True when there is anything to show in the vintage section. */
 export function hasVintage() {
@@ -67,11 +68,12 @@ export function VintageSection({ page = "vintage" }: { page?: string }) {
             )}
             {sports.map((s) => (
               <div key={s.league} id={`tb-${s.league}`} style={{ marginTop: 30, scrollMarginTop: 80 }}>
-                <h3>{s.heading}</h3>
+                <h3><Link href={leaguePagePath(s.league)}>{s.heading}</Link></h3>
                 <p style={{ maxWidth: 680, marginTop: 4 }}>{s.dek}</p>
                 <ol className="shopcards" style={{ marginTop: 10 }}>
                   {s.legends.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="shop_legend" />)}
                 </ol>
+                <p style={{ marginTop: 10 }}><Link href={leaguePagePath(s.league)}>All {s.heading.toLowerCase().replace("vintage ", "vintage ").replace(/nfl|nba|mlb|nhl/, (m) => m.toUpperCase())} →</Link></p>
               </div>
             ))}
             {byCity.length > 0 && (

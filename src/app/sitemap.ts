@@ -1,3 +1,4 @@
+import { THROWBACK_BASE, THROWBACK_SPORTS, getLegendPages, getTeamPages, leagueLegends, leaguePagePath, legendPageSlug } from "@/lib/throwbacks";
 import type { MetadataRoute } from "next";
 import { getLeagues, getPlayers, getRankings, getCurrentRanking } from "@/lib/data";
 import { abs, site } from "@/lib/config";
@@ -19,6 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const carts = getLivePopularLists();
   if (carts.length) out.push({ url: abs("/popular-jerseys/"), lastModified: carts.map((l) => l.checkedDate!).sort().at(-1), changeFrequency: "weekly", priority: 0.8 });
   out.push({ url: abs("/popular-jerseys/throwback-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.7 });
+  for (const s of THROWBACK_SPORTS) if (leagueLegends(s.league).length) out.push({ url: abs(leaguePagePath(s.league)), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.6 });
+  for (const t of getTeamPages()) out.push({ url: abs(`${THROWBACK_BASE}${t.slug}/`), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.6 });
+  for (const l of getLegendPages()) out.push({ url: abs(`${THROWBACK_BASE}${legendPageSlug(l)}/`), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.5 });
   for (const l of carts) out.push({ url: abs(popularListPath(l)), lastModified: l.checkedDate!, changeFrequency: "weekly", priority: 0.85 });
   out.push({ url: abs("/best-selling-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.85 });
   const articles = getArticles();

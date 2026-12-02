@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { legendJerseyName } from "@/lib/throwbacks";
+import { legendJerseyName, legendPagePath } from "@/lib/throwbacks";
 import type { League, Product, Ranking } from "@/lib/schema";
 import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
 import { teamOffer, partnerLink, partnerOffer, type Legend, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
@@ -212,7 +212,7 @@ export function LegendCard({ legend, page, placement }: { legend: Legend; page: 
           )}
       </span>
       <span className="shopcard-body">
-        <span className="shopcard-name">{legendJerseyName(legend)}</span>
+        {(() => { const href = legendPagePath(legend); return href ? <Link className="shopcard-name" href={href}>{legendJerseyName(legend)}</Link> : <span className="shopcard-name">{legendJerseyName(legend)}</span>; })()}
         <span className="shopcard-team">{legend.team} · No. {legend.number}</span>
         <span className="shopcard-ret">{legend.years}</span>
       </span>
