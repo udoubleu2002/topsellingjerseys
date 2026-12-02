@@ -39,7 +39,7 @@ export default function ThrowbackPage() {
         {top.length > 0 && (
           <div className="wrap" style={{ marginTop: 22 }}>
             <p className="quick-answer" style={{ maxWidth: 760, fontSize: "1.05rem" }}>
-              The most searched throwback jerseys in the US are {topLine(top)}, led by the {legendJerseyName(top[0])} at about {legendSearches(top[0]).toLocaleString("en-US")} searches a month. Licensed throwbacks come from Mitchell &amp; Ness (Legacy, Hardwood Classics and Cooperstown jerseys) and Nike&apos;s Retired Player line, sold at Fanatics and Lids.
+              The most searched throwback jerseys in the US are {topLine(top)}. Licensed throwbacks come from Mitchell &amp; Ness (Legacy, Hardwood Classics and Cooperstown jerseys) and Nike&apos;s Retired Player line, sold at Fanatics and Lids.
             </p>
           </div>
         )}

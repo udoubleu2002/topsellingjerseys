@@ -202,15 +202,20 @@ export function LegendCard({ legend, page, placement }: { legend: Legend; page: 
   return (
     <li className="shopcard" style={{ "--tc": c.primary } as React.CSSProperties}>
       <span className="shopcard-rank">Legend <small>{league?.name}</small></span>
-      <span className="shopcard-art">
-        {photo
+      {(() => {
+        // The photo opens the legend's page when there is one, otherwise the shop (tracked like the button).
+        const href = legendPagePath(legend);
+        const art = photo
           ? <img {...jerseyImg(photo.image, 280)} alt={photo.title} width={280} height={280} loading="lazy" decoding="async" />
           : (
             <span className="jart is-tile" style={{ backgroundColor: c.primary, color: c.secondary, borderBottomColor: c.accent, width: "100%", aspectRatio: "1 / 1" }} role="img" aria-label={`${legend.name}, No. ${legend.number}`}>
               <span>{legend.number}</span>
             </span>
-          )}
-      </span>
+          );
+        return href
+          ? <Link className="shopcard-art" href={href} aria-label={legendJerseyName(legend)}>{art}</Link>
+          : <a className="shopcard-art" href={`${outPath(offer.id)}?at=${encodeURIComponent(`${placement}_img`)}`} target="_blank" rel="sponsored nofollow noopener" aria-label={`${legendJerseyName(legend)} at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-league={legend.league} data-player="" data-placement={`${placement}_img`} data-page={page}>{art}</a>;
+      })()}
       <span className="shopcard-body">
         {(() => { const href = legendPagePath(legend); return href ? <Link className="shopcard-name" href={href}>{legendJerseyName(legend)}</Link> : <span className="shopcard-name">{legendJerseyName(legend)}</span>; })()}
         <span className="shopcard-team">{legend.team} · No. {legend.number}</span>
