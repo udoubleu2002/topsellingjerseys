@@ -2587,3 +2587,8 @@ body:has(.mobile-menu[open]) .consent { display: none; }
 .pl-thumbs img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border-radius: 8px; }
 @media (max-width: 720px) { .legend-hero { grid-template-columns: minmax(0, 1fr) !important; } }
 .legend-facts dt { font-weight: 700; color: var(--muted, #5b6573); }
+/* Homepage: the Jersey deals card stands out with a gold frame and glow. */
+.pl-index li.pl-deals { border: 2px solid var(--gold, #d7a849); border-top-width: 4px; background: linear-gradient(180deg, rgba(215, 168, 73, .16), rgba(215, 168, 73, .04)); box-shadow: 0 0 0 3px rgba(215, 168, 73, .18), 0 8px 24px rgba(215, 168, 73, .18); }
+.pl-index li.pl-deals:hover { background: linear-gradient(180deg, rgba(215, 168, 73, .24), rgba(215, 168, 73, .08)); }
+.pl-deals-tag { justify-self: start; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #111; background: var(--gold, #d7a849); border-radius: 999px; padding: 3px 10px; }
+.pl-deals b { color: var(--gold, #d7a849); }
