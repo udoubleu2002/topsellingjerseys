@@ -73,6 +73,20 @@ export function isJersey(name: string, playerName?: string): boolean {
   return !/ (t shirt|tee|shirt|hoodie|pullover|sweatshirt|tank|shorts|ornament|frame|framed|card|pin|keychain|magnet|blanket|pillow|mug|figure|plush|dog|pet|onesie|bodysuit|creeper|costume|mini|replica helmet|autographed|signed|plaque|plaques|slide|slides|sandal|sandals|sock|socks|photograph|photo|canvas|poster|print|lithograph|collage|decal|sticker|bobblehead|figurine|coaster|tumbler|wristband|banner|pennant|towel|jacket|watch|necklace|bracelet|earrings|cufflinks|shadowbox|display case) /.test(n);
 }
 
+/**
+ * Whether a feed item works as a legend's jersey photo: an adult men's (or unisex) jersey, short-sleeved, of that player.
+ * Women's and kids' cuts, long-sleeve "hockey" fashion jerseys of football players, retirement-night pucks and patches,
+ * and a son's jersey ("Tim Hardaway Jr." for Tim Hardaway) are left out.
+ */
+export function isLegendPhoto(title: string, legend: { name: string; league: string }): boolean {
+  if (/\b(women'?s|ladies|youth|toddler|infant|kids?|preschool|girls'?|boys'?|newborn|baby)\b/i.test(title)) return false;
+  if (/long ?sleeve|\bpuck\b|\bpatch\b|\bbaseball with case\b|jersey retirement/i.test(title)) return false;
+  if (legend.league !== "nhl" && /hockey jersey/i.test(title)) return false;
+  const esc = legend.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (!/\b(jr|sr|ii|iii)\b\.?$/i.test(legend.name) && new RegExp(`${esc}\\s+(jr|sr|ii|iii)\\b`, "i").test(title)) return false;
+  return true;
+}
+
 export function availability(s: string | null | undefined): Product["availability"] {
   const v = (s ?? "").toLowerCase().replace(/[^a-z]/g, "");
   if (v === "instock" || v === "limitedavailability") return "in-stock";

@@ -16,7 +16,7 @@ import path from "node:path";
 import { loadStore, getTeam } from "../src/lib/data";
 import { checkStore } from "../src/lib/validate";
 import { campaignFromLink } from "../src/lib/impactDeals";
-import { CATALOG_ID_PREFIX, has, https, isJersey, itemToProduct, mergeProducts, namesPlayer, nameVariants, pickJerseys, rejectReason, type ImpactItem } from "../src/lib/impactCatalog";
+import { CATALOG_ID_PREFIX, has, https, isJersey, isLegendPhoto, itemToProduct, mergeProducts, namesPlayer, nameVariants, pickJerseys, rejectReason, type ImpactItem } from "../src/lib/impactCatalog";
 import { getPopularLists, groupMatches, type PopularProduct } from "../src/lib/popularLists";
 import { getLegends } from "../src/lib/affiliate";
 import { DIAGNOSTIC_CATALOG_ID } from "../src/lib/impactDiagnostic";
@@ -244,7 +244,7 @@ async function syncLegends(dryRun: boolean) {
     let items: ImpactItem[] = [];
     const ok = (i: ImpactItem, cat: string) =>
       String(i.CatalogId) === cat && (i.CampaignId == null || String(i.CampaignId) === String(campaignId)) &&
-      !!i.Name && namesPlayer(i.Name, g.name) && isJersey(i.Name, g.name) && has(i.Name, nick) && !!https(i.ImageUrl) && !!https(i.Url);
+      !!i.Name && namesPlayer(i.Name, g.name) && isJersey(i.Name, g.name) && isLegendPhoto(i.Name, g) && has(i.Name, nick) && !!https(i.ImageUrl) && !!https(i.Url);
     const rank = (i: ImpactItem) =>
       (/youth|toddler|infant|kid|preschool|women/i.test(i.Name!) ? 4 : 0) + (/mitchell|throwback|legacy|retired|legend|hardwood|cooperstown/i.test(i.Name!) ? 0 : 1) + (/out ?of ?stock/i.test(i.StockAvailability ?? "") ? 2 : 0) + (isRender(i) ? 8 : 0) +
       // Game jerseys over practice and fashion tops; a legend's preferred look (data/legends.json photoPrefer) first.
@@ -267,8 +267,9 @@ async function syncLegends(dryRun: boolean) {
       next[g.slug] = { title: pick.Name!.trim(), image: https(pick.ImageUrl)!, merchantId, affiliateUrl: https(pick.Url)!, lastVerified: today };
       console.log(`leg   ${g.name}: ${pick.Name}`);
     } else {
-      if (prev[g.slug]) next[g.slug] = prev[g.slug];
-      console.log(`leg   ${g.name}: no matching jersey${prev[g.slug] ? " (kept previous photo)" : ""}`);
+      const keep = prev[g.slug] && isLegendPhoto(prev[g.slug].title, g) ? prev[g.slug] : undefined;
+      if (keep) next[g.slug] = keep;
+      console.log(`leg   ${g.name}: no matching jersey${keep ? " (kept previous photo)" : ""}`);
     }
   }
   console.log(`${found} of ${getLegends().length} legends have a jersey photo`);

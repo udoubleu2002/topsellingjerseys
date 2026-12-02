@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { availability, isJersey, nameVariants, priceFit, itemToProduct, mergeProducts, pickJerseys, CATALOG_SOURCE, type ImpactItem } from "@/lib/impactCatalog";
+import { availability, isJersey, isLegendPhoto, nameVariants, priceFit, itemToProduct, mergeProducts, pickJerseys, CATALOG_SOURCE, type ImpactItem } from "@/lib/impactCatalog";
 import { getPlayer, getTeam } from "@/lib/data";
 import { ProductSchema, type Product } from "@/lib/schema";
 
@@ -129,5 +129,23 @@ describe("Impact Lids catalog", () => {
     expect(isJersey("Men's Nike Tee Higgins White Cincinnati Bengals  Game Jersey")).toBe(false);
     expect(isJersey("Men's Nike Tee Higgins White Cincinnati Bengals  Game Jersey", "Tee Higgins")).toBe(true);
     expect(isJersey("Men's Nike Tee Higgins Black Cincinnati Bengals Name & Number T-Shirt", "Tee Higgins")).toBe(false);
+  });
+});
+
+describe("isLegendPhoto", () => {
+  const nfl = { name: "Joe Montana", league: "nfl" };
+  it("keeps adult men's game jerseys", () => {
+    expect(isLegendPhoto("Men's Mitchell & Ness Joe Montana Scarlet San Francisco 49ers 1989 Legacy Replica Jersey", nfl)).toBe(true);
+    expect(isLegendPhoto("Men's Mitchell & Ness Emmitt Smith White Dallas Cowboys Legacy Replica Jersey", { name: "Emmitt Smith", league: "nfl" })).toBe(true);
+  });
+  it("drops women's, kids', long-sleeve hockey-style and non-jersey items", () => {
+    expect(isLegendPhoto("Men's Mitchell & Ness Joe Montana Scarlet San Francisco 49ers Hockey Jersey", nfl)).toBe(false);
+    expect(isLegendPhoto("Women's Nike Joe Montana Scarlet San Francisco 49ers Game Retired Player Jersey", nfl)).toBe(false);
+    expect(isLegendPhoto("Youth Mitchell & Ness Joe Montana Jersey", nfl)).toBe(false);
+    expect(isLegendPhoto("Martin Brodeur New Jersey Devils Hall of Fame Patch", { name: "Martin Brodeur", league: "nhl" })).toBe(false);
+  });
+  it("drops a son's jersey", () => {
+    expect(isLegendPhoto("Unisex Nike Tim Hardaway Jr. Black Miami Heat Swingman Jersey", { name: "Tim Hardaway", league: "nba" })).toBe(false);
+    expect(isLegendPhoto("Men's Nike Ken Griffey Jr. White Seattle Mariners Home Replica Jersey", { name: "Ken Griffey Jr.", league: "mlb" })).toBe(true);
   });
 });
