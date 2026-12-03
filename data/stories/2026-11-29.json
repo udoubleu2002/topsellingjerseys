@@ -44,7 +44,7 @@
         "href": "/top-selling-mls-jerseys/"
       }
     ],
-    "shopLabel": "Find LAFC Jerseys at Lids",
+    "shopLabel": "Find LAFC Jerseys at Fanatics",
     "shopQuery": "Son Heung-min LAFC jersey",
     "updateTrigger": "An LAFC win in Game 3, a deep playoff run, or a new MLS jersey sales list.",
     "sources": [
@@ -115,7 +115,7 @@
         "href": "/top-selling-nhl-jerseys/"
       }
     ],
-    "shopLabel": "Find Edmonton Oilers Jerseys at Lids",
+    "shopLabel": "Find Edmonton Oilers Jerseys at Fanatics",
     "shopQuery": "Leon Draisaitl Oilers jersey",
     "updateTrigger": "An Oilers winning streak, another overtime winner, or a new NHL jersey sales list.",
     "sources": [
@@ -182,7 +182,7 @@
         "href": "/top-selling-nhl-jerseys/"
       }
     ],
-    "shopLabel": "Find Dallas Stars Jerseys at Lids",
+    "shopLabel": "Find Dallas Stars Jerseys at Fanatics",
     "shopQuery": "Miro Heiskanen Stars jersey",
     "updateTrigger": "Another multi-point game, a Stars winning streak, or a new NHL jersey sales list.",
     "sources": [

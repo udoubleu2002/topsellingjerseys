@@ -43,7 +43,7 @@
         "href": "/players/drake-maye/"
       }
     ],
-    "shopLabel": "Find Fernando Mendoza Jerseys at Lids",
+    "shopLabel": "Find Fernando Mendoza Jerseys at Fanatics",
     "shopQuery": "Fernando Mendoza Raiders jersey",
     "updateTrigger": "Mendoza named the starter, or a new rookie jersey ranking.",
     "sources": [
@@ -123,7 +123,7 @@
         "href": "/players/cooper-flagg/"
       }
     ],
-    "shopLabel": "Find Cameron Boozer Jerseys at Lids",
+    "shopLabel": "Find Cameron Boozer Jerseys at Fanatics",
     "shopQuery": "Cameron Boozer Grizzlies jersey",
     "updateTrigger": "A new Rookie Ladder, or the NBA's first jersey sales list of the season.",
     "sources": [
@@ -188,7 +188,7 @@
         "href": "/players/shohei-ohtani/"
       }
     ],
-    "shopLabel": "Find Milwaukee Brewers Jerseys at Lids",
+    "shopLabel": "Find Milwaukee Brewers Jerseys at Fanatics",
     "shopQuery": "Milwaukee Brewers World Series champions jersey",
     "updateTrigger": "MLB's next jersey sales list, or the parade and offseason moves.",
     "sources": [
@@ -265,7 +265,7 @@
         "href": "/top-selling-mlb-jerseys/"
       }
     ],
-    "shopLabel": "Find Jacob Misiorowski Jerseys at Lids",
+    "shopLabel": "Find Jacob Misiorowski Jerseys at Fanatics",
     "shopQuery": "Jacob Misiorowski Brewers jersey",
     "updateTrigger": "The NL Cy Young announcement in November.",
     "sources": [
@@ -340,7 +340,7 @@
         "href": "/top-selling-nhl-jerseys/"
       }
     ],
-    "shopLabel": "Find Connor Hellebuyck Jerseys at Lids",
+    "shopLabel": "Find Connor Hellebuyck Jerseys at Fanatics",
     "shopQuery": "Connor Hellebuyck Devils jersey",
     "updateTrigger": "Hellebuyck's first month in New Jersey, or a Devils playoff berth.",
     "sources": [
@@ -410,7 +410,7 @@
         "href": "/players/luis-suarez/"
       }
     ],
-    "shopLabel": "Find Lionel Messi Jerseys at Lids",
+    "shopLabel": "Find Lionel Messi Jerseys at Fanatics",
     "shopQuery": "Lionel Messi Inter Miami jersey",
     "updateTrigger": "Each remaining match, and MLS's 2026 best-selling jerseys list.",
     "sources": [
@@ -486,7 +486,7 @@
         "href": "/top-selling-mls-jerseys/"
       }
     ],
-    "shopLabel": "Find Petar Musa Jerseys at Lids",
+    "shopLabel": "Find Petar Musa Jerseys at Fanatics",
     "shopQuery": "Petar Musa FC Dallas jersey",
     "updateTrigger": "Each remaining match.",
     "sources": [

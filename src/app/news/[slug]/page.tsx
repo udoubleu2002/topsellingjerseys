@@ -8,8 +8,8 @@ import { ShopButton } from "@/components/ShopButton";
 import { TrustNote } from "@/components/TrustNote";
 import { JsonLd } from "@/components/JsonLd";
 import { PopularJerseys } from "@/components/PopularJerseys";
-import { getAnyTeam, getLeague } from "@/lib/data";
-import { productOffer, storyOffer } from "@/lib/affiliate";
+import { getAnyTeam, getLeague, getTeam } from "@/lib/data";
+import { playerOffer, storyOffer } from "@/lib/affiliate";
 import { ProductImage } from "@/components/ProductImage";
 import { PriceTag } from "@/components/PriceTag";
 import { abs, site } from "@/lib/config";
@@ -46,20 +46,25 @@ export default async function StoryPage({ params }: Props) {
   const team = s.teamId ? getAnyTeam(s.teamId) : undefined;
   const offer = storyOffer(s);
   const jersey = storyJersey(s);
-  const jerseyOffer = jersey ? productOffer(jersey.product) : null;
+  // Jersey links go to Fanatics (the primary store) when its tracking is set: a search for the player's jerseys there.
+  // Lids, whose feed supplies these photos, is linked only as the fallback when Fanatics is not available. The Lids price
+  // is shown only when the button opens that exact Lids listing, so a price never sits beside another store's link.
+  const jerseyLink = (j: { player: Parameters<typeof playerOffer>[0]; product: Parameters<typeof playerOffer>[2] }) =>
+    playerOffer(j.player, getTeam(j.player.teamId ?? j.player.lastTeamId), j.product);
+  const jerseyOffer = jersey ? jerseyLink(jersey) : null;
   // Shown in the sidebar on wide screens and under the headline on phones, where the sidebar falls below the story.
   const jerseyCard = (placement: string, className: string) =>
     jersey && jerseyOffer && (
       <div className={className}>
         <ProductImage player={jersey.player} product={jersey.product} priority />
         <p className="story-jersey-title">{jersey.product.title}</p>
-        <PriceTag product={jersey.product} />
-        <ShopButton offer={jerseyOffer} ctx={{ league: league.id, playerId: jersey.player.id, placement, page }}>View this jersey at {jerseyOffer.merchantName}</ShopButton>
+        {jerseyOffer.kind === "product" && <PriceTag product={jersey.product} />}
+        <ShopButton offer={jerseyOffer} ctx={{ league: league.id, playerId: jersey.player.id, placement, page }}>{jerseyOffer.kind === "product" ? "View this jersey" : `Shop ${jersey.player.name} jerseys`} at {jerseyOffer.merchantName}</ShopButton>
       </div>
     );
   const page = `story_${s.slug}`;
   // Banner of the subject's jerseys (one per style) under the headline, on every screen size.
-  const lineup = storyJerseys(s).map((j) => ({ ...j, offer: productOffer(j.product) })).filter((j) => j.offer);
+  const lineup = storyJerseys(s).map((j) => ({ ...j, offer: jerseyLink(j) })).filter((j) => j.offer);
   const more = getStories(s.league).filter((x) => x.slug !== s.slug).slice(0, 4);
   const url = abs(storyPath(s));
   const ld = {
@@ -104,7 +109,7 @@ export default async function StoryPage({ params }: Props) {
                     <li key={product.id} className="jersey-banner-item">
                       <ProductImage player={player} product={product} priority />
                       <p className="jersey-banner-style">{jerseyLabel(product)}</p>
-                      <PriceTag product={product} />
+                      {offer!.kind === "product" && <PriceTag product={product} />}
                       <ShopButton offer={offer!} ctx={{ league: league.id, playerId: player.id, placement: "story_jersey_banner", page }}>View at {offer!.merchantName}</ShopButton>
                     </li>
                   ))}
@@ -125,7 +130,7 @@ export default async function StoryPage({ params }: Props) {
               {jerseyCard("story_jersey", "story-jersey story-jersey-side")}
               {offer ? (
                 <>
-                  <ShopButton offer={offer} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_shop", page }} variant={jersey ? "ghost" : "primary"}>{s.shopLabel.replace(/\bat Lids\b/, `at ${offer.merchantName}`)}</ShopButton>
+                  <ShopButton offer={offer} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_shop", page }} variant={jersey ? "ghost" : "primary"}>{s.shopLabel.replace(/\bat (Lids|Fanatics)\b/, `at ${offer.merchantName}`)}</ShopButton>
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {s.subject} jerseys, with every style, size and price they carry.</p>
                 </>
