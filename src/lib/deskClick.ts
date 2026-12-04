@@ -70,6 +70,7 @@ const str = (v: unknown, max: number) => (typeof v === "string" ? v.slice(0, max
 /**
  * Passes a page view on to the editor desk (same DESK_CLICK_URL and key as clicks): the page, the referring
  * address, any utm_ tags, screen width, and Netlify's rough location. The desk keeps no IP address.
+ * Views from a browser marked at /me/ are flagged so the desk leaves them out, like its clicks.
  */
 export function sendView(req: Request, v: Record<string, unknown>, self: string) {
   const url = process.env.DESK_CLICK_URL;
@@ -81,6 +82,7 @@ export function sendView(req: Request, v: Record<string, unknown>, self: string)
     utm_source: str(v.utm_source, 80), utm_medium: str(v.utm_medium, 80), utm_campaign: str(v.utm_campaign, 120),
     w: Number(v.w) || 0, reload: v.reload === true, self,
     ip, ua: (req.headers.get("user-agent") ?? "").slice(0, 400), geo: (req.headers.get("x-nf-geo") ?? "").slice(0, 4000),
+    me: isMe(req),
   };
   after(async () => {
     try {

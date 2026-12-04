@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
 /**
- * Marks this browser as the editor's own, so the editor desk leaves its Shop clicks out of the counts.
+ * Marks this browser as the editor's own, so the editor desk leaves its visits and Shop clicks out of the counts.
  * Anyone can open it, but it only changes how their own clicks are counted. ?set=1 marks, ?set=0 unmarks.
  */
 export async function GET(req: Request) {
@@ -23,8 +23,8 @@ export async function GET(req: Request) {
   }
   const me = /(?:^|;\s*)tsj_me=1(?:;|$)/.test(req.headers.get("cookie") ?? "");
   const msg = me
-    ? "This browser is marked as yours. Your Shop clicks here are still counted, but the editor desk leaves them out of its numbers."
-    : "This browser is not marked. Mark it so the editor desk leaves your own Shop clicks out of its numbers. Do this once in each browser and phone you use.";
+    ? "This browser is marked as yours. The editor desk leaves your visits and Shop clicks here out of its numbers."
+    : "This browser is not marked. Mark it so the editor desk leaves your own visits and Shop clicks out of its numbers. Do this once in each browser and phone you use.";
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>Mark this browser as me</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 16px;color:#1d2b22;background:#faf6ee}
