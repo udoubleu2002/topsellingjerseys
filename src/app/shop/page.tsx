@@ -35,7 +35,7 @@ export default function ShopPage() {
               {leagues.map(({ league }) => <a key={league.id} href={`#shop-${league.id}`} style={{ "--lg": league.accent } as React.CSSProperties}>{league.name}</a>)}
               <a href="#by-team">By team</a>
               <Link href="/popular-jerseys/throwback-jerseys/">Throwbacks</Link>
-              <Link href="/black-friday-jersey-deals/">Black Friday deals</Link>
+              <Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link>
               <Link href="/jersey-gift-guide/">Gift guide</Link>
             </nav>
           </div>
