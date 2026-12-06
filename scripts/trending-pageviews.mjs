@@ -10,7 +10,7 @@ import path from "node:path";
 
 const DATA = path.join(process.cwd(), "data");
 const dry = process.argv.includes("--dry-run");
-const UA = "TopSellingJerseysTrending/1.0 (https://topsellingjerseys.net; weekly trending lists)";
+const UA = "TopSellingJerseysTrending/1.0 (https://topsellingjerseys.com; weekly trending lists)";
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

@@ -11,7 +11,7 @@
 const BASE = process.env.BASE || "http://localhost:3000";
 const internalOnly = process.argv.includes("--internal");
 const UA = "Mozilla/5.0 (compatible; TopSellingJerseysLinkCheck/1.0)";
-const SITE_HOSTS = new Set(["topsellingjerseys.net", "www.topsellingjerseys.net"]);
+const SITE_HOSTS = new Set(["topsellingjerseys.com", "www.topsellingjerseys.com", "topsellingjerseys.net", "www.topsellingjerseys.net"]);
 
 const pool = async (items, n, fn) => {
   const out = new Array(items.length);

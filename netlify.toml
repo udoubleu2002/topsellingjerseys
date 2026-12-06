@@ -15,9 +15,36 @@
 [[plugins]]
   package = "/netlify/plugins/warm-images"
 
-# One host for search engines: send www to the main domain (www must be a domain alias on the Netlify site).
+# One host for search engines: topsellingjerseys.com is the home of the site (it must be the primary domain on the
+# Netlify site, with topsellingjerseys.net, www.topsellingjerseys.net and www.topsellingjerseys.com as domain aliases).
+# Every old .net address, and www, goes to the same page on the .com with a permanent redirect, so search rankings carry over.
+# Keep these rules, and keep renewing topsellingjerseys.net, for good: links to the old domain live on in other sites.
+[[redirects]]
+  from = "https://topsellingjerseys.net/*"
+  to = "https://topsellingjerseys.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://topsellingjerseys.net/*"
+  to = "https://topsellingjerseys.com/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "https://www.topsellingjerseys.net/*"
-  to = "https://topsellingjerseys.net/:splat"
+  to = "https://topsellingjerseys.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.topsellingjerseys.net/*"
+  to = "https://topsellingjerseys.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.topsellingjerseys.com/*"
+  to = "https://topsellingjerseys.com/:splat"
   status = 301
   force = true

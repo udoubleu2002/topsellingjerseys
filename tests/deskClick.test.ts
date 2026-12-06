@@ -12,6 +12,13 @@ describe("isAutomated", () => {
     expect(check(req("https://topsellingjerseys.net/out/x/", { referer: "https://topsellingjerseys.net/players/stephen-curry/" }))).toBe(false);
   });
 
+  it("counts a click from a page on the .com domain, and from an old .net page during the move", () => {
+    const com = (url: string, headers: Record<string, string> = {}) =>
+      new Request(url, { headers: { host: "topsellingjerseys.com", "user-agent": UA, ...headers } });
+    expect(check(com("https://topsellingjerseys.com/out/x/", { referer: "https://topsellingjerseys.com/players/stephen-curry/" }))).toBe(false);
+    expect(check(com("https://topsellingjerseys.com/out/x/", { referer: "https://topsellingjerseys.net/players/stephen-curry/" }))).toBe(false);
+  });
+
   it("counts a user-initiated browser navigation even without a page", () => {
     expect(check(req("https://topsellingjerseys.net/out/x/", { "sec-fetch-user": "?1", "sec-fetch-mode": "navigate" }))).toBe(false);
   });

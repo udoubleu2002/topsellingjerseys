@@ -6,7 +6,7 @@ export const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless/
 const publicHost = (req: Request) =>
   (req.headers.get("x-forwarded-host") || req.headers.get("host") || new URL(req.url).host).split(",")[0].trim().toLowerCase();
 
-const SITE_HOST = /(^|\.)topsellingjerseys\.net$|\.netlify\.app$|^localhost$/i;
+const SITE_HOST = /(^|\.)topsellingjerseys\.(com|net)$|\.netlify\.app$|^localhost$/i;
 
 /** The page the link was on: the link's own ?from= (added in the browser), else the Referer (this site only). */
 export function fromPage(req: Request) {
