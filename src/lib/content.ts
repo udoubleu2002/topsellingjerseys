@@ -19,7 +19,7 @@ export const leagueCopy: Record<string, { keyword: string; alt: string; title: (
     title: (r) => `Top Selling NFL Jerseys ${pubYear(r)}: NFLPA Top ${r.entries.length} Best Sellers`,
     intro:
       "The NFL Players Association publishes the most watched sales list in football. It ranks players by licensed merchandise sold over a full year, and jerseys make up most of it. Below are the best selling NFL jerseys on the latest year-end list, in its published order, with each player's 2026 season to date.",
-    meta: "Top selling NFL jerseys from the NFLPA's latest year-end player sales list, in published order. The most popular NFL jerseys, 2026 stats and where to shop.",
+    meta: "NFL jersey sales rankings: the top selling NFL jerseys from the NFLPA's latest year-end sales list, in published order, with 2026 stats and where to shop.",
     faq: [
       { q: "How often does the NFLPA publish its sales list?", a: "The NFLPA usually releases a midseason list covering March through August and a year-end list covering March through February. We add each new list as a dated report and keep earlier lists in the archive." },
       { q: "Why are some players shown with a team they no longer play for?", a: "The NFLPA credits each player's sales to the team he played for during the sales period. We keep that team on the list and note a later move, so the published ranking is never rewritten." },

@@ -63,7 +63,7 @@ export function MobileMenu() {
           <li><Link href="/shop/">Shop all jerseys<Chevron /></Link></li>
           <li><Link href="/best-selling-jerseys/">Best selling jerseys<Chevron /></Link></li>
           {getLivePopularLists().length > 0 && <li><Link href="/popular-jerseys/">College, soccer, WBC &amp; throwbacks<Chevron /></Link></li>}
-          <li><Link href={BLACK_FRIDAY_PATH}>Black Friday deals{blackFriday && <span className="mm-pill">Sale</span>}<Chevron /></Link></li>
+          <li><Link href={BLACK_FRIDAY_PATH}>Holiday jersey deals{blackFriday && <span className="mm-pill">Sale</span>}<Chevron /></Link></li>
           <li><Link href="/jersey-gift-guide/">Jersey gift guide<Chevron /></Link></li>
         </ul>
 
