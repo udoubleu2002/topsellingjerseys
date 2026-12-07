@@ -46,10 +46,19 @@ Patterns to rotate through, adapted to the news (always with the player's full n
 
 New ones are welcome. Keep them fact-based: no claims about sales, selling out or what fans are buying.
 
+## Sources: local outlets only
+
+Every story, past and future, cites **local sources only**: outlets in the featured player's team market, never national ones. This applies to the research as well as the `sources` list: take facts from local coverage, and leave out a fact only a national outlet reported.
+
+- **Counts as local:** the team's own site (for example `celtics.com`, `packers.com`, or a team section on a league domain such as `nhl.com/bruins/`, `mlb.com/brewers/`, `nba.com/celtics/`); newspapers, TV and radio stations and sports sites based in the team's city or region (for the Celtics: Boston Globe, Boston Herald, MassLive, NBC Sports Boston, WEEI, WBZ); for a Canadian team, the city's own paper and stations (Edmonton Journal, not TSN). Use the outlet's own staff reporting.
+- **Does not count:** national outlets and aggregators, such as ESPN, CBS Sports, Yahoo Sports, NBC Sports national and ProFootballTalk, Fox Sports, Sports Illustrated, The Athletic national pieces, Bleacher Report, The Ringer, USA Today, ABC/CBS/NBC News, AP wire stories (even when a local site reprints one), the league's national news pages (`nfl.com/news`, `nba.com/news`, `nhl.com/news`, `mlb.com/news`, `mlssoccer.com/news`, `wnba.com/news`), stat sites (StatMuse, Basketball-Reference and the like), Wikipedia, fantasy sites and outlets in another team's market.
+- **One exception:** a sales rank may cite the official published sales list it comes from (NFLPA, NBA/NBPA, NHL, MLB/MLBPA, WNBA, MLS), because that list is the only source for it. Mark that entry with `"salesList": true`. Prefer local coverage of the list when it exists.
+- At least two local sources per story, each dated. `npm run validate` rejects a story that cites a known national outlet.
+
 ## Writing rules
 
 - **Original writing only.** Take facts from sources, never their wording. Do not quote players, coaches or outlets, and do not reuse a headline or a distinctive phrase. Paraphrase what someone said as a fact ("Keefe praised his new goalie") or leave it out.
-- Verify every number, date, score and team against a dated source, and list it in `sources` (with `date` when known).
+- Verify every number, date, score and team against a dated local source (see above), and list it in `sources` (with `date` when known).
 - Sales claims only from a published list, named with its sales period. With no list, write about popularity signals and why demand is rising (role, breakout, market, fan buzz, the look) and mark that as analysis; never state or imply actual sales figures, a sales rank, selling out, or short supply.
 - No invented quotes, prices, availability or rankings. Mark analysis and speculation as such.
 
