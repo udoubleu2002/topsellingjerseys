@@ -27,7 +27,7 @@ export default function MyJerseysPage() {
   const topJson = JSON.stringify(top).replace(/</g, "\\u003c");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader active="my-jerseys" />
       <main id="main" data-page-type="my_jerseys">
         <section className="mj-hero">
           <div className="wrap">

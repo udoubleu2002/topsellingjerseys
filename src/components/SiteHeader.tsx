@@ -2,7 +2,8 @@ import Link from "next/link";
 import { site, backend, backendEnabled } from "@/lib/config";
 import { getLeagues } from "@/lib/data";
 import { getLivePopularLists } from "@/lib/popularLists";
-import { JerseyIcon } from "./Brand";
+import { JerseyIcon, NewsIcon, TagIcon, VintageIcon } from "./Brand";
+import { BLACK_FRIDAY_PATH } from "@/lib/blackFriday";
 import { MobileMenu } from "./MobileMenu";
 
 export function SiteHeader({ active }: { active?: string }) {
@@ -36,11 +37,33 @@ export function SiteHeader({ active }: { active?: string }) {
           <input id="q-desktop" name="q" type="search" placeholder="Search players or teams" autoComplete="off" />
           <button type="submit">Search</button>
         </form>
-        <a className="mj-link" href="/my-jerseys/" aria-label="My Jerseys: build and share your jersey collection">
-          <JerseyIcon />
-          <span className="mj-link-text">My Jerseys</span>
-          <span className="mj-badge" data-mj-count hidden suppressHydrationWarning>0</span>
-        </a>
+        {/* Top-right Menu on wider screens: My Jerseys, Deals, Vintage and Jersey News. Phones get the full MobileMenu panel instead. */}
+        <details className="top-menu">
+          <summary aria-label="Menu">
+            <span className="mm-burger" aria-hidden="true"><i /><i /><i /></span>
+            <span>Menu</span>
+            <span className="mj-badge" data-mj-count hidden suppressHydrationWarning>0</span>
+          </summary>
+          <nav className="top-menu-panel" aria-label="Menu">
+            <a href="/my-jerseys/" aria-current={active === "my-jerseys" ? "page" : undefined}>
+              <JerseyIcon />
+              <span><b>My Jerseys</b><small>Build and share your collection</small></span>
+              <span className="mj-badge" data-mj-count hidden suppressHydrationWarning>0</span>
+            </a>
+            <Link href={BLACK_FRIDAY_PATH} aria-current={active === "deals" ? "page" : undefined}>
+              <TagIcon />
+              <span><b>Deals</b><small>Top sellers on sale now</small></span>
+            </Link>
+            <Link href="/popular-jerseys/throwback-jerseys/" aria-current={active === "vintage" ? "page" : undefined}>
+              <VintageIcon />
+              <span><b>Vintage</b><small>Throwback jerseys of the legends</small></span>
+            </Link>
+            <Link href="/news/" aria-current={active === "news" ? "page" : undefined}>
+              <NewsIcon />
+              <span><b>Jersey News</b><small>Daily stories from every league</small></span>
+            </Link>
+          </nav>
+        </details>
         <MobileMenu />
       </div>
       <script src="/my-jerseys.js" defer data-keep {...(backendEnabled ? { "data-sb-url": backend.url, "data-sb-key": backend.anonKey } : {})} />
