@@ -12,7 +12,6 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Product } from "@/lib/schema";
 import { ProductImage } from "@/components/ProductImage";
 import { ShopButton } from "@/components/ShopButton";
-import { StatsPanel } from "@/components/PlayerBits";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { PriceTag } from "@/components/PriceTag";
 import { productStyle, styleTags } from "@/lib/productStyle";
@@ -31,8 +30,8 @@ import { PopularJerseys } from "@/components/PopularJerseys";
 import { RotatingSlot } from "@/components/SideRail";
 import { rectFor } from "@/lib/lidsAds";
 import {
-  getPlayers, getPlayerBySlug, getLeague, getTeam, getMerchant, getAppearances, getLatestAppearance, getStatLine, getProducts, getPlayer,
-  isIndexable, teamLabel, teamPlayers, loadStore, reportStatus,
+  getPlayers, getPlayerBySlug, getLeague, getTeam, getMerchant, getAppearances, getLatestAppearance, getProducts, getPlayer,
+  isIndexable, teamLabel, teamPlayers, reportStatus,
 } from "@/lib/data";
 import { productOffer, searchOffer, playerOffers } from "@/lib/affiliate";
 import { abs, site } from "@/lib/config";
@@ -53,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const league = getLeague(p.leagues[0])!;
   const top = getLatestAppearance(p.id);
   const team = getTeam(p.teamId ?? p.lastTeamId);
-  const ctx = { player: p, league, team, latest: top, line: getStatLine(p.id) };
+  const ctx = { player: p, league, team, latest: top };
   const title = playerTitle(ctx);
   const description = playerDescription(ctx);
   return pageMeta({ title, description, path: `/players/${p.slug}/`, noindex: !isSearchIndexable(p), type: "profile", image: `/players/${p.slug}/opengraph-image/` });
@@ -67,8 +66,6 @@ export default async function PlayerPage({ params }: Props) {
   const appearances = getAppearances(player.id);
   // Only a place on the league's latest report counts as the player's current ranking.
   const latest = getLatestAppearance(player.id);
-  const line = getStatLine(player.id);
-  const allLines = loadStore().stats.filter((s) => s.playerId === player.id && !s.isDemo).sort((a, b) => (b.throughDate ?? "").localeCompare(a.throughDate ?? ""));
   const products = getProducts(player.id);
   const isYouth = (p: Product) => productStyle(p).fit === "Youth";
   const youthProducts = products.filter((p) => p.productType === "jersey" && isYouth(p));
@@ -94,10 +91,8 @@ export default async function PlayerPage({ params }: Props) {
     : [];
 
   const rankOf = (id: string) => latest?.ranking.entries.find((e) => e.playerId === id)?.rank;
-  const seo = { player, league, team, latest, line };
+  const seo = { player, league, team, latest };
   const intro = playerIntro(seo);
-  // The hero shows the season stats in full just below, so its intro leaves out the one-line stat summary.
-  const heroIntro = playerIntro({ ...seo, line: undefined });
   const faq = [
     ...playerFaq(seo),
     ...(youthProducts.length ? [{ q: `Does ${player.name} have a youth jersey?`, a: `Yes. ${youthProducts[0].title} is listed at ${getMerchant(youthProducts[0].merchantId)?.name ?? "the retailer"}${youthProducts[0].price !== null ? ` for ${new Intl.NumberFormat("en-US", { style: "currency", currency: youthProducts[0].currency ?? "USD" }).format(youthProducts[0].price)}` : ""} (checked ${fmtShortDate(youthProducts[0].lastVerified)}). The shopping section above links to it with sizes and stock.` }] : []),
@@ -191,7 +186,7 @@ export default async function PlayerPage({ params }: Props) {
                 <span>{player.position}</span>
                 {player.number && <span>No. {player.number}</span>}
               </p>
-              {heroIntro && <p className="p-intro">{heroIntro}</p>}
+              {intro && <p className="p-intro">{intro}</p>}
               {player.overview && <p className="lede p-overview">{player.overview}</p>}
               <dl className="facts">
                 <div><dt>Team</dt><dd>{team?.name ?? "—"}</dd></div>
@@ -227,11 +222,6 @@ export default async function PlayerPage({ params }: Props) {
               <AffiliateNote />
             </aside>
             <div className="phero-extra">
-              <section aria-labelledby="st-h1">
-                <h2 id="st-h1" className="phero-h">{line ? `${line.season}${line.competition === "postseason" ? " postseason" : ""} stats` : "Stats"}</h2>
-                <StatsPanel line={line} />
-                {line?.source && <p className="shop-note">Source: <a href={line.source} target="_blank" rel="noopener nofollow">{new URL(line.source).hostname.replace(/^www\./, "")}</a>, checked {fmtShortDate(line.updatedAt)}</p>}
-              </section>
               <section aria-labelledby="hl-h">
                 <h2 id="hl-h" className="phero-h">Highlights</h2>
                 <ul className="highlights">
@@ -259,28 +249,6 @@ export default async function PlayerPage({ params }: Props) {
                     {profile.jerseyPoints.map((j) => <li key={j.label}><strong>{j.label}.</strong> {j.text}</li>)}
                   </ul>
                   <p>{profile.closing}</p>
-                </div>
-              </section>
-            )}
-
-            {allLines.length > 1 && (
-              <section className="block" aria-labelledby="st-h">
-                <h2 id="st-h">Stat history</h2>
-                <div className="table-wrap">
-                  <table className="table">
-                    <caption className="sr-only">All stat lines on file</caption>
-                    <thead><tr><th>Season</th><th>Team</th><th>Numbers</th><th>Through</th></tr></thead>
-                    <tbody>
-                      {allLines.map((s) => (
-                        <tr key={`${s.season}-${s.competition}`}>
-                          <td>{s.season}{s.competition === "postseason" ? " postseason" : ""}</td>
-                          <td>{getTeam(s.teamId)?.name}</td>
-                          <td>{s.statistics.map((x) => `${x.label} ${x.value}`).join(" · ")}</td>
-                          <td>{fmtShortDate(s.throughDate)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
                 </div>
               </section>
             )}

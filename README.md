@@ -1,6 +1,6 @@
 # Top Selling Jerseys
 
-Jersey sales rankings for the NFL, NBA, MLB, NHL and MLS, with player profiles, stats and affiliate shopping links.
+Jersey sales rankings for the NFL, NBA, MLB, NHL and MLS, with player profiles and affiliate shopping links.
 Next.js 15 (App Router) + TypeScript. Content is JSON in `data/`, validated with zod on every build.
 
 ## Quick start
@@ -20,11 +20,10 @@ npm run test:e2e             # crawl + layout checks against a running server (n
 | --- | --- |
 | `data/leagues.json`, `teams.json` | Leagues (slug, name) and teams (colors used for image placeholders). |
 | `data/players.json` | One record per player: stable `id` and `slug`, team, position, number, verified birthday, exactly 3 sourced highlights. |
-| `data/stats.json` | Stat lines, separate from players. Each has season, competition, source URL, `throughDate` and `isDemo`. |
 | `data/rankings/<league>/<id>.json` | One file per published report (a dated snapshot). Never edited in place once published; a new report is a new file. |
 | `data/products.json` | Verified product listings (empty until listings are verified; see below). |
 | `data/merchants.json` | Retailers: search URL template and the **name** of the env var holding affiliate parameters. |
-| `data/research/*.json` | Research notes used to update players and stats (`python3 scripts/apply_research.py <file>`). |
+| `data/research/*.json` | Research notes used to update players (`python3 scripts/apply_research.py <file>`). |
 | `src/app/` | Pages: `/`, `/top-selling-<league>-jerseys/`, `/players/<slug>/`, `/rankings/`, `/rankings/<league>/<id>/`, `/search/`, info pages, `/out/<offerId>/` redirect, `sitemap.xml`, `robots.txt`. |
 | `src/lib/` | Data access (`data.ts`), schemas, validation, affiliate link building, analytics, formatting. |
 
@@ -37,8 +36,8 @@ npm run test:e2e             # crawl + layout checks against a running server (n
 4. Compare the draft to the source, set `"status": "published"`, and set the old report to `"archived"` if you like (the newest published report is shown either way). Use the same `series` as earlier reports only when the method and period length match; rank movement is shown only within a series.
 5. `npm run build`. The build fails on any validation error.
 
-### Stats and highlights
-Edit `stats.json` (or write a research file and run `apply_research.py`). Always set `throughDate` and `source`. A value you cannot confirm is left out, not estimated. Derived totals must say so in `note`.
+### Highlights
+Edit `players.json` (or write a research file and run `apply_research.py`). Every highlight needs a source. A fact you cannot confirm is left out, not estimated. The site does not show season stats, so there is nothing to keep current between games.
 
 ### Freshness
 `src/lib/config.ts` → `site.lastReviewed` is the date the content was last reviewed. League pages warn when a report's sales period ended more than 120 days before that date.
@@ -105,7 +104,6 @@ Vercel: import the repo, set the env vars from `.env.example`, deploy. Any Node 
 
 - No admin UI: data is edited as JSON with the validated CLI workflow above.
 - No team pages; teams are searchable and linked from player pages.
-- Stats are maintained by hand from cited sources, not a live feed. A stats provider (for example Sportradar or SportsDataIO) would plug into `stats.json` generation.
 - Product photos and player portraits need licensed sources; placeholders are clearly labeled until then.
 - Privacy policy and terms are templates that need legal review.
 

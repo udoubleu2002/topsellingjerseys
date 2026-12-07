@@ -1,15 +1,10 @@
 import { teamNickname } from "./cities";
-import type { League, Player, StatLine, Team } from "./schema";
+import type { League, Player, Team } from "./schema";
 import { fmtDate, age } from "./format";
 import { site } from "./config";
 
 type Appearance = { ranking: { title: string; publisher: string; publishedDate: string; periodStart: string | null; periodEnd: string | null; periodLabel: string }; rank: number; reportTeam?: Team };
-type Ctx = { player: Player; league: League; team?: Team; latest?: Appearance; line?: StatLine };
-
-/** "GP 3, G 1, A 2, PTS 3": the first few numbers of a stat line, in the order the source lists them. */
-export function statSummary(line: StatLine | undefined, n = 4): string {
-  return line ? line.statistics.slice(0, n).map((s) => `${s.label} ${s.value}`).join(", ") : "";
-}
+type Ctx = { player: Player; league: League; team?: Team; latest?: Appearance };
 
 /** Search title: puts the jersey number in when it still fits on one search-result line. */
 export function playerTitle({ player, league, team, latest }: Ctx): string {
@@ -38,17 +33,16 @@ export function numberAnswer({ player, team }: Pick<Ctx, "player" | "team">): st
 
 /**
  * Meta description, up to about 160 characters: the jersey number answer first (it is what most searches ask),
- * then the sales-list rank, then the season line when it still fits, then the shopping line.
+ * then the sales-list rank, then the shopping line.
  */
-export function playerDescription({ player, league, team, latest, line }: Ctx): string {
+export function playerDescription({ player, league, team, latest }: Ctx): string {
   // "NHL (Shop.NHL.com / Fanatics), as reported by HockeyFeed" -> "NHL"; the league name is added only when missing.
   const pub = latest?.ranking.publisher.split(/ \(|, /)[0] ?? "";
   const list = pub.includes(league.name) ? pub : `${pub} ${league.name}`;
   const lead = numberAnswer({ player, team }) || `${player.name}${team && player.teamId ? `, ${team.name}` : ""} ${player.position}.`;
   const rank = latest ? ` No. ${latest.rank} on the ${list} jersey sales list.` : "";
-  const stats = line?.statistics.length ? ` ${line.season}: ${statSummary(line, 3)}.` : "";
   const shop = ` See ${player.name} jerseys for sale by style, size and price.`;
-  const full = `${lead}${rank}${stats}${shop}`;
+  const full = `${lead}${rank}${shop}`;
   return full.length <= 165 ? full : `${lead}${rank}${shop}`;
 }
 
@@ -71,7 +65,7 @@ export function playerIntro({ player, league, team, latest }: Ctx): string {
 }
 
 /** Questions people search for, answered only with facts the page already shows. */
-export function playerFaq({ player, league, team, latest, line }: Ctx): { q: string; a: string }[] {
+export function playerFaq({ player, league, team, latest }: Ctx): { q: string; a: string }[] {
   const faq: { q: string; a: string }[] = [];
   if (player.number) faq.push({ q: `What jersey number is ${player.name}?`, a: numberAnswer({ player, team }) });
   if (team) faq.push({ q: `What team is ${player.name} on?`, a: player.teamId ? `${player.name} plays for the ${team.name} (${league.name}).` : `${player.name} is listed as ${player.status.toLowerCase()}. The last team on file is the ${team.name}.` });
@@ -80,7 +74,6 @@ export function playerFaq({ player, league, team, latest, line }: Ctx): { q: str
     faq.push({ q: `Is ${player.name}'s jersey a top seller?`, a: `Yes. ${player.name} ranked No. ${latest.rank} on ${latest.ranking.title}, published by ${latest.ranking.publisher} on ${fmtDate(latest.ranking.publishedDate)}${moved}.` });
   }
   faq.push({ q: `Where can I find ${player.name} jerseys for sale?`, a: `The shop button on this page opens every ${player.name} jersey for sale at the retailer, in men's, women's and youth sizes where they're made, with current prices. ${site.name} may earn a commission on purchases.` });
-  if (line?.statistics.length) faq.push({ q: `What are ${player.name}'s ${line.season} stats?`, a: `Through ${fmtDate(line.throughDate)}, ${player.name} has ${statSummary(line, 6)}.` });
   if (player.birthday) faq.push({ q: `How old is ${player.name}?`, a: `${player.name} was born on ${fmtDate(player.birthday)} and is ${age(player.birthday, site.lastReviewed)}.` });
   return faq;
 }

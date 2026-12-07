@@ -12,7 +12,7 @@ import { SideRail } from "@/components/SideRail";
 import { TeamRosters } from "@/components/TeamRosters";
 import { Movement } from "@/components/Movement";
 import { JsonLd } from "@/components/JsonLd";
-import { getLeagues, getLeagueBySlug, getCurrentRanking, getRankings, getPlayer, getTeam, getAnyTeam, getProducts, entryTeams, commonStatsThrough } from "@/lib/data";
+import { getLeagues, getLeagueBySlug, getCurrentRanking, getRankings, getPlayer, getTeam, getAnyTeam, getProducts, entryTeams } from "@/lib/data";
 import { JerseyArt, rankedJersey } from "@/components/HomeBits";
 import { ShopButton } from "@/components/ShopButton";
 import { RankFilter } from "@/components/RankFilter";
@@ -168,7 +168,7 @@ export default async function LeaguePage({ params }: Props) {
         <div className="wrap page-head league-head lg-facts lg-facts-after">
           {ranking ? (
             <>
-              <Freshness ranking={ranking} statsThrough={commonStatsThrough(ranking)} />
+              <Freshness ranking={ranking} />
               <div className="head-meta">
                 <SourceLine ranking={ranking} />
                 <ReportNotes ranking={ranking} />

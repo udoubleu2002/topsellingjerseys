@@ -55,11 +55,6 @@ export function checkStore(s: Store, opts: { allowDemo?: boolean; profiledIds?: 
     if (!p.birthday) warnings.push(`${p.id}: birthday not verified`);
     if (!s.rankings.some((r) => r.entries.some((e) => e.playerId === p.id)) && !opts.profiledIds?.has(p.id)) warnings.push(`${p.id}: not in any ranking and no write-up (page will be noindex)`);
   }
-  for (const st of s.stats) {
-    if (!playerIds.has(st.playerId)) errors.push(`stats: unknown player ${st.playerId}`);
-    if (st.isDemo && !opts.allowDemo) errors.push(`stats: demo row for ${st.playerId} must not ship`);
-    if (!st.throughDate && st.statistics.length) errors.push(`stats: ${st.playerId} ${st.season} has numbers but no through-date`);
-  }
   const productIds = new Set<string>();
   for (const pr of s.products) {
     if (productIds.has(pr.id)) errors.push(`duplicate product id ${pr.id}`);

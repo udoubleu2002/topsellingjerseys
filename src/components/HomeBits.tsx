@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { League, Player, Product, Ranking, Team } from "@/lib/schema";
-import { getPlayer, getTeam, getProducts, getStatLine, entryTeams, reportStatus } from "@/lib/data";
+import { getPlayer, getTeam, getProducts, entryTeams, reportStatus } from "@/lib/data";
 import { outPath, playerOffer } from "@/lib/affiliate";
 import { jerseyImg } from "@/lib/img";
 import { fmtShortDate, fmtDate } from "@/lib/format";
@@ -48,8 +48,6 @@ export function JerseyArt({ player, team, product, number, w, priority = false }
   );
 }
 
-const statSkip = (league: string) => (league === "nhl" || league === "mls" ? ["GP", "GS", "MIN"] : ["GP", "G", "GS", "MIN"]);
-
 /** One of the six league-leader cards: the No. 1 on each league's latest published report. */
 export function LeaderCard({ league, ranking, priority }: { league: League; ranking: Ranking; priority?: boolean }) {
   const first = ranking.entries[0];
@@ -82,8 +80,7 @@ export function LeaderCard({ league, ranking, priority }: { league: League; rank
 export function FeaturedPlayer() {
   const f = getFeatured();
   if (!f) return null;
-  const { player, team, league, appearance, stats, product } = f;
-  const quick = stats?.statistics.filter((s) => !statSkip(stats.league).includes(s.label)).slice(0, 4) ?? [];
+  const { player, team, league, appearance, product } = f;
   const offer = playerOffer(player, team, product);
   const leagueSlug = league?.slug;
   return (
@@ -112,16 +109,6 @@ export function FeaturedPlayer() {
               <li key={w.text}>{w.text} <a href={w.source} target="_blank" rel="noopener nofollow">Source</a></li>
             ))}
           </ul>
-          {quick.length > 0 && stats && (
-            <div className="feature-stats">
-              <dl>
-                {quick.map((s) => (
-                  <div key={s.label}><dt>{s.label}</dt><dd>{s.value}</dd></div>
-                ))}
-              </dl>
-              <p className="feature-note">{stats.season} {stats.competition === "regular-season" ? "regular season" : "postseason"}, through {fmtDate(stats.throughDate)}{stats.source && <> · <a href={stats.source} target="_blank" rel="noopener nofollow">stats source</a></>}</p>
-            </div>
-          )}
           <div className="feature-acts">
             <Link className="btn-light" href={`/players/${player.slug}/`}>Player profile</Link>
             {leagueSlug && appearance && <Link className="btn-line" href={`/${leagueSlug}/`}>Full {league?.name} ranking</Link>}
@@ -191,7 +178,7 @@ export function LeagueTopFive({ league, ranking }: { league: League; ranking: Ra
   );
 }
 
-/** Editorial ranking card: big rank, jersey photo, name, team and league, stats with their date, report context, quiet shop link. */
+/** Editorial ranking card: big rank, jersey photo, name, team and league, report context, quiet shop link. */
 export function PlayerRankCard({ league, ranking, rank }: { league: League; ranking: Ranking; rank: number }) {
   const e = ranking.entries[rank - 1];
   const p = getPlayer(e.playerId)!;
@@ -199,8 +186,6 @@ export function PlayerRankCard({ league, ranking, rank }: { league: League; rank
   const product = rankedJersey(p, e.teamIdAtReport);
   const offerProduct = getProducts(p.id).find((x) => x.productType === "jersey");
   const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), offerProduct);
-  const line = getStatLine(p.id);
-  const stats = line?.statistics.filter((s) => !statSkip(league.id).includes(s.label)).slice(0, 3) ?? [];
   const tier = rank <= 3 ? ` is-top is-${["gold", "silver", "bronze"][rank - 1]}` : "";
   return (
     <li className={`rkc${tier}`} data-impression="home_list" data-league={league.id} data-player={p.id} data-rank={rank} style={{ "--tc": reportTeam?.colors.primary ?? league.accent } as React.CSSProperties}>
@@ -210,12 +195,7 @@ export function PlayerRankCard({ league, ranking, rank }: { league: League; rank
         <h3 className="rkc-name"><Link href={`/players/${p.slug}/`}>{p.name}</Link></h3>
         <p className="rkc-team">{reportTeam?.name ?? p.status} · {league.name}{p.position ? ` · ${p.position}` : ""}</p>
         {now && <p className="rkc-now">{now}</p>}
-        {stats.length > 0 && line && (
-          <p className="rkc-stats" title={`${line.season} stats through ${fmtDate(line.throughDate)}`}>
-            {stats.map((s) => <span key={s.label}><b>{s.value}</b> {s.label}</span>)}
-          </p>
-        )}
-        <p className="rkc-ctx">No. {rank} of {ranking.entries.length} · {fmtShortDate(ranking.publishedDate)} list{line?.throughDate ? ` · stats thru ${fmtShortDate(line.throughDate)}` : ""}</p>
+        <p className="rkc-ctx">No. {rank} of {ranking.entries.length} · {fmtShortDate(ranking.publishedDate)} list</p>
       </div>
       <div className="rkc-acts">
         {offer && (

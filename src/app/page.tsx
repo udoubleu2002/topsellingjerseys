@@ -23,7 +23,7 @@ import { SideRail } from "@/components/SideRail";
 import { site, abs } from "@/lib/config";
 import { organization, organizationId } from "@/lib/organization";
 
-export const metadata: Metadata = pageMeta({ title: "Top Selling Sports Jerseys: NFL, NBA, MLB, NHL, WNBA & MLS", description: "The top selling sports jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS: the best sellers on each league's latest published sales list, with sources and dates.", path: "/", shareTitle: "Best-Selling Jerseys Across Six Leagues", shareText: "See the best-selling jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS, ranked from the published sales lists, with stats and links to shop." });
+export const metadata: Metadata = pageMeta({ title: "Top Selling Sports Jerseys: NFL, NBA, MLB, NHL, WNBA & MLS", description: "The top selling sports jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS: the best sellers on each league's latest published sales list, with sources and dates.", path: "/", shareTitle: "Best-Selling Jerseys Across Six Leagues", shareText: "See the best-selling jerseys in the NFL, NBA, WNBA, MLB, NHL and MLS, ranked from the published sales lists, with links to shop." });
 
 export default function Home() {
   const leagues = getLeagues().map((l) => ({ league: l, ranking: getCurrentRanking(l.id) })).filter((x) => x.ranking);
@@ -236,7 +236,7 @@ export default function Home() {
             </div>
             <div>
               <h3>Dated and sourced</h3>
-              <p>Every list shows when it was published, which sales period it covers and when we last checked it. Player stats carry their own through-date. See every report on the <Link href="/sources/">sources page</Link>.</p>
+              <p>Every list shows when it was published, which sales period it covers and when we last checked it. See every report on the <Link href="/sources/">sources page</Link>.</p>
             </div>
             <div>
               <h3>Shopping stays separate</h3>

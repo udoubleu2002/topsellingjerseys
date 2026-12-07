@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach } from "vitest";
-import { loadStore, getCurrentRanking, rankMovement, getStatLine, isIndexable, getPlayer, getLeagues, getTeam } from "@/lib/data";
+import { loadStore, getCurrentRanking, rankMovement, isIndexable, getPlayer, getLeagues, getTeam } from "@/lib/data";
 import { checkStore, checkRanking } from "@/lib/validate";
 import { withAffiliate, searchOffer, resolveOffer } from "@/lib/affiliate";
 import { age, fmtDate, period } from "@/lib/format";
@@ -22,10 +22,6 @@ describe("data store", () => {
       expect(p.highlights).toHaveLength(3);
       expect(new Set(p.highlights.map((h) => h.text)).size).toBe(3);
     }
-  });
-  it("never serves demo stats", () => {
-    expect(loadStore().stats.some((s) => s.isDemo)).toBe(false);
-    for (const p of loadStore().players) expect(getStatLine(p.id)?.isDemo ?? false).toBe(false);
   });
   it("marks ranked players indexable", () => {
     expect(isIndexable(getPlayer("josh-allen")!)).toBe(true);
