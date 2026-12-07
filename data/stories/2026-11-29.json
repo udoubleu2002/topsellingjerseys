@@ -54,19 +54,10 @@
         "date": "2026-11-28"
       },
       {
-        "label": "MLSsoccer.com via Yahoo Sports: Son and Bouanga power LAFC to Game 3 vs. St. Louis",
-        "url": "https://sports.yahoo.com/soccer/articles/son-heung-min-denis-bouanga-051600478.html",
-        "date": "2026-11-29"
-      },
-      {
-        "label": "Los Angeles Times via Yahoo Sports: Son scores twice as LAFC keeps its season alive",
-        "url": "https://sports.yahoo.com/soccer/articles/son-heung-min-scores-twice-034702581.html",
-        "date": "2026-11-29"
-      },
-      {
         "label": "MLSsoccer.com: Top MLS jerseys of 2026 (MLS Store sales, Jan. 1 to Oct. 30, 2026)",
         "url": "https://www.mlssoccer.com/news/lionel-messi-son-heung-min-lead-top-mls-jerseys-in-2026",
-        "date": "2026-11-03"
+        "date": "2026-11-03",
+        "salesList": true
       }
     ]
   },
@@ -98,7 +89,7 @@
       "Edmonton trailed 2-0 after the first period. Connor McDavid scored in the third to extend his point streak to five games, Evan Bouchard tied it late off a Draisaitl faceoff win, and Devon Levi made 19 saves to give the comeback a chance.",
       "## Why fans are buying in",
       "The win ended a five-game losing streak and came one night after Seattle beat Edmonton 4-2 in the first half of a home-and-home. It lifted the Oilers to 18-7-4 and sent them home with a much better feeling than the night before.",
-      "It also added to a résumé few active players can match. The goal was Draisaitl's 21st career overtime winner, fourth most in NHL history, per NHL.com. He and McDavid also became the first teammates in league history to each reach 50 points in a season for the fifth time. In our analysis, that partnership is the reason Oilers fans pick between two jerseys, and nights like this keep No. 29 firmly in that conversation.",
+      "It also added to a résumé few active players can match. The goal was Draisaitl's 21st career overtime winner, fourth most in NHL history. He and McDavid also became the first teammates in league history to each reach 50 points in a season for the fifth time. In our analysis, that partnership is the reason Oilers fans pick between two jerseys, and nights like this keep No. 29 firmly in that conversation.",
       "## The look",
       "Draisaitl wears No. 29. The banner above shows the royal blue home jersey and the white road version, with the orange trim Edmonton fans know on sight.",
       "## Why this jersey will last",
@@ -120,8 +111,8 @@
     "updateTrigger": "An Oilers winning streak, another overtime winner, or a new NHL jersey sales list.",
     "sources": [
       {
-        "label": "NHL.com: Draisaitl scores in OT, Oilers rally past Kraken",
-        "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+        "label": "Oilers.com: Draisaitl scores in OT, Oilers rally past Kraken",
+        "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
         "date": "2026-11-29"
       },
       {
@@ -130,8 +121,8 @@
         "date": "2026-11-28"
       },
       {
-        "label": "NHL.com: Kraken rally to hand Oilers fifth straight loss",
-        "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+        "label": "Oilers.com: Kraken rally to hand Oilers fifth straight loss",
+        "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
         "date": "2026-11-28"
       }
     ]
@@ -163,7 +154,7 @@
       "Miro Heiskanen set a career high with five points on Saturday, Nov. 28, scoring once and assisting four times as the Dallas Stars beat the Utah Mammoth 7-4 at American Airlines Center.",
       "His goal, a snap shot from the slot after he picked off a pass, tied the game 2-2 late in the first period. From there, his passes kept setting up the goals that pulled Dallas ahead for good.",
       "## Why fans are buying in",
-      "The night put Heiskanen in rare company. Per NHL.com, he is just the second Finland-born defenseman in NHL history with a five-point game, joining Reijo Ruotsalainen, who did it on March 23, 1987.",
+      "The night put Heiskanen in rare company. He is just the second Finland-born defenseman in NHL history with a five-point game, joining Reijo Ruotsalainen, who did it on March 23, 1987.",
       "It also came when Dallas needed it. The Stars had lost two straight, and the win lifted them to 16-8-2. Jason Robertson added two goals and two assists, and Mikko Rantanen scored twice on the power play, but Heiskanen was the player tying the night together. In our analysis, that is what makes a defenseman's jersey stand out: he does not just protect leads, he drives the offense from the back end.",
       "The night had extra Dallas flavor. Jamie Benn was honored before the game for reaching 1,000 NHL points, Tyler Seguin became the fifth player in franchise history with 400 assists, and Jake Oettinger stopped 35 shots.",
       "## The look",
@@ -187,13 +178,8 @@
     "updateTrigger": "Another multi-point game, a Stars winning streak, or a new NHL jersey sales list.",
     "sources": [
       {
-        "label": "NHL.com: Mammoth at Stars game recap",
-        "url": "https://www.nhl.com/news/utah-mammoth-dallas-stars-game-recap-november-28-2026",
-        "date": "2026-11-29"
-      },
-      {
-        "label": "Canadian Press: Scores for Saturday, Nov. 28, 2026",
-        "url": "https://lethbridgeherald.com/sports/national-sports/2026/11/29/scores-and-sports-schedule-for-saturday-nov-28-2026/",
+        "label": "Stars.com: Mammoth at Stars game recap",
+        "url": "https://www.nhl.com/stars/news/utah-mammoth-dallas-stars-game-recap-november-28-2026",
         "date": "2026-11-29"
       }
     ]

@@ -218,8 +218,7 @@ export function checkStories(stories: Story[], s: Store, articles: Article[]) {
       }
     }
     // Stories cite local sources only (docs/daily-stories.md): team sites and outlets in the team's market, never national ones.
-    // Enforced from Dec. 8, 2026; earlier stories are being rewritten to local sources separately.
-    if (st.publishedDate >= LOCAL_SOURCES_FROM) for (const src of st.sources) {
+    for (const src of st.sources) {
       const why = nationalSource(src.url);
       if (why && !(src.salesList && isSalesListPublisher(src.url))) errors.push(`${id}: source ${src.url} is ${why}; cite local coverage from the team's market instead`);
     }
@@ -228,9 +227,6 @@ export function checkStories(stories: Story[], s: Store, articles: Article[]) {
   }
   return { errors, warnings };
 }
-
-/** First publishing day checked for local-only sources. */
-export const LOCAL_SOURCES_FROM = "2026-12-08";
 
 /** National outlets, wires, aggregators and stat sites a story may not cite. */
 const NATIONAL_HOSTS = [
