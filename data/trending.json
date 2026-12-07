@@ -14,12 +14,6 @@
         "previousViews": 512330
       },
       {
-        "playerId": "fernando-mendoza",
-        "wikipediaTitle": "Fernando_Mendoza",
-        "views": 128640,
-        "previousViews": 64196
-      },
-      {
         "playerId": "brock-purdy",
         "wikipediaTitle": "Brock_Purdy",
         "views": 88412,
@@ -48,12 +42,6 @@
         "wikipediaTitle": "Christian_McCaffrey",
         "views": 48348,
         "previousViews": 51146
-      },
-      {
-        "playerId": "nick-emmanwori",
-        "wikipediaTitle": "Nick_Emmanwori",
-        "views": 47627,
-        "previousViews": 2301
       },
       {
         "playerId": "joe-burrow",
@@ -96,6 +84,18 @@
         "wikipediaTitle": "Shedeur_Sanders",
         "views": 32574,
         "previousViews": 7215
+      },
+      {
+        "playerId": "george-kittle",
+        "wikipediaTitle": "George_Kittle",
+        "views": 31354,
+        "previousViews": 78252
+      },
+      {
+        "playerId": "jahmyr-gibbs",
+        "wikipediaTitle": "Jahmyr_Gibbs",
+        "views": 31116,
+        "previousViews": 85389
       }
     ],
     "nba": [
@@ -442,6 +442,12 @@
         "previousViews": 4433
       },
       {
+        "playerId": "evgeni-malkin",
+        "wikipediaTitle": "Evgeni_Malkin",
+        "views": 4405,
+        "previousViews": 4066
+      },
+      {
         "playerId": "cale-makar",
         "wikipediaTitle": "Cale_Makar",
         "views": 4106,
@@ -454,16 +460,10 @@
         "previousViews": 5583
       },
       {
-        "playerId": "patrick-kane",
-        "wikipediaTitle": "Patrick_Kane",
-        "views": 3833,
-        "previousViews": 5496
-      },
-      {
-        "playerId": "connor-bedard",
-        "wikipediaTitle": "Connor_Bedard",
-        "views": 3810,
-        "previousViews": 5466
+        "playerId": "will-smith",
+        "wikipediaTitle": "Will_Smith_(ice_hockey)",
+        "views": 3950,
+        "previousViews": 4403
       }
     ],
     "mls": [
