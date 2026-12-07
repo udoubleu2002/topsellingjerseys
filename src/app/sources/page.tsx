@@ -2,13 +2,12 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { InfoPage } from "@/components/InfoPage";
-import { getLeagues, getRankings, getCurrentRanking, loadStore, reportStatus } from "@/lib/data";
+import { getLeagues, getRankings, getCurrentRanking, reportStatus } from "@/lib/data";
 import { fmtShortDate, period } from "@/lib/format";
 
-export const metadata: Metadata = pageMeta({ title: "Jersey Sales Sources and Data Coverage", description: "Every jersey sales report behind Top Selling Jerseys, with publishers and dates, plus how current the player stats are for each league.", path: "/sources/" });
+export const metadata: Metadata = pageMeta({ title: "Jersey Sales Sources and Data Coverage", description: "Every jersey sales report behind Top Selling Jerseys, with publishers, dates, sales periods and when we last checked each one.", path: "/sources/" });
 
 export default function Sources() {
-  const { stats, players } = loadStore();
   return (
     <InfoPage title="Sources and Data Coverage" path="/sources/" lede="The reports behind each ranking and how current the player data is.">
       <p className="src-intro">Every ranking on this site comes from a report someone else published. This page lists each one: who published it, when, the sales period it covers, when we last checked our copy against it, and whether a newer report has replaced it.</p>
@@ -64,23 +63,6 @@ export default function Sources() {
         <li><strong>NHL:</strong> the league shared its 2025-26 list on social media. We cite published coverage of it and cross-checked the order against a second outlet.</li>
         <li><strong>MLS:</strong> the 2026 list (MLS Store, January 1 to October 30, 2026) replaced the 2025 season list as the latest MLS report on November 3, 2026. The 2025 list stays online as a historical report.</li>
       </ul>
-      <h2>Player statistics coverage</h2>
-      <div className="table-wrap">
-        <table className="table">
-          <thead><tr><th>League</th><th>Players</th><th>With stats</th><th>Latest through-date</th></tr></thead>
-          <tbody>
-            {getLeagues().map((l) => {
-              const ps = players.filter((p) => p.leagues[0] === l.id);
-              const withStats = ps.filter((p) => stats.some((s) => s.playerId === p.id && s.statistics.length && !s.isDemo));
-              const latest = stats.filter((s) => s.league === l.id).map((s) => s.throughDate ?? "").sort().pop();
-              return (
-                <tr key={l.id}><td>{l.name}</td><td>{ps.length}</td><td>{withStats.length}</td><td>{fmtShortDate(latest)}</td></tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-      <p>Statistics are collected from league sites, team sites and established stats publishers, and each player page links its stat source. They are updated by hand, not by a live feed, so they can trail the latest game. See the <Link href="/methodology/">methodology</Link>.</p>
     </InfoPage>
   );
 }

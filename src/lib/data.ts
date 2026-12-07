@@ -6,8 +6,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import {
-  LeagueSchema, TeamSchema, PlayerSchema, StatLineSchema, RankingSchema, MerchantSchema, ProductSchema, PromotionSchema,
-  type League, type Team, type Player, type StatLine, type Ranking, type Merchant, type Product, type Promotion,
+  LeagueSchema, TeamSchema, PlayerSchema, RankingSchema, MerchantSchema, ProductSchema, PromotionSchema,
+  type League, type Team, type Player, type Ranking, type Merchant, type Product, type Promotion,
 } from "./schema";
 import { getProfile } from "./profiles";
 import { site } from "./config";
@@ -31,7 +31,6 @@ export interface Store {
   leagues: League[];
   teams: Team[];
   players: Player[];
-  stats: StatLine[];
   rankings: Ranking[];
   merchants: Merchant[];
   products: Product[];
@@ -52,7 +51,6 @@ export function loadStore(): Store {
     leagues: readJson("leagues.json", z.array(LeagueSchema)),
     teams: readJson("teams.json", z.array(TeamSchema)),
     players: readJson("players.json", z.array(PlayerSchema)),
-    stats: readJson("stats.json", z.array(StatLineSchema)),
     rankings,
     merchants: readJson("merchants.json", z.array(MerchantSchema)),
     products: readJson("products.json", z.array(ProductSchema)),
@@ -162,13 +160,6 @@ export function getLatestAppearance(playerId: string) {
   return getAppearances(playerId).find((a) => getCurrentRanking(a.ranking.league)?.id === a.ranking.id);
 }
 
-/** Latest regular-season stat line for the player, unless it is demo data. */
-export function getStatLine(playerId: string): StatLine | undefined {
-  return loadStore()
-    .stats.filter((s) => s.playerId === playerId && !s.isDemo)
-    .sort((a, b) => (b.throughDate ?? "").localeCompare(a.throughDate ?? ""))[0];
-}
-
 export const getProducts = (playerId: string) =>
   loadStore().products.filter((p) => p.playerId === playerId && !p.flagged);
 
@@ -202,12 +193,6 @@ export function teamLabel(p: Player): string {
   const team = getTeam(p.teamId ?? p.lastTeamId);
   if (p.teamId) return team?.name ?? "";
   return team ? `${p.status} (last team: ${team.name})` : p.status;
-}
-
-/** Latest stat through-date among a ranking's players, or null when players' dates differ. */
-export function commonStatsThrough(r: Ranking): string | null {
-  const dates = new Set(r.entries.map((e) => getStatLine(e.playerId)?.throughDate ?? null));
-  return dates.size === 1 ? [...dates][0] : null;
 }
 
 /** Promotions running on the given date (defaults to today in US Eastern time, when retailer codes switch), optionally for one league. */

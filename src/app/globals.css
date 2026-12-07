@@ -153,11 +153,6 @@ p { margin: 0; }
 .highlights li { position: relative; padding-left: 16px; font-size: 15px; color: var(--ink-2); max-width: 70ch; }
 .highlights li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--line-2); }
 .highlights li:first-child::before { background: var(--accent); }
-.stats { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.stat { padding: 8px 16px 8px 0; margin-right: 16px; min-width: 56px; }
-.stat dt { font: 600 11px/1.3 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.stat dd { margin: 2px 0 0; font: 700 22px/1.1 var(--f-num); font-variant-numeric: tabular-nums; }
-.stat-meta { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .shop-col { display: grid; gap: 8px; align-content: start; }
 .shop-label { font: 600 11px/1.3 var(--f-body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .btn-shop { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 16px; border-radius: 4px; background: var(--accent); color: #fff; text-decoration: none; font: 600 15px/1.2 var(--f-body); text-align: center; transition: background .15s ease; }
@@ -309,7 +304,7 @@ p { margin: 0; }
   .p-name { font-size: 21px; }
   .rcard .body-col { display: contents; }
   .rcard .p-ident { grid-column: 3; align-self: center; }
-  .rcard .highlights, .rcard .body-col > div:last-child, .rcard .body-col > .stat-meta { grid-column: 1 / -1; }
+  .rcard .highlights, .rcard .body-col > div:last-child { grid-column: 1 / -1; }
   .rcard .highlights { margin-top: 14px; }
   .shop-col { grid-column: 1 / -1; grid-template-columns: 1fr; }
   .ph-num { font-size: 40px; }
@@ -362,8 +357,7 @@ p { margin: 0; }
 .lrow-who { display: grid; min-width: 0; }
 .lrow-name { font-weight: 700; font-size: 16px; text-decoration: none; line-height: 1.25; }
 .lrow-name:hover { text-decoration: underline; }
-.lrow-team, .lrow-stats { font-size: 13px; color: var(--muted); line-height: 1.35; }
-.lrow-stats { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.lrow-team { font-size: 13px; color: var(--muted); line-height: 1.35; }
 .btn-sm { min-height: 34px; padding: 6px 14px; font-size: 14px; }
 @media (max-width: 900px) {
   .hero-slim .hero-in { grid-template-columns: 1fr; gap: 16px; }
@@ -421,7 +415,6 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
 .lrow.is-first .lrow-rank { color: var(--gold); -webkit-text-stroke: 0; }
 .lrow-tile { width: 46px; height: 46px; border-radius: 5px; font: 800 21px/1 var(--f-num); background-image: linear-gradient(155deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, .28)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 4px 12px rgba(0, 0, 0, .35); }
 .lrow-name { font: 700 19px/1.1 var(--f-head); text-transform: uppercase; letter-spacing: .02em; }
-.lrow-stats { color: var(--ink-2); font-family: var(--f-num); font-size: 15px; letter-spacing: .02em; }
 .btn-shop { font: 700 16px/1.1 var(--f-num); letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 6px 18px rgba(232, 68, 44, .25); }
 .btn-sm { min-height: 36px; padding: 6px 16px; font-size: 15px; }
 .btn-ghost { background: transparent; color: var(--ink); font: 700 15px/1.1 var(--f-num); letter-spacing: .08em; text-transform: uppercase; }
@@ -436,7 +429,6 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
 .p-meta strong { color: var(--ink); }
 .highlights li { color: var(--ink-2); }
 .highlights li:first-child::before { background: var(--accent); }
-.stat dd { font-size: 26px; }
 .pframe { background: var(--surface-2); border-color: var(--line-2); }
 .ph-swatch { background-image: linear-gradient(155deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, .3)); }
 .ph-num { font-weight: 800; font-size: 76px; text-shadow: 0 2px 0 rgba(0, 0, 0, .2); }
@@ -467,7 +459,6 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
   .lrow-rank { font-size: 28px; }
   .lrow-tile { width: 40px; height: 40px; font-size: 18px; }
   .lrow-name { font-size: 17px; }
-  .lrow-stats { font-size: 14px; }
   .rank-num { font-size: 44px; }
   .p-name { font-size: 26px; }
   .llist-head h2 { font-size: 28px; }
@@ -679,9 +670,6 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
   [data-page-type="player"] .block > h2 { font-size: 19px; padding-bottom: 6px; }
   [data-page-type="player"] .highlights { gap: 5px; }
   [data-page-type="player"] .highlights li { font-size: 13.5px; line-height: 1.4; padding-left: 13px; }
-  [data-page-type="player"] .stat { padding: 6px 10px 6px 0; margin-right: 10px; min-width: 40px; }
-  [data-page-type="player"] .stat dt { font-size: 9.5px; }
-  [data-page-type="player"] .stat dd { font-size: 17px; }
   [data-page-type="player"] .table { font-size: 12.5px; min-width: 540px; }
   [data-page-type="player"] .table th, [data-page-type="player"] .table td { padding: 6px 8px; }
   [data-page-type="player"] .table th { font-size: 9.5px; }
@@ -762,9 +750,9 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
   .bs-rank { font-size: 20px; }
 }
 
-/* Phones: list rows and ranking cards drop the stat lines so names and shop buttons fit; player pages keep them. */
+/* Phones: the compact homepage cities section stays hidden. */
 @media (max-width: 640px) {
-  .lrow-stats, .is-compact { display: none !important; }
+  .cities-sec.is-compact { display: none !important; }
 }
 
 /* Short button labels exist for phone list rows only. */
@@ -980,10 +968,9 @@ body { background: radial-gradient(1100px 520px at 50% -260px, #1b2746 0%, rgba(
 /* Pages with the sidebar run wider so the main column keeps its two-column lists. */
 body:has(.with-rail) { --max: 1360px; }
 
-/* Player hero: season stats and highlights sit under the photo and facts, beside the taller buy box. */
+/* Player hero: highlights sit under the photo and facts, beside the taller buy box. */
 .phero-in > .buybox { grid-column: 3; grid-row: 1 / span 2; }
 .phero-extra { grid-column: 1 / 3; grid-row: 2; display: grid; gap: 18px; min-width: 0; }
-.phero-extra .stats { margin-top: 6px; }
 .phero-extra .highlights { margin-top: 6px; }
 .phero-h { font: 700 13px/1.3 var(--f-body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 @media (max-width: 1100px) {
@@ -1037,7 +1024,7 @@ body:has(.with-rail) { --max: 1360px; }
   .hads, .side .hads { max-width: none; }
   .rail .rail-sticky { display: none; }
 }
-/* Player hero without a product photo: text and stats on the left, buy box on the right. */
+/* Player hero without a product photo: text and highlights on the left, buy box on the right. */
 @media (min-width: 1101px) {
   .phero-in.no-img > .buybox { grid-column: 2; }
   .phero-in.no-img > .phero-extra { grid-column: 1; }
@@ -1046,18 +1033,17 @@ body:has(.with-rail) { --max: 1360px; }
   .phero-in.no-img { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Wider screens: one player per line, like a leaderboard. Rank, number, name with team, stats, then the jersey
+/* Wider screens: one player per line, like a leaderboard. Rank, number, name with team, then the jersey
    buttons and Shop lined up on the right, so every row is one short line and easy to scan. */
 @media (min-width: 641px) {
   .lrows { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; padding-top: 2px; }
   .lrow { grid-template-columns: 34px 40px minmax(0, 1fr) auto; column-gap: 14px; padding-top: 7px; padding-bottom: 7px; }
   .lrow-rank { font-size: 28px; }
   .lrow-tile { width: 40px; height: 40px; font-size: 18px; }
-  .lrow-who { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); grid-template-areas: "name stats" "team stats"; column-gap: 18px; align-items: center; }
+  .lrow-who { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "team"; align-items: center; }
   .lrow-name { grid-area: name; font-size: 18px; }
   .lrow-team { grid-area: team; }
-  .lrow-stats { grid-area: stats; font-size: 15px; }
-  .lrow-name, .lrow-team, .lrow-stats { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lrow-name, .lrow-team { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .lrow-acts { display: flex; align-items: center; gap: 6px; }
   .lrow-acts > .btn-shop { order: 2; height: 34px; min-height: 34px; padding: 0 16px; font-size: 15px; box-shadow: none; }
   .lrow-acts .have-row { flex-wrap: nowrap; margin: 0; gap: 6px; }
@@ -1065,7 +1051,6 @@ body:has(.with-rail) { --max: 1360px; }
   .lrow .have-text { display: none; }
   .lrow .have-short { display: inline; }
 }
-@media (min-width: 641px) and (max-width: 860px) { .lrow-who { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "team" "stats"; } }
 @media (max-width: 640px) { .lrow-acts { display: contents; } }
 
 /* League pages: a compact header so the ranking starts near the top. Smaller title, a short intro, a slim
@@ -1646,14 +1631,6 @@ a { text-underline-offset: 3px; }
 .feature-why li { position: relative; padding-left: 18px; font-size: 15px; color: #e3e9f0; }
 .feature-why li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 2px; background: var(--gold); }
 .feature-why a { font-size: 12px; color: #9fb0c4; }
-.feature-stats { margin-top: 20px; }
-.feature-stats dl { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, max-content)); gap: 0; }
-.feature-stats dl div { padding: 0 22px; border-left: 1px solid rgba(255, 255, 255, .16); }
-.feature-stats dl div:first-child { padding-left: 0; border-left: 0; }
-.feature-stats dt { font: 700 11px/1 var(--f-num); letter-spacing: .14em; text-transform: uppercase; color: #9fb0c4; }
-.feature-stats dd { margin: 6px 0 0; font: 800 32px/1 var(--f-num); color: #fff; }
-.feature-note { margin-top: 8px; font-size: 12px; color: #9fb0c4; }
-.feature-note a { color: #c9d4e2; }
 .feature-acts { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .feature-acts .btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .25); color: #e3e9f0; min-height: 42px; font-size: 14px; }
 .feature-acts .btn-ghost:hover { border-color: var(--gold); background: transparent; color: #fff; }
@@ -1689,8 +1666,6 @@ a { text-underline-offset: 3px; }
 .rkc-name a:hover { text-decoration: underline; }
 .rkc-team { margin-top: 3px; font-size: 13.5px; color: var(--ink-2); }
 .rkc-now { font-size: 12.5px; color: var(--muted); }
-.rkc-stats { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 2px 14px; font: 500 15px/1.2 var(--f-num); color: var(--ink-2); letter-spacing: .02em; }
-.rkc-stats b { font-weight: 800; color: var(--ink); }
 .rkc-ctx { margin-top: 5px; font-size: 12px; color: var(--muted); }
 .rkc-acts { display: grid; justify-items: end; gap: 6px; }
 .rkc-acts .btn-ghost { min-height: 34px; padding: 0 12px; font-size: 13px; }
@@ -1774,8 +1749,6 @@ a { text-underline-offset: 3px; }
   .leaders { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .leader-name { font-size: 17px; }
   .feature { margin-top: 32px; }
-  .feature-stats dl { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
-  .feature-stats dl div:nth-child(3) { padding-left: 0; border-left: 0; }
   .feature-acts > * { flex: 1 1 auto; justify-content: center; }
   .lt5 { padding: 16px 14px 4px; }
   .lt5-head { grid-template-columns: 1fr; }

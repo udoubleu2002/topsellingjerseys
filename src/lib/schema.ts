@@ -44,23 +44,6 @@ export const PlayerSchema = z.object({
   lastVerified: isoDate,
 });
 
-export const StatLineSchema = z.object({
-  playerId: z.string(),
-  league: z.string(),
-  teamId: z.string(),
-  /** Season label in the league's own convention, e.g. "2026" or "2025-26". */
-  season: z.string(),
-  competition: z.enum(["regular-season", "postseason"]),
-  statistics: z.array(z.object({ label: z.string(), value: z.string(), unit: z.string().optional() })),
-  note: z.string().nullable().optional(),
-  source: url.nullable(),
-  /** Last game date the numbers include. */
-  throughDate: isoDate.nullable(),
-  updatedAt: isoDate,
-  /** Demo rows exist only for local layout work and are rejected by validation in production data. */
-  isDemo: z.boolean(),
-});
-
 export const RankingSchema = z.object({
   id: z.string(),
   league: z.string(),
@@ -143,7 +126,6 @@ export const PromotionSchema = z.object({
 export type League = z.infer<typeof LeagueSchema>;
 export type Team = z.infer<typeof TeamSchema>;
 export type Player = z.infer<typeof PlayerSchema>;
-export type StatLine = z.infer<typeof StatLineSchema>;
 export type Ranking = z.infer<typeof RankingSchema>;
 export type Merchant = z.infer<typeof MerchantSchema>;
 export type Product = z.infer<typeof ProductSchema>;

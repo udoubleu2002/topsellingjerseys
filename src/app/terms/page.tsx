@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { InfoPage } from "@/components/InfoPage";
 import { site } from "@/lib/config";
 
-export const metadata: Metadata = pageMeta({ title: "Terms of Use", description: "The terms for using Top Selling Jerseys, including how rankings and stats are provided, trademark use, and purchases made on retailer sites.", path: "/terms/" });
+export const metadata: Metadata = pageMeta({ title: "Terms of Use", description: "The terms for using Top Selling Jerseys, including how rankings and player details are provided, trademark use, and purchases made on retailer sites.", path: "/terms/" });
 
 export default function Terms() {
   return (

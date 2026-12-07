@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Ranking } from "@/lib/schema";
-import { getPlayer, getTeam, getStatLine, getProducts, rankMovement, entryTeams } from "@/lib/data";
+import { getPlayer, getTeam, getProducts, rankMovement, entryTeams } from "@/lib/data";
 import { playerOffers } from "@/lib/affiliate";
 import { ProductImage } from "./ProductImage";
 import { ShopButton } from "./ShopButton";
@@ -9,7 +9,7 @@ import { PriceTag } from "./PriceTag";
 import { ctaLabel, AltShop } from "./ShopBits";
 import { TrustNote } from "./TrustNote";
 import { TeamLink } from "./TeamLink";
-import { Highlights, StatsPanel } from "./PlayerBits";
+import { Highlights } from "./PlayerBits";
 import { fmtShortDate } from "@/lib/format";
 import { jerseyImg } from "@/lib/img";
 
@@ -24,9 +24,6 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
   const move = rankMovement(ranking, player.id);
   const href = `/players/${player.slug}/`;
   const teamLabel = reportTeam?.name ?? player.status;
-  // Same stats as the homepage list: "G" is games played in the NFL, NBA and MLB but goals in the NHL and MLS.
-  const skip = ranking.league === "nhl" || ranking.league === "mls" ? ["GP", "GS", "MIN"] : ["GP", "G", "GS", "MIN"];
-  const quick = getStatLine(player.id)?.statistics.filter((s) => !skip.includes(s.label)).slice(0, 4) ?? [];
   const c = reportTeam?.colors ?? { primary: "#e5e7eb", secondary: "#334155", accent: "#94a3b8" };
   const photo = products[0]?.image ? products[0] : undefined;
   // Every row shows the jersey photo, preferring the team the report credited; ranks 1 to 5 show it larger.
@@ -45,7 +42,6 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
               {move && move.delta !== null && move.delta !== 0 && <span className={`rank-move ${move.delta > 0 ? "up" : "down"}`}>{move.delta > 0 ? ` ▲ ${move.delta}` : ` ▼ ${-move.delta}`}</span>}
               {move && move.previousRank === null && <span className="rank-move"> New</span>}</span>
             <span className="lrow-team">{teamLabel} · {player.position}{number ? <span className="lrow-no"> · No. {number}</span> : null}{now && <span className="lrow-now">{now}</span>}</span>
-            {quick.length > 0 && <span className="lrow-stats">{quick.map((s) => `${s.value} ${s.label}`).join(" · ")}</span>}
           </span>
           <span className="rrow-end">
             <HaveJersey name={player.name} league={ranking.league} className="have-sm" />
@@ -70,7 +66,6 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
               {player.birthday && <span>Born {fmtShortDate(player.birthday)}</span>}
             </p>
             <Highlights player={player} />
-            <StatsPanel line={getStatLine(player.id)} compact />
           </div>
           <div className="shop-col">
             {offer ? (

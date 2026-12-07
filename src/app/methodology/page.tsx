@@ -49,10 +49,9 @@ export default function Methodology() {
         <li><strong>Report published:</strong> when the source released the list.</li>
         <li><strong>Sales period:</strong> the dates the sales cover.</li>
         <li><strong>Last verified:</strong> when we last checked our copy against the source.</li>
-        <li><strong>Stats through:</strong> the last game included in a player&apos;s numbers, shown separately for each player.</li>
       </ul>
-      <h2>Player details and stats</h2>
-      <p>Player details, highlights and statistics are stored separately from rankings and carry their own sources and dates. A stat we cannot confirm is left out rather than estimated. Where a season total adds a verified game line to a verified earlier total, the stat note says so.</p>
+      <h2>Player details</h2>
+      <p>Player details and highlights are stored separately from rankings and carry their own sources and dates. A fact we cannot confirm is left out rather than estimated. We do not show season statistics; league and team sites carry live numbers.</p>
       <h2>Three different teams</h2>
       <p>We keep three things apart: the <strong>team in the report</strong> (the team the sales were credited to), the player&apos;s <strong>current verified team</strong> (shown on the player page), and the <strong>team on the jersey being sold</strong> (taken from the retailer&apos;s listing, which can be an earlier team after a trade). Retired players and free agents are labeled as such.</p>
       <h2>Shopping links</h2>

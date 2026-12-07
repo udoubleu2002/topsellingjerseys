@@ -32,7 +32,7 @@ export function ReportStatusLine({ ranking, linkLeague = true }: { ranking: Rank
   );
 }
 
-export function Freshness({ ranking, statsThrough }: { ranking: Ranking; statsThrough?: string | null }) {
+export function Freshness({ ranking }: { ranking: Ranking }) {
   return (
     <>
     <ReportStatusLine ranking={ranking} />
@@ -40,7 +40,6 @@ export function Freshness({ ranking, statsThrough }: { ranking: Ranking; statsTh
       <div><dt>Report published</dt><dd><a href={ranking.sourceUrl} target="_blank" rel="noopener">{fmtDate(ranking.publishedDate)}</a></dd></div>
       <div><dt>Sales period</dt><dd>{period(ranking.periodStart, ranking.periodEnd, ranking.periodLabel)}</dd></div>
       <div><dt>Ranking last verified</dt><dd>{fmtDate(ranking.lastVerified)}</dd></div>
-      <div><dt>Player stats through</dt><dd>{statsThrough ? fmtShortDate(statsThrough) : "Varies by player"}</dd></div>
     </dl>
     </>
   );

@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getLeagues, getPlayers, getTeam, isIndexable } from "@/lib/data";
 
-export const metadata: Metadata = pageMeta({ title: "All Player Jersey Pages", description: "Every player on Top Selling Jerseys, grouped by league and team, for the NFL, NBA, WNBA, MLB, NHL and MLS. Each page has the player's jersey sales rank, stats and where to buy.", path: "/players/" });
+export const metadata: Metadata = pageMeta({ title: "All Player Jersey Pages", description: "Every player on Top Selling Jerseys, grouped by league and team, for the NFL, NBA, WNBA, MLB, NHL and MLS. Each page has the player's jersey sales rank, highlights and where to buy.", path: "/players/" });
 
 // One crawlable link to every player page, so no player page is reachable only through the sitemap.
 export default function PlayerDirectory() {
@@ -17,7 +17,7 @@ export default function PlayerDirectory() {
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Players", href: "/players/" }]} />
         <header className="wrap page-head">
           <h1>All Player Jersey Pages</h1>
-          <p className="lede">Every player we cover, by league and team. Each page shows the player&apos;s place on the latest published sales list, current stats and where to buy the jersey.</p>
+          <p className="lede">Every player we cover, by league and team. Each page shows the player&apos;s place on the latest published sales list, highlights and where to buy the jersey.</p>
         </header>
         <div className="wrap">
           {getLeagues().map((l) => {

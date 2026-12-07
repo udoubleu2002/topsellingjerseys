@@ -33,7 +33,7 @@ export function GET() {
     `- [Trending jerseys](${abs("/trending/")})`,
     `- [Jersey gift guide](${abs("/jersey-gift-guide/")})`,
     `- [All published reports](${abs("/rankings/")}): every list, including archived ones`,
-    `- [Players](${abs("/players/")}): one page per player with team, number, stats, sourced highlights and their places on the lists`,
+    `- [Players](${abs("/players/")}): one page per player with team, number, sourced highlights and their places on the lists`,
     "",
     "## Method and sources",
     "",
