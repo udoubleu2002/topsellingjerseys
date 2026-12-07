@@ -66,7 +66,7 @@ Edit `stats.json` (or write a research file and run `apply_research.py`). Always
 
 - It answers only with the header `x-diagnostic-key` (or `?key=`) equal to `IMPACT_DIAGNOSTIC_KEY`, and returns 404 otherwise or when that variable is not set.
 - It takes no other input, so it cannot be used as a proxy. Each server instance calls Impact at most once every 10 minutes (once a minute after an error).
-- `curl -H "x-diagnostic-key: $KEY" https://topsellingjerseys.net/api/impact-diagnostic/`
+- `curl -H "x-diagnostic-key: $KEY" https://topsellingjerseys.com/api/impact-diagnostic/`
 
 ## Deals, sale badges and price alerts
 

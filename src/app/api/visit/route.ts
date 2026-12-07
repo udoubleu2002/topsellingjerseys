@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   if (origin) {
     let o: URL;
     try { o = new URL(origin); } catch { return new NextResponse(null, { status: 403, headers }); }
-    if (o.host !== host && !/(^|\.)topsellingjerseys\.net$|\.netlify\.app$|^localhost$/i.test(o.hostname)) return new NextResponse(null, { status: 403, headers });
+    if (o.host !== host && !/(^|\.)topsellingjerseys\.(com|net)$|\.netlify\.app$|^localhost$/i.test(o.hostname)) return new NextResponse(null, { status: 403, headers });
     self = o.hostname;
   }
   const raw = await req.text();
