@@ -36,7 +36,7 @@ export const StorySchema = z.object({
   shopLabel: z.string(),
   shopQuery: z.string(),
   updateTrigger: z.string(),
-  sources: z.array(z.object({ label: z.string(), url, date: day.optional() })).min(1),
+  sources: z.array(z.object({ label: z.string(), url, date: day.optional(), salesList: z.boolean().optional() })).min(1),
   reviewNotes: z.array(z.string()),
   publishedDate: day,
   lastVerified: day,

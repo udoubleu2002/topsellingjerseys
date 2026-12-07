@@ -222,10 +222,60 @@ export function checkStories(stories: Story[], s: Store, articles: Article[]) {
         if (shared.length) errors.push(`${id}: headline repeats "${shared[0]}" from "${o.headline}" (${o.publishedDate}); every headline must sound different`);
       }
     }
+    // Stories cite local sources only (docs/daily-stories.md): team sites and outlets in the team's market, never national ones.
+    // Enforced from Dec. 8, 2026; earlier stories are being rewritten to local sources separately.
+    if (st.publishedDate >= LOCAL_SOURCES_FROM) for (const src of st.sources) {
+      const why = nationalSource(src.url);
+      if (why && !(src.salesList && isSalesListPublisher(src.url))) errors.push(`${id}: source ${src.url} is ${why}; cite local coverage from the team's market instead`);
+    }
     if (st.status === "draft") warnings.push(`${id}: draft, not published until reviewed`);
     for (const r of st.reviewNotes) warnings.push(`${id}: review: ${r}`);
   }
   return { errors, warnings };
+}
+
+/** First publishing day checked for local-only sources. */
+export const LOCAL_SOURCES_FROM = "2026-12-08";
+
+/** National outlets, wires, aggregators and stat sites a story may not cite. */
+const NATIONAL_HOSTS = [
+  "espn.com", "cbssports.com", "cbsnews.com", "yahoo.com", "aol.com", "nbcsports.com", "nbcnews.com", "foxsports.com", "si.com", "theathletic.com",
+  "nytimes.com", "bleacherreport.com", "theringer.com", "usatoday.com", "apnews.com", "abcnews.com", "abcnews.go.com", "reuters.com", "skysports.com",
+  "wikipedia.org", "statmuse.com", "basketball-reference.com", "baseball-reference.com", "pro-football-reference.com", "hockey-reference.com",
+  "fbref.com", "landofbasketball.com", "rotowire.com", "fantasypros.com", "clutchpoints.com", "yardbarker.com", "mlbtraderumors.com",
+  "hoopsrumors.com", "profootballrumors.com", "nationalfootballpost.com", "thescore.com", "tsn.ca", "sportsnet.ca", "dailyfaceoff.com",
+  "hockeyfeed.com", "spectorshockey.net", "dobberhockey.com", "flashscore.com", "dazn.com", "fubo.tv", "vavel.com", "lastwordonsports.com",
+  "sportskeeda.com", "essentiallysports.com", "fansided.com", "heavy.com", "foxnews.com", "msn.com", "substack.com", "ticketsmarter.com",
+  "shacknews.com", "eurohoops.net", "sportando.basketball", "bvmsports.com", "thesportsleader.com", "digitalsportsdesk.com", "aljazeera.com",
+  "bbwaa.com", "nflpa.com", "mlbpa.org", "nbpa.com",
+];
+const CBS_LOCAL = ["atlanta", "baltimore", "boston", "chicago", "colorado", "detroit", "losangeles", "miami", "minnesota", "newyork", "philadelphia", "pittsburgh", "sacramento", "sanfrancisco", "texas"];
+const NBC_RSN = ["bayarea", "boston", "chicago", "philadelphia", "washington", "california"];
+/** League news pages are national; a team's own section on a league domain (nhl.com/bruins/) is local. */
+const LEAGUE_HOSTS = ["nfl.com", "nba.com", "wnba.com", "nhl.com", "mlb.com", "milb.com", "mlssoccer.com"];
+
+/** Why a source URL is not local, or null when it may be local. */
+export function nationalSource(url: string): string | null {
+  let u: URL;
+  try { u = new URL(url); } catch { return "not a valid URL"; }
+  const host = u.hostname.replace(/^(www|amp|m|uk)\./, "");
+  const on = (h: string) => host === h || host.endsWith(`.${h}`);
+  const first = u.pathname.split("/").filter(Boolean)[0] ?? "";
+  // CBS and NBC host their local stations and regional sports networks under a market path (cbsnews.com/boston/, nbcsports.com/bayarea/).
+  if (on("cbsnews.com") && CBS_LOCAL.includes(first)) return null;
+  if (on("nbcsports.com") && NBC_RSN.includes(first)) return null;
+  if (NATIONAL_HOSTS.some(on)) return "a national outlet";
+  if (LEAGUE_HOSTS.some(on)) {
+    const national = ["news", "video", "videos", "stats", "standings", "scores", "schedule", "player", "players", "game", "games", "gamecenter", "live", "watch", "playoffs", "draft", "awards", "fantasy", "teams", "_", "ask", "tv", "media", "insider", "story"];
+    if (!first || national.includes(first)) return "a national league page";
+  }
+  return null;
+}
+
+/** Official sales-list publishers, the one exception to the local-only rule (for a sales rank). */
+function isSalesListPublisher(url: string): boolean {
+  const host = new URL(url).hostname.replace(/^www\./, "");
+  return ["nflpa.com", "nba.com", "wnba.com", "nhl.com", "mlb.com", "mlbpa.org", "nbpa.com", "mlssoccer.com"].some((h) => host === h || host.endsWith(`.${h}`));
 }
 
 /** Stock headline phrases the story run overused in early November 2026. New stories may not use them. */
