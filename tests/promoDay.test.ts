@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { addDays, promoDay, syncDealsInPage } from "../src/lib/promoDay";
+import { addDays, promoDay, promoEndsAt, syncDealsInPage, timeLeft } from "../src/lib/promoDay";
 
 describe("promoDay", () => {
   it("uses the US Eastern date, not UTC", () => {
@@ -25,5 +25,30 @@ describe("syncDealsInPage", () => {
     expect([a.hidden, b.hidden, bar.hidden]).toEqual([true, false, false]);
     syncDealsInPage(doc, "2026-11-28");
     expect(bar.hidden).toBe(true);
+  });
+});
+
+describe("promoEndsAt", () => {
+  it("ends at midnight Eastern after the last day", () => {
+    expect(new Date(promoEndsAt("2026-12-08")).toISOString()).toBe("2026-12-09T05:00:00.000Z");
+    expect(new Date(promoEndsAt("2026-07-04")).toISOString()).toBe("2026-07-05T04:00:00.000Z");
+  });
+  it("counts down", () => {
+    expect(timeLeft(7 * 3600000 + 12 * 60000)).toBe("7h 12m left");
+    expect(timeLeft(90000)).toBe("2m left");
+    expect(timeLeft(0)).toBeNull();
+  });
+});
+
+describe("Fanatics holiday week", () => {
+  it("shows the right sale each day and nothing after Dec 14", async () => {
+    const { getActivePromotions } = await import("../src/lib/data");
+    const head = (d: string) => getActivePromotions(undefined, d).filter((p) => p.merchantId === "fanatics").map((p) => p.headline);
+    expect(head("2026-12-08")[0]).toMatch(/50%/);
+    expect(head("2026-12-09")[0]).toMatch(/40%/);
+    expect(head("2026-12-10")[0]).toMatch(/60%/);
+    expect(head("2026-12-11")[0]).toMatch(/25% off with no minimum/);
+    for (const d of ["2026-12-12", "2026-12-13", "2026-12-14"]) expect(head(d)[0]).toMatch(/60%/);
+    expect(head("2026-12-15")).toEqual([]);
   });
 });
