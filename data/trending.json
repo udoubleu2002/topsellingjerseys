@@ -1,561 +1,561 @@
 {
   "note": "Weekly trending lists: English Wikipedia page views (people, not bots) per player over the last 7 full days, top 15 per league (the site shows the top 5 with a Lids jersey). Interest in the player, not jersey sales. Built by scripts/trending-pageviews.mjs.",
   "source": "https://wikimedia.org/api/rest_v1/",
-  "start": "2026-11-30",
-  "end": "2026-12-06",
-  "updated": "2026-12-07",
+  "start": "2026-12-01",
+  "end": "2026-12-07",
+  "updated": "2026-12-08",
   "playersChecked": 1026,
   "leagues": {
     "nfl": [
       {
         "playerId": "aaron-rodgers",
         "wikipediaTitle": "Aaron_Rodgers",
-        "views": 131671,
-        "previousViews": 512330
+        "views": 100011,
+        "previousViews": 536935
       },
       {
         "playerId": "brock-purdy",
         "wikipediaTitle": "Brock_Purdy",
-        "views": 88412,
-        "previousViews": 127311
+        "views": 73938,
+        "previousViews": 75898
       },
       {
         "playerId": "chuba-hubbard",
         "wikipediaTitle": "Chuba_Hubbard",
-        "views": 73691,
-        "previousViews": 10712
+        "views": 72182,
+        "previousViews": 8781
       },
       {
         "playerId": "patrick-mahomes",
         "wikipediaTitle": "Patrick_Mahomes",
-        "views": 56309,
-        "previousViews": 65934
+        "views": 50882,
+        "previousViews": 63553
       },
       {
         "playerId": "travis-kelce",
         "wikipediaTitle": "Travis_Kelce",
-        "views": 51306,
-        "previousViews": 61223
-      },
-      {
-        "playerId": "christian-mccaffrey",
-        "wikipediaTitle": "Christian_McCaffrey",
-        "views": 48348,
-        "previousViews": 51146
-      },
-      {
-        "playerId": "joe-burrow",
-        "wikipediaTitle": "Joe_Burrow",
-        "views": 47099,
-        "previousViews": 78282
-      },
-      {
-        "playerId": "kirk-cousins",
-        "wikipediaTitle": "Kirk_Cousins",
-        "views": 46688,
-        "previousViews": 111282
-      },
-      {
-        "playerId": "baker-mayfield",
-        "wikipediaTitle": "Baker_Mayfield",
-        "views": 43770,
-        "previousViews": 13844
+        "views": 46641,
+        "previousViews": 57827
       },
       {
         "playerId": "bryce-young",
         "wikipediaTitle": "Bryce_Young",
-        "views": 43181,
-        "previousViews": 10972
+        "views": 40818,
+        "previousViews": 11213
       },
       {
         "playerId": "matthew-stafford",
         "wikipediaTitle": "Matthew_Stafford",
-        "views": 43116,
-        "previousViews": 43480
+        "views": 40744,
+        "previousViews": 43668
       },
       {
-        "playerId": "maxx-crosby",
-        "wikipediaTitle": "Maxx_Crosby",
-        "views": 41415,
-        "previousViews": 5599
+        "playerId": "baker-mayfield",
+        "wikipediaTitle": "Baker_Mayfield",
+        "views": 39869,
+        "previousViews": 15721
       },
       {
-        "playerId": "shedeur-sanders",
-        "wikipediaTitle": "Shedeur_Sanders",
-        "views": 32574,
-        "previousViews": 7215
+        "playerId": "joe-burrow",
+        "wikipediaTitle": "Joe_Burrow",
+        "views": 34647,
+        "previousViews": 83124
       },
       {
-        "playerId": "george-kittle",
-        "wikipediaTitle": "George_Kittle",
-        "views": 31354,
-        "previousViews": 78252
+        "playerId": "christian-mccaffrey",
+        "wikipediaTitle": "Christian_McCaffrey",
+        "views": 30846,
+        "previousViews": 47937
       },
       {
         "playerId": "jahmyr-gibbs",
         "wikipediaTitle": "Jahmyr_Gibbs",
-        "views": 31116,
-        "previousViews": 85389
+        "views": 27018,
+        "previousViews": 85516
+      },
+      {
+        "playerId": "bucky-irving",
+        "wikipediaTitle": "Bucky_Irving",
+        "views": 26790,
+        "previousViews": 3771
+      },
+      {
+        "playerId": "kirk-cousins",
+        "wikipediaTitle": "Kirk_Cousins",
+        "views": 25855,
+        "previousViews": 64138
+      },
+      {
+        "playerId": "shedeur-sanders",
+        "wikipediaTitle": "Shedeur_Sanders",
+        "views": 24108,
+        "previousViews": 14975
+      },
+      {
+        "playerId": "george-kittle",
+        "wikipediaTitle": "George_Kittle",
+        "views": 21335,
+        "previousViews": 39695
       }
     ],
     "nba": [
       {
         "playerId": "lebron-james",
         "wikipediaTitle": "LeBron_James",
-        "views": 80132,
-        "previousViews": 81725
+        "views": 69988,
+        "previousViews": 82428
       },
       {
         "playerId": "luka-doncic",
         "wikipediaTitle": "Luka_Dončić",
-        "views": 50174,
-        "previousViews": 35514
+        "views": 40798,
+        "previousViews": 41432
       },
       {
         "playerId": "stephen-curry",
         "wikipediaTitle": "Stephen_Curry",
-        "views": 45388,
-        "previousViews": 42259
+        "views": 38636,
+        "previousViews": 42371
       },
       {
         "playerId": "victor-wembanyama",
         "wikipediaTitle": "Victor_Wembanyama",
-        "views": 45260,
-        "previousViews": 48121
+        "views": 37688,
+        "previousViews": 49843
       },
       {
         "playerId": "jalen-green",
         "wikipediaTitle": "Jalen_Green",
-        "views": 31201,
-        "previousViews": 4911
-      },
-      {
-        "playerId": "kevin-durant",
-        "wikipediaTitle": "Kevin_Durant",
-        "views": 28163,
-        "previousViews": 30582
+        "views": 30481,
+        "previousViews": 5160
       },
       {
         "playerId": "cooper-flagg",
         "wikipediaTitle": "Cooper_Flagg",
-        "views": 27801,
-        "previousViews": 19320
+        "views": 25837,
+        "previousViews": 18785
+      },
+      {
+        "playerId": "kevin-durant",
+        "wikipediaTitle": "Kevin_Durant",
+        "views": 24921,
+        "previousViews": 31000
       },
       {
         "playerId": "klay-thompson",
         "wikipediaTitle": "Klay_Thompson",
-        "views": 25464,
-        "previousViews": 13659
-      },
-      {
-        "playerId": "giannis-antetokounmpo",
-        "wikipediaTitle": "Giannis_Antetokounmpo",
-        "views": 23834,
-        "previousViews": 29035
-      },
-      {
-        "playerId": "ja-morant",
-        "wikipediaTitle": "Ja_Morant",
-        "views": 22074,
-        "previousViews": 12358
-      },
-      {
-        "playerId": "nikola-jokic",
-        "wikipediaTitle": "Nikola_Jokić",
-        "views": 21758,
-        "previousViews": 18721
-      },
-      {
-        "playerId": "deni-avdija",
-        "wikipediaTitle": "Deni_Avdija",
-        "views": 21420,
-        "previousViews": 51844
+        "views": 23626,
+        "previousViews": 13384
       },
       {
         "playerId": "dejounte-murray",
         "wikipediaTitle": "Dejounte_Murray",
-        "views": 21080,
-        "previousViews": 3739
+        "views": 20666,
+        "previousViews": 3459
+      },
+      {
+        "playerId": "giannis-antetokounmpo",
+        "wikipediaTitle": "Giannis_Antetokounmpo",
+        "views": 20022,
+        "previousViews": 29656
       },
       {
         "playerId": "jalen-brunson",
         "wikipediaTitle": "Jalen_Brunson",
-        "views": 20924,
-        "previousViews": 15688
+        "views": 19125,
+        "previousViews": 15141
+      },
+      {
+        "playerId": "deni-avdija",
+        "wikipediaTitle": "Deni_Avdija",
+        "views": 18321,
+        "previousViews": 53810
+      },
+      {
+        "playerId": "nikola-jokic",
+        "wikipediaTitle": "Nikola_Jokić",
+        "views": 18156,
+        "previousViews": 18497
+      },
+      {
+        "playerId": "ja-morant",
+        "wikipediaTitle": "Ja_Morant",
+        "views": 16603,
+        "previousViews": 16424
       },
       {
         "playerId": "lamelo-ball",
         "wikipediaTitle": "LaMelo_Ball",
-        "views": 19224,
-        "previousViews": 24579
+        "views": 16312,
+        "previousViews": 25143
       }
     ],
     "wnba": [
       {
         "playerId": "sophie-cunningham",
         "wikipediaTitle": "Sophie_Cunningham",
-        "views": 28335,
-        "previousViews": 32844
+        "views": 24124,
+        "previousViews": 32521
       },
       {
         "playerId": "caitlin-clark",
         "wikipediaTitle": "Caitlin_Clark",
-        "views": 17608,
-        "previousViews": 16872
+        "views": 15442,
+        "previousViews": 16632
       },
       {
         "playerId": "angel-reese",
         "wikipediaTitle": "Angel_Reese",
-        "views": 8653,
-        "previousViews": 15114
+        "views": 7109,
+        "previousViews": 15716
       },
       {
         "playerId": "brittney-griner",
         "wikipediaTitle": "Brittney_Griner",
-        "views": 8377,
-        "previousViews": 9908
-      },
-      {
-        "playerId": "kelsey-plum",
-        "wikipediaTitle": "Kelsey_Plum",
-        "views": 7117,
-        "previousViews": 4024
+        "views": 7033,
+        "previousViews": 10120
       },
       {
         "playerId": "aja-wilson",
         "wikipediaTitle": "A'ja_Wilson",
-        "views": 5746,
-        "previousViews": 7410
+        "views": 5024,
+        "previousViews": 7177
       },
       {
         "playerId": "paige-bueckers",
         "wikipediaTitle": "Paige_Bueckers",
-        "views": 4961,
-        "previousViews": 4716
+        "views": 4370,
+        "previousViews": 4697
       },
       {
-        "playerId": "gabby-williams",
-        "wikipediaTitle": "Gabby_Williams",
-        "views": 3726,
-        "previousViews": 4012
-      },
-      {
-        "playerId": "cameron-brink",
-        "wikipediaTitle": "Cameron_Brink",
-        "views": 3599,
-        "previousViews": 9835
+        "playerId": "kelsey-plum",
+        "wikipediaTitle": "Kelsey_Plum",
+        "views": 3634,
+        "previousViews": 7081
       },
       {
         "playerId": "napheesa-collier",
         "wikipediaTitle": "Napheesa_Collier",
-        "views": 3241,
-        "previousViews": 1329
+        "views": 3055,
+        "previousViews": 1356
+      },
+      {
+        "playerId": "cameron-brink",
+        "wikipediaTitle": "Cameron_Brink",
+        "views": 2961,
+        "previousViews": 10079
+      },
+      {
+        "playerId": "gabby-williams",
+        "wikipediaTitle": "Gabby_Williams",
+        "views": 2796,
+        "previousViews": 4358
       },
       {
         "playerId": "azzi-fudd",
         "wikipediaTitle": "Azzi_Fudd",
-        "views": 3183,
+        "views": 2719,
         "previousViews": 3494
-      },
-      {
-        "playerId": "breanna-stewart",
-        "wikipediaTitle": "Breanna_Stewart",
-        "views": 2854,
-        "previousViews": 10966
       },
       {
         "playerId": "sabrina-ionescu",
         "wikipediaTitle": "Sabrina_Ionescu",
-        "views": 2826,
-        "previousViews": 2428
+        "views": 2537,
+        "previousViews": 2416
+      },
+      {
+        "playerId": "breanna-stewart",
+        "wikipediaTitle": "Breanna_Stewart",
+        "views": 2393,
+        "previousViews": 11160
       },
       {
         "playerId": "lexie-hull",
         "wikipediaTitle": "Lexie_Hull",
-        "views": 1970,
-        "previousViews": 4295
+        "views": 1624,
+        "previousViews": 3757
       },
       {
         "playerId": "raven-johnson",
         "wikipediaTitle": "Raven_Johnson",
-        "views": 1523,
-        "previousViews": 573
+        "views": 1306,
+        "previousViews": 740
       }
     ],
     "mlb": [
       {
         "playerId": "jarren-duran",
         "wikipediaTitle": "Jarren_Duran",
-        "views": 14865,
-        "previousViews": 1140
+        "views": 14687,
+        "previousViews": 1046
       },
       {
         "playerId": "shohei-ohtani",
         "wikipediaTitle": "Shohei_Ohtani",
-        "views": 13771,
-        "previousViews": 14044
+        "views": 11807,
+        "previousViews": 13671
       },
       {
         "playerId": "aaron-judge",
         "wikipediaTitle": "Aaron_Judge",
-        "views": 7257,
-        "previousViews": 4007
+        "views": 6647,
+        "previousViews": 4009
       },
       {
         "playerId": "pete-crow-armstrong",
         "wikipediaTitle": "Pete_Crow-Armstrong",
-        "views": 4247,
-        "previousViews": 4794
+        "views": 3611,
+        "previousViews": 4682
       },
       {
         "playerId": "juan-soto",
         "wikipediaTitle": "Juan_Soto",
-        "views": 3601,
-        "previousViews": 4982
+        "views": 3008,
+        "previousViews": 3610
       },
       {
         "playerId": "fernando-tatis-jr",
         "wikipediaTitle": "Fernando_Tatís_Jr.",
-        "views": 3450,
-        "previousViews": 1246
-      },
-      {
-        "playerId": "paul-skenes",
-        "wikipediaTitle": "Paul_Skenes",
-        "views": 3155,
-        "previousViews": 3132
-      },
-      {
-        "playerId": "mookie-betts",
-        "wikipediaTitle": "Mookie_Betts",
-        "views": 3084,
-        "previousViews": 2877
-      },
-      {
-        "playerId": "bryce-harper",
-        "wikipediaTitle": "Bryce_Harper",
-        "views": 2993,
-        "previousViews": 2669
+        "views": 2978,
+        "previousViews": 1538
       },
       {
         "playerId": "ketel-marte",
         "wikipediaTitle": "Ketel_Marte",
-        "views": 2903,
-        "previousViews": 1314
+        "views": 2732,
+        "previousViews": 1353
       },
       {
-        "playerId": "jacob-misiorowski",
-        "wikipediaTitle": "Jacob_Misiorowski",
-        "views": 2763,
-        "previousViews": 4442
+        "playerId": "paul-skenes",
+        "wikipediaTitle": "Paul_Skenes",
+        "views": 2722,
+        "previousViews": 3006
       },
       {
-        "playerId": "mike-trout",
-        "wikipediaTitle": "Mike_Trout",
-        "views": 2742,
-        "previousViews": 2899
+        "playerId": "mookie-betts",
+        "wikipediaTitle": "Mookie_Betts",
+        "views": 2667,
+        "previousViews": 2926
+      },
+      {
+        "playerId": "bryce-harper",
+        "wikipediaTitle": "Bryce_Harper",
+        "views": 2395,
+        "previousViews": 2864
       },
       {
         "playerId": "mason-miller",
         "wikipediaTitle": "Mason_Miller",
-        "views": 2562,
-        "previousViews": 839
+        "views": 2341,
+        "previousViews": 970
       },
       {
-        "playerId": "william-contreras",
-        "wikipediaTitle": "William_Contreras",
-        "views": 2252,
-        "previousViews": 2827
+        "playerId": "jacob-misiorowski",
+        "wikipediaTitle": "Jacob_Misiorowski",
+        "views": 2336,
+        "previousViews": 4052
+      },
+      {
+        "playerId": "mike-trout",
+        "wikipediaTitle": "Mike_Trout",
+        "views": 2323,
+        "previousViews": 2793
       },
       {
         "playerId": "cam-schlittler",
         "wikipediaTitle": "Cam_Schlittler",
-        "views": 2196,
-        "previousViews": 1791
+        "views": 1952,
+        "previousViews": 1655
+      },
+      {
+        "playerId": "vladimir-guerrero-jr",
+        "wikipediaTitle": "Vladimir_Guerrero_Jr.",
+        "views": 1886,
+        "previousViews": 1672
       }
     ],
     "nhl": [
       {
         "playerId": "sidney-crosby",
         "wikipediaTitle": "Sidney_Crosby",
-        "views": 15404,
-        "previousViews": 17376
+        "views": 13255,
+        "previousViews": 17492
       },
       {
         "playerId": "cutter-gauthier",
         "wikipediaTitle": "Cutter_Gauthier",
-        "views": 11984,
-        "previousViews": 12954
+        "views": 10201,
+        "previousViews": 13738
       },
       {
         "playerId": "connor-mcdavid",
         "wikipediaTitle": "Connor_McDavid",
-        "views": 9863,
-        "previousViews": 9595
+        "views": 8773,
+        "previousViews": 9055
       },
       {
         "playerId": "macklin-celebrini",
         "wikipediaTitle": "Macklin_Celebrini",
-        "views": 8066,
-        "previousViews": 8313
+        "views": 7247,
+        "previousViews": 8050
       },
       {
         "playerId": "brad-marchand",
         "wikipediaTitle": "Brad_Marchand",
-        "views": 6912,
-        "previousViews": 5138
+        "views": 6560,
+        "previousViews": 5231
       },
       {
         "playerId": "cole-hutson",
         "wikipediaTitle": "Cole_Hutson",
-        "views": 6564,
-        "previousViews": 3200
+        "views": 6383,
+        "previousViews": 3152
       },
       {
         "playerId": "gavin-mckenna",
         "wikipediaTitle": "Gavin_McKenna",
-        "views": 6103,
-        "previousViews": 6450
-      },
-      {
-        "playerId": "matvei-michkov",
-        "wikipediaTitle": "Matvei_Michkov",
-        "views": 5699,
-        "previousViews": 8136
+        "views": 5401,
+        "previousViews": 6425
       },
       {
         "playerId": "dylan-larkin",
         "wikipediaTitle": "Dylan_Larkin",
-        "views": 5617,
-        "previousViews": 92593
+        "views": 4972,
+        "previousViews": 34452
       },
       {
         "playerId": "quinn-hughes",
         "wikipediaTitle": "Quinn_Hughes",
-        "views": 5387,
-        "previousViews": 5491
+        "views": 4790,
+        "previousViews": 5278
       },
       {
         "playerId": "lane-hutson",
         "wikipediaTitle": "Lane_Hutson",
-        "views": 4919,
-        "previousViews": 4433
+        "views": 4632,
+        "previousViews": 3676
+      },
+      {
+        "playerId": "matvei-michkov",
+        "wikipediaTitle": "Matvei_Michkov",
+        "views": 4507,
+        "previousViews": 9191
       },
       {
         "playerId": "evgeni-malkin",
         "wikipediaTitle": "Evgeni_Malkin",
-        "views": 4405,
-        "previousViews": 4066
+        "views": 3919,
+        "previousViews": 4167
       },
       {
         "playerId": "cale-makar",
         "wikipediaTitle": "Cale_Makar",
-        "views": 4106,
-        "previousViews": 3365
+        "views": 3800,
+        "previousViews": 3342
+      },
+      {
+        "playerId": "tyler-toffoli",
+        "wikipediaTitle": "Tyler_Toffoli",
+        "views": 3463,
+        "previousViews": 1763
       },
       {
         "playerId": "connor-hellebuyck",
         "wikipediaTitle": "Connor_Hellebuyck",
-        "views": 3967,
-        "previousViews": 5583
-      },
-      {
-        "playerId": "will-smith",
-        "wikipediaTitle": "Will_Smith_(ice_hockey)",
-        "views": 3950,
-        "previousViews": 4403
+        "views": 3414,
+        "previousViews": 5569
       }
     ],
     "mls": [
       {
         "playerId": "lionel-messi",
         "wikipediaTitle": "Lionel_Messi",
-        "views": 67591,
-        "previousViews": 68510
+        "views": 58008,
+        "previousViews": 68928
       },
       {
         "playerId": "robert-lewandowski",
         "wikipediaTitle": "Robert_Lewandowski",
-        "views": 22558,
-        "previousViews": 23627
+        "views": 19442,
+        "previousViews": 22208
       },
       {
         "playerId": "alexis-sanchez",
         "wikipediaTitle": "Alexis_Sánchez",
-        "views": 17626,
-        "previousViews": 14106
+        "views": 15953,
+        "previousViews": 14196
       },
       {
         "playerId": "son-heung-min",
         "wikipediaTitle": "Son_Heung-min",
-        "views": 16935,
-        "previousViews": 14617
+        "views": 14897,
+        "previousViews": 14900
       },
       {
         "playerId": "casemiro",
         "wikipediaTitle": "Casemiro",
-        "views": 12013,
-        "previousViews": 11930
+        "views": 10488,
+        "previousViews": 12064
       },
       {
         "playerId": "antoine-griezmann",
         "wikipediaTitle": "Antoine_Griezmann",
-        "views": 8966,
-        "previousViews": 8827
+        "views": 7767,
+        "previousViews": 8536
       },
       {
         "playerId": "thomas-muller",
         "wikipediaTitle": "Thomas_Müller",
-        "views": 8258,
-        "previousViews": 13038
+        "views": 7092,
+        "previousViews": 11935
       },
       {
         "playerId": "timo-werner",
         "wikipediaTitle": "Timo_Werner",
-        "views": 7029,
-        "previousViews": 6768
-      },
-      {
-        "playerId": "cavan-sullivan",
-        "wikipediaTitle": "Cavan_Sullivan",
-        "views": 5427,
-        "previousViews": 7531
+        "views": 6305,
+        "previousViews": 6891
       },
       {
         "playerId": "hugo-lloris",
         "wikipediaTitle": "Hugo_Lloris",
-        "views": 5333,
-        "previousViews": 5002
+        "views": 4743,
+        "previousViews": 4878
+      },
+      {
+        "playerId": "cavan-sullivan",
+        "wikipediaTitle": "Cavan_Sullivan",
+        "views": 4676,
+        "previousViews": 7045
       },
       {
         "playerId": "allan-saint-maximin",
         "wikipediaTitle": "Allan_Saint-Maximin",
-        "views": 4648,
-        "previousViews": 5012
-      },
-      {
-        "playerId": "eric-maxim-choupo-moting",
-        "wikipediaTitle": "Eric_Maxim_Choupo-Moting",
-        "views": 4434,
-        "previousViews": 8665
-      },
-      {
-        "playerId": "rodrigo-de-paul",
-        "wikipediaTitle": "Rodrigo_De_Paul",
-        "views": 4039,
-        "previousViews": 6322
+        "views": 4096,
+        "previousViews": 4636
       },
       {
         "playerId": "marco-reus",
         "wikipediaTitle": "Marco_Reus",
-        "views": 4028,
-        "previousViews": 5064
+        "views": 3484,
+        "previousViews": 4961
+      },
+      {
+        "playerId": "rodrigo-de-paul",
+        "wikipediaTitle": "Rodrigo_De_Paul",
+        "views": 3449,
+        "previousViews": 6264
+      },
+      {
+        "playerId": "eric-maxim-choupo-moting",
+        "wikipediaTitle": "Eric_Maxim_Choupo-Moting",
+        "views": 2388,
+        "previousViews": 9502
       },
       {
         "playerId": "cade-cowell",
         "wikipediaTitle": "Cade_Cowell",
-        "views": 2573,
-        "previousViews": 765
+        "views": 2317,
+        "previousViews": 869
       }
     ]
   }
