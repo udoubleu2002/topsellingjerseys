@@ -29,3 +29,23 @@ export function syncDealsInPage(doc: Document = document, today: string = promoD
     box.hidden = !box.querySelector("[data-ends]:not([hidden])");
   });
 }
+
+/** The moment a promotion ending on `iso` (YYYY-MM-DD) runs out: midnight US Eastern at the end of that day. */
+export function promoEndsAt(iso: string): number {
+  const next = addDays(iso, 1);
+  // Eastern is UTC-5 in winter and UTC-4 in summer: pick the offset where `next` has just begun in Eastern time.
+  for (const h of [5, 4]) {
+    const t = Date.parse(`${next}T0${h}:00:00Z`);
+    if (promoDay(new Date(t)) === next && promoDay(new Date(t - 1)) === iso) return t;
+  }
+  return Date.parse(`${next}T05:00:00Z`);
+}
+
+/** "7h 12m left" style countdown text, or null once the time is up. */
+export function timeLeft(ms: number): string | null {
+  if (ms <= 0) return null;
+  const mins = Math.ceil(ms / 60000);
+  const h = Math.floor(mins / 60);
+  const m = mins % 60;
+  return h ? `${h}h ${m}m left` : `${m}m left`;
+}

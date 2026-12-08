@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "id": "fanatics-holiday-2026-12-08",
+    "merchantId": "fanatics",
+    "headline": "Up to 50% off sitewide at Fanatics, today only",
+    "details": "Jerseys and gear for every team in every league. This deal ends tonight at 11:59 PM, then the discount drops.",
+    "code": null,
+    "url": "https://www.fanatics.com/",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "leagues": [],
+    "source": "Fanatics Affiliate Team email, Fanatics Updates: Promos & Launches, Dec 8, 2026",
+    "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "fanatics-holiday-2026-12-09",
+    "merchantId": "fanatics",
+    "headline": "Up to 40% off sitewide at Fanatics, today only",
+    "details": "The final holiday push before shipping cutoffs is on. Grab the jersey on their list today; this deal ends tonight at 11:59 PM.",
+    "code": null,
+    "url": "https://www.fanatics.com/",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "leagues": [],
+    "source": "Fanatics Affiliate Team email, Fanatics Updates: Promos & Launches, Dec 8, 2026",
+    "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "fanatics-holiday-2026-12-10",
+    "merchantId": "fanatics",
+    "headline": "Up to 60% off sitewide at Fanatics, today only",
+    "details": "One of the deepest discounts of the season on jerseys for every team. One day only: it ends tonight at 11:59 PM.",
+    "code": null,
+    "url": "https://www.fanatics.com/",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "leagues": [],
+    "source": "Fanatics Affiliate Team email, Fanatics Updates: Promos & Launches, Dec 8, 2026",
+    "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "fanatics-holiday-2026-12-11",
+    "merchantId": "fanatics",
+    "headline": "30% off at Fanatics, plus 30% off $50+ or 25% off with no minimum",
+    "details": "The extra 30% off $50+ and 25% off with no minimum are timed offers, so they can disappear before the day is over. Ends tonight at 11:59 PM.",
+    "code": null,
+    "url": "https://www.fanatics.com/",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "leagues": [],
+    "source": "Fanatics Affiliate Team email, Fanatics Updates: Promos & Launches, Dec 8, 2026",
+    "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "fanatics-holiday-2026-12-12",
+    "merchantId": "fanatics",
+    "headline": "Up to 60% off sitewide at Fanatics: the biggest sale of the week",
+    "details": "Three days of the week's best prices on jerseys for every team, and the last big sale before holiday shipping cutoffs. Ends Monday 12/14 at 11:59 PM.",
+    "code": null,
+    "url": "https://www.fanatics.com/",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-14",
+    "leagues": [],
+    "source": "Fanatics Affiliate Team email, Fanatics Updates: Promos & Launches, Dec 8, 2026",
+    "lastVerified": "2026-12-08"
+  }
+]

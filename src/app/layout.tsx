@@ -6,6 +6,7 @@ import { site } from "@/lib/config";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Analytics } from "@/components/Analytics";
 import { Tags } from "@/components/Tags";
+import { SaleStrip } from "@/components/SaleStrip";
 
 /** Latin subsets of the self-hosted fonts in fonts.css, preloaded as next/font did. */
 const PRELOAD_FONTS = [
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
+        <SaleStrip />
         {children}
         <SiteFooter />
         <Analytics />
