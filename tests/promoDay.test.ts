@@ -41,14 +41,18 @@ describe("promoEndsAt", () => {
 });
 
 describe("Fanatics holiday week", () => {
-  it("shows the right sale each day and nothing after Dec 14", async () => {
-    const { getActivePromotions } = await import("../src/lib/data");
+  // Checked against the promotions in the file, since the daily deals refresh removes each sale once it ends.
+  it("shows each day's sale on its days and nothing after the last one ends", async () => {
+    const { getActivePromotions, loadStore } = await import("../src/lib/data");
     const head = (d: string) => getActivePromotions(undefined, d).filter((p) => p.merchantId === "fanatics").map((p) => p.headline);
-    expect(head("2026-12-08")[0]).toMatch(/50%/);
-    expect(head("2026-12-09")[0]).toMatch(/40%/);
-    expect(head("2026-12-10")[0]).toMatch(/60%/);
-    expect(head("2026-12-11")[0]).toMatch(/25% off with no minimum/);
-    for (const d of ["2026-12-12", "2026-12-13", "2026-12-14"]) expect(head(d)[0]).toMatch(/60%/);
-    expect(head("2026-12-15")).toEqual([]);
+    const sales = loadStore().promotions.filter((p) => p.merchantId === "fanatics" && p.id.startsWith("fanatics-holiday-"));
+    const addDay = (d: string, n: number) => new Date(Date.parse(`${d}T12:00:00Z`) + n * 86400000).toISOString().slice(0, 10);
+    for (const sale of sales) {
+      for (let d = sale.startDate; d <= sale.endDate; d = addDay(d, 1)) expect(head(d)).toContain(sale.headline);
+    }
+    if (sales.length) {
+      const last = sales.map((p) => p.endDate).sort().at(-1)!;
+      expect(head(addDay(last, 1)).filter((h) => sales.some((p) => p.headline === h))).toEqual([]);
+    }
   });
 });
