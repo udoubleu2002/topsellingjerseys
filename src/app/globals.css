@@ -2605,3 +2605,8 @@ a.shopcard-art { cursor: pointer; transition: transform .15s ease; } a.shopcard-
 .sale-strip-go { flex: none; background: #fff; color: var(--red); font-weight: 800; padding: 7px 12px; border-radius: 4px; white-space: nowrap; }
 .sale-strip-in:hover .sale-strip-go, .sale-strip-in:focus-visible .sale-strip-go { background: var(--gold-tint); text-decoration: underline; }
 @media (max-width: 560px) { .sale-strip-in { font-size: 14px; gap: 10px; } .sale-strip-go { padding: 6px 9px; font-size: 13px; } .sale-strip-tag { display: none; } }
+
+/* Next steps inside a league ranking, after the first ten cards. */
+.rank-next { padding: 16px 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 6px 0; }
+.rank-next[hidden] { display: none; }
+.rank-next-h { margin: 0 0 10px; font-weight: 800; font-size: 15px; }

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -25,6 +26,29 @@ import { abs } from "@/lib/config";
 import { fmtDate, fmtShortDate, period } from "@/lib/format";
 
 export const dynamicParams = false;
+
+/** Most visitors leave the league page before a quarter of the way down (Clarity, Dec 2026), so offer next steps after this many cards. */
+const NEXT_STEPS_AFTER = 10;
+
+/** A row inside the ranking with the places visitors most often want to go next. The rank filter hides it while filtering. */
+function NextSteps({ league, hasTeams, page }: { league: { id: string; name: string }; hasTeams: boolean; page: string }) {
+  const links = [
+    { href: "/jersey-gift-guide/", label: `${league.name} jersey gift ideas`, id: "gift_guide" },
+    { href: "/black-friday-jersey-deals/", label: "Holiday jersey deals", id: "holiday_deals" },
+    ...(hasTeams ? [{ href: "#sbt-h", label: `${league.name} jersey sales by team`, id: "sales_by_team" }] : []),
+    { href: "/trending/", label: "Trending jerseys this week", id: "trending" },
+  ];
+  return (
+    <li className="rank-next" data-impression="next_steps" data-league={league.id}>
+      <p className="rank-next-h">Shopping for someone? Keep going:</p>
+      <nav className="related" aria-label="Next steps">
+        {links.map((l) => (
+          <Link key={l.id} href={l.href} data-track="next_step_click" data-placement={l.id} data-league={league.id} data-page={page}>{l.label}</Link>
+        ))}
+      </nav>
+    </li>
+  );
+}
 export function generateStaticParams() {
   return getLeagues().map((l) => ({ league: l.slug }));
 }
@@ -158,8 +182,13 @@ export default async function LeaguePage({ params }: Props) {
             <h2 id="list-h" className="list-h">{copy ? `${copy.alt[0].toUpperCase()}${copy.alt.slice(1)}: the top ${ranking.entries.length}` : `${league.name} jersey sales rankings: top ${ranking.entries.length}`}</h2>
             <RankFilter listId="league-list" teams={filterTeams} />
             <ol className="ranking" id="league-list">
-              {ranking.entries.map((e) => (
-                <RankingCard key={e.playerId} ranking={ranking} rank={e.rank} playerId={e.playerId} leagueName={league.name} page={pageId} />
+              {ranking.entries.map((e, i) => (
+                <Fragment key={e.playerId}>
+                  <RankingCard ranking={ranking} rank={e.rank} playerId={e.playerId} leagueName={league.name} page={pageId} />
+                  {i === NEXT_STEPS_AFTER - 1 && ranking.entries.length > NEXT_STEPS_AFTER + 5 && (
+                    <NextSteps league={league} hasTeams={salesByTeam.length > 1} page={pageId} />
+                  )}
+                </Fragment>
               ))}
             </ol>
           </section>
