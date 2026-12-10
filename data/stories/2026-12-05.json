@@ -23,12 +23,12 @@
     ],
     "searchIntent": "Fans who saw Flagg's milestone want the details and the right Cooper Flagg Mavericks jersey.",
     "body": [
-      "Cooper Flagg reached 2,000 career points on Friday, Dec. 4, and he got there before his 20th birthday. Only one other player in NBA history has done that: LeBron James.",
-      "Flagg hit the mark with a 38-point night against the San Antonio Spurs in the NBA Cup quarterfinals. He made 13 of 25 shots, went 10-for-10 at the line and added eight assists and seven rebounds. Dallas lost 129-122, but the milestone was the headline of the night.",
+      "Cooper Flagg reached 2,000 career points on Friday, Dec. 4, while still a teenager. Only one other player in NBA history has done that: LeBron James.",
+      "Flagg hit the mark with a 38-point night against the San Antonio Spurs in the NBA Cup quarterfinals. He made 13 of 25 shots and added eight assists and seven rebounds. Dallas lost 129-122 to a Spurs team led by 40 points from Victor Wembanyama, but the milestone was the headline of the night for Mavericks fans.",
       "## Why fans are buying in",
-      "Flagg does not turn 20 until Dec. 21, and he is only in his second NBA season. He won Rookie of the Year in 2025-26 after averaging 21.0 points, 6.7 rebounds and 4.5 assists, and this season he has kept raising his ceiling. Two nights earlier, he had 28 points, 10 assists and five steals against Orlando.",
+      "Flagg does not turn 20 until later this month, and he is only in his second NBA season. He was the league's Rookie of the Year last season, and this season he has kept raising his ceiling as the player Dallas runs its offense through. Daniel Gafford added a career-high 32 points in the loss, but the ball was in Flagg's hands whenever the Mavericks needed a basket.",
       "He also has a track record with fans. On the NBA and NBPA's list of top-selling jerseys for the 2025-26 regular season, Flagg ranked ninth and was the only rookie on the list. In our analysis, a milestone shared with LeBron James only adds to that pull.",
-      "The Mavericks are 12-10 and reached the knockout round of the NBA Cup for the first time this year, with Flagg at the center of the run.",
+      "The Mavericks are 12-10 after a third straight loss, and their Cup run ended in the quarterfinals. Even so, the night showed again that Flagg is the centerpiece of whatever comes next in Dallas.",
       "## The look",
       "Flagg wears No. 32. The banner above shows his blue Icon Edition swingman, the version with his 2025 draft class detail, and the white Association Edition for a cleaner home look. Either one marks the season he joined a list that had only one name on it.",
       "## Why this jersey will last",
@@ -50,28 +50,20 @@
     "updateTrigger": "Flagg turning 20 on Dec. 21, another 35-point game, or a new NBA jersey sales list.",
     "sources": [
       {
-        "label": "Associated Press via ESPN: Spurs 129, Mavericks 122 recap",
-        "url": "https://www.espn.com/nba/recap/_/gameId/401909451",
+        "label": "Dallas Mavericks: Wembanyama uncorks 40 points as Spurs end Mavs' NBA Cup run, 129-122",
+        "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
         "date": "2026-12-05"
       },
       {
-        "label": "Sportando: Cooper Flagg makes NBA history, 2,000 points before turning 20",
-        "url": "https://sportando.basketball/en/cooper-flagg-makes-nba-history-2000-points-before-turning-20-joining-lebron-james/",
-        "date": "2026-12-05"
-      },
-      {
-        "label": "Sun Journal: Cooper Flagg scores 38, but Mavericks eliminated in NBA Cup",
-        "url": "https://www.sunjournal.com/2026/12/05/cooper-flagg-scores-38-but-mavericks-eliminated-in-nba-cup/",
+        "label": "Dallas Weekly: Daniel Gafford hits career-high 32 points in NBA Cup exit",
+        "url": "https://dallasweekly.com/2026/12/mavericks-lose-nba-cup-spurs/",
         "date": "2026-12-05"
       },
       {
         "label": "NBA.com: Top-selling jerseys of the 2025-26 NBA season",
         "url": "https://www.nba.com/news/top-selling-jerseys-2025-26-nba-season",
-        "date": "2026-04-13"
-      },
-      {
-        "label": "NBC Chicago: Cooper Flagg wins Rookie of the Year",
-        "url": "https://www.nbcchicago.com/nba/rookie-of-the-year-cooper-flagg/"
+        "date": "2026-04-13",
+        "salesList": true
       }
     ]
   },
@@ -87,10 +79,10 @@
     "subject": "LeBron James",
     "playerId": "lebron-james",
     "teamId": "philadelphia-76ers",
-    "headline": "Twenty by Halftime at 41: LeBron James' Sixers No. 23 Still Turns Heads",
+    "headline": "Ten of 16 From the Field at 41: LeBron James' Sixers No. 23 Still Turns Heads",
     "title": "LeBron James: Season-High 28 in the NBA Cup Quarterfinal",
-    "subheadline": "James made five of seven 3-pointers in Atlanta and extended his streak of 20-point games to seven in his first season with Philadelphia.",
-    "description": "LeBron James scored a season-high 28 with five 3-pointers at Atlanta, his seventh straight 20-point game. Why his 76ers No. 23 jersey works.",
+    "subheadline": "James made five of seven 3-pointers for a season-high 28 in Atlanta, in his first season with Philadelphia.",
+    "description": "LeBron James scored a season-high 28 points with five 3-pointers in the Sixers' NBA Cup quarterfinal at Atlanta. Why his 76ers No. 23 jersey works now.",
     "primaryKeyword": "LeBron James season-high 28 points",
     "secondaryKeywords": [
       "LeBron James jersey",
@@ -99,14 +91,14 @@
     ],
     "searchIntent": "Fans following LeBron's first season in Philadelphia want the latest big night and the right LeBron James 76ers jersey.",
     "body": [
-      "LeBron James put up a season-high 28 points for the Philadelphia 76ers on Friday, Dec. 4, in an NBA Cup quarterfinal at Atlanta. He hit 10 of 16 shots, including five of seven from 3-point range, and had 20 points by halftime.",
-      "The Hawks rallied in the fourth quarter to win 107-98, but the night added another strong chapter to James' first season in Philadelphia.",
+      "LeBron James put up a season-high 28 points for the Philadelphia 76ers on Friday, Dec. 4, in an NBA Cup quarterfinal at Atlanta. He hit 10 of 16 shots, including five of seven from 3-point range.",
+      "The Hawks pulled away late to win 107-98, the Sixers' first loss in a clutch game this season, but the night added another strong chapter to James' first season in Philadelphia.",
       "## Why fans are buying in",
-      "James turns 42 on Dec. 30, and he is playing a record 24th NBA season. He has now scored at least 20 points in seven straight games, and he has made 18 of his last 27 tries from deep over a five-game stretch. Those are numbers most players never reach in their prime.",
-      "The team around him is winning, too. Philadelphia is 18-6 even with Jaylen Brown out with a hamstring injury, and James and Joel Embiid combined for 52 points in Atlanta.",
+      "James turns 42 later this month, and he is playing a record 24th NBA season. Shooting like this, from deep and in a knockout game on the road, is something most players never manage in their prime, let alone in their fifth decade.",
+      "The team around him is winning, too. Philadelphia is 18-6 even with Jaylen Brown out with a hamstring injury, and James and Joel Embiid combined for 52 points in Atlanta, with Embiid adding nine assists, seven rebounds and three steals.",
       "His name has always carried weight with jersey buyers. On the NBA and NBPA's top-selling jersey list for the 2025-26 regular season, James ranked fifth, wearing No. 23 for the Lakers. In our analysis, a new team gives longtime fans a fresh reason to update their collection.",
       "## The look",
-      "James signed with the 76ers in July and kept No. 23. The banner above shows his royal blue Icon Edition swingman and the red Statement Edition, two classic Sixers looks. A Philadelphia No. 23 is the newest chapter in a career that has run through Cleveland, Miami and Los Angeles.",
+      "James wears No. 23 in Philadelphia. The banner above shows his royal blue Icon Edition swingman and the red Statement Edition, two classic Sixers looks. A Philadelphia No. 23 is the newest chapter in a career that has run through Cleveland, Miami and Los Angeles.",
       "## Why this jersey will last",
       "Every LeBron jersey marks a stop in one of the longest careers the sport has seen. This one comes from the season he set the record for years played, and it is the first he has worn in Philadelphia. That makes it a natural piece for any collector of his career.",
       "Shop the [LeBron James jersey](/players/lebron-james/) and see the [top selling NBA jerseys](/top-selling-nba-jerseys/)."
@@ -126,29 +118,15 @@
     "updateTrigger": "James' 42nd birthday on Dec. 30, another season-high game, or a new NBA jersey sales list.",
     "sources": [
       {
-        "label": "Associated Press via ESPN: Hawks 107, 76ers 98 recap",
-        "url": "https://www.espn.com/nba/recap/_/gameId/401909450",
+        "label": "NBC Sports Philadelphia: Sixers vs. Hawks NBA Cup quarterfinal live updates and final",
+        "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/tyrese-maxey-lebron-james-joel-embiid-sixers-vs-hawks-live-updates/771849/",
         "date": "2026-12-04"
-      },
-      {
-        "label": "Washington Post (AP): Wiggins scores 18 in fourth quarter, spoils LeBron's 28",
-        "url": "https://www.washingtonpost.com/sports/nba/2026/12/04/76ers-hawks-score/031a1834-f058-11f1-9a60-dca748881cec_story.html",
-        "date": "2026-12-04"
-      },
-      {
-        "label": "USA Today via Yahoo Sports: NBA Cup winners and losers",
-        "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-vintage-031101994.html",
-        "date": "2026-12-05"
-      },
-      {
-        "label": "The Star: LeBron James to wear No. 23 as 76ers announce his signing",
-        "url": "https://thestar.com.my/sport/basketball/2026/07/28/nba-lebron-james-to-wear-no-23-as-76ers-officially-announce-his-signing",
-        "date": "2026-07-28"
       },
       {
         "label": "NBA.com: Top-selling jerseys of the 2025-26 NBA season",
         "url": "https://www.nba.com/news/top-selling-jerseys-2025-26-nba-season",
-        "date": "2026-04-13"
+        "date": "2026-04-13",
+        "salesList": true
       }
     ]
   },
@@ -177,11 +155,11 @@
     "searchIntent": "Fans who saw Stamkos climb the career goals list want the milestone details and the right Steven Stamkos Predators jersey.",
     "body": [
       "Steven Stamkos scored his 640th NHL goal on Thursday, Dec. 3, tying Dave Andreychuk for 16th place on the league's career list. He scored twice and set up another in a 6-0 Nashville win over the Chicago Blackhawks.",
-      "The win also ended Chicago's six-game winning streak, and Juuse Saros needed only 11 saves for the shutout. The 11 shots Nashville allowed were the fewest in a game in franchise history.",
+      "His second goal, 9:58 into the second period, was the one that matched Andreychuk. The win also ended Chicago's six-game winning streak, and Juuse Saros needed only 11 saves for his second shutout of the season. The 11 shots Nashville allowed were the fewest in a game in franchise history, breaking a record of 12 that had stood since 2003.",
       "## Why fans are buying in",
-      "Stamkos is 36 and still scoring like a top-line center. The two goals gave him 16 this season, and he topped 40 goals last season. Earlier this season he also tied Luc Robitaille for fifth on the NHL's all-time power-play goals list.",
+      "Stamkos is 36 and still scoring like a top-line center. The two goals extended his goal streak to three games, and he did it on a night when Jonathan Marchessault also scored twice and Ryan O'Reilly piled up three assists, a reminder of how deep Nashville's veteran core runs.",
       "The milestone has a neat link to his past. Andreychuk was a veteran on the Tampa Bay team that won the Stanley Cup in 2004, and Stamkos spent 16 seasons in Tampa, won two Cups there and served as captain before signing with Nashville in 2024.",
-      "His team is climbing, too. The Predators are 15-7-6 and 4-1-1 in their last six games. In our analysis, a veteran star who is still producing on a winning team, in a market that has embraced him, is exactly the kind of player fans want to wear.",
+      "His team is steadier, too. The Predators are 15-7-6, and Marchessault's power-play goal ended an 0-for-13 skid with the man advantage over the previous six games. In our analysis, a veteran star who is still producing on a winning team, in a market that has embraced him, is exactly the kind of player fans want to wear.",
       "## The look",
       "Stamkos wears No. 91 in Nashville, the same number he made famous in Tampa. The banner above shows his gold Predators home jersey, one of the brightest looks in the league. For longtime fans, it is the Nashville chapter of a Hall of Fame-level career.",
       "## Why this jersey will last",
@@ -203,23 +181,9 @@
     "updateTrigger": "Stamkos passing Andreychuk with goal No. 641, or a new NHL jersey sales list.",
     "sources": [
       {
-        "label": "Associated Press via ESPN: Predators 6, Blackhawks 0 recap",
-        "url": "https://www.espn.com/nhl/recap/_/gameId/401892849",
-        "date": "2026-12-03"
-      },
-      {
-        "label": "ABC News (AP): Stamkos, Marchessault each score twice as Predators beat Blackhawks 6-0",
-        "url": "https://abcnews.com/Sports/wireStory/stamkos-marchessault-score-saros-makes-11-stops-predators-138655263",
+        "label": "Nashville Predators: Stamkos ties Andreychuk with 640th goal as Predators blank Blackhawks",
+        "url": "https://www.nhl.com/predators/news/chicago-blackhawks-nashville-predators-game-recap-december-3-2026",
         "date": "2026-12-04"
-      },
-      {
-        "label": "Sports Illustrated (Predators On SI): Stamkos climbs all-time goals list",
-        "url": "https://www.si.com/nhl/predators/onsi/news/stamkos-climbs-all-time-goals-list-",
-        "date": "2026-12-04"
-      },
-      {
-        "label": "NHL.com: Steven Stamkos player page",
-        "url": "https://www.nhl.com/player/steven-stamkos-8474564"
       }
     ]
   }
