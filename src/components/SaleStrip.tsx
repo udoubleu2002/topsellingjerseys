@@ -2,6 +2,7 @@ import { getMerchant, getScheduledPromotions } from "@/lib/data";
 import { outPath } from "@/lib/affiliate";
 import { promoDay } from "@/lib/promoDay";
 import { Countdown } from "./Countdown";
+import { DealsSyncScript } from "./DealsSyncScript";
 
 const WEEKDAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const shortDay = (iso: string) => { const [, m, d] = iso.split("-").map(Number); return `${WEEKDAY[new Date(`${iso}T12:00:00Z`).getUTCDay()]} ${m}/${d}`; };
@@ -17,7 +18,8 @@ export function SaleStrip() {
   if (!sales.length) return null;
   const live = (p: (typeof sales)[number]) => p.startDate <= today && p.endDate >= today;
   return (
-    <aside className="sale-strip" aria-label="Sale happening now" data-deals hidden={!sales.some(live)}>
+    <>
+    <aside className="sale-strip" aria-label="Sale happening now" data-deals hidden={!sales.some(live)} suppressHydrationWarning>
       {sales.map((p) => {
         const store = getMerchant(p.merchantId)?.name ?? "";
         const oneDay = p.startDate === p.endDate;
@@ -31,6 +33,7 @@ export function SaleStrip() {
             data-starts={p.startDate}
             data-ends={p.endDate}
             hidden={!live(p)}
+            suppressHydrationWarning
             data-track="affiliate_click"
             data-offer={`promo-${p.id}`}
             data-offer-kind="promo"
@@ -50,5 +53,7 @@ export function SaleStrip() {
         );
       })}
     </aside>
+    <DealsSyncScript />
+    </>
   );
 }
