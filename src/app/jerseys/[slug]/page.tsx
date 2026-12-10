@@ -12,6 +12,7 @@ import { articleOffer } from "@/lib/affiliate";
 import { abs, site } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { articlePath, getArticle, getArticles, inline, isHeading, plain } from "@/lib/articles";
+import { autoLink } from "@/lib/internalLinks";
 import { organizationRef } from "@/lib/organization";
 
 export const dynamicParams = false;
@@ -86,7 +87,7 @@ export default async function ArticlePage({ params }: Props) {
 
           <div className="article-cols">
             <div className="prose article-body">
-              {a.body.map((p, i) => (isHeading(p) ? <h2 key={i}>{plain(p)}</h2> : <Paragraph key={i} text={p} />))}
+              {autoLink(a.body, { exclude: [articlePath(a)] }).map((p, i) => (isHeading(p) ? <h2 key={i}>{plain(p)}</h2> : <Paragraph key={i} text={p} />))}
               {a.salesRank && (
                 <p className="article-rank">
                   Sales check: No. {a.salesRank.rank} on the <a href={a.salesRank.source} target="_blank" rel="noopener">{a.salesRank.list}</a>.

@@ -56,7 +56,7 @@ export const getArticle = (slug: string) => loadArticles().find((a) => a.slug ==
 export const articlePath = (a: Pick<Article, "slug">) => `/jerseys/${a.slug}/`;
 
 export type Inline = { text: string; href?: string };
-const LINK = /\[([^\]]+)\]\((\/[a-z0-9/_-]*)\)/g;
+const LINK = /\[([^\]]+)\]\((\/[a-z0-9/_-]*(?:#[a-z0-9-]+)?)\)/g;
 
 /** Splits a paragraph into text and internal-link pieces. */
 export function inline(p: string): Inline[] {
@@ -73,7 +73,8 @@ export function inline(p: string): Inline[] {
 
 export const isHeading = (p: string) => p.startsWith("## ");
 export const plain = (p: string) => p.replace(LINK, "$1").replace(/^## /, "");
-export const linksIn = (p: string) => [...p.matchAll(LINK)].map((m) => m[2]);
+/** Internal link paths in a paragraph, without any #section, for checking that each page exists. */
+export const linksIn = (p: string) => [...p.matchAll(LINK)].map((m) => m[2].split("#")[0]);
 
 /** Editorial word count: paragraphs only (subheadings, metadata and the shop box excluded). */
 export function wordCount(a: Pick<Article, "body">) {

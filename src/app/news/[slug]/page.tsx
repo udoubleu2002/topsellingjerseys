@@ -15,8 +15,9 @@ import { PriceTag } from "@/components/PriceTag";
 import { abs, site } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { inline, isHeading, plain, wordCount } from "@/lib/articles";
-import { getStories, getStory, jerseyLabel, storyJersey, storyJerseys, storyPath } from "@/lib/stories";
+import { getStories, getStory, jerseyLabel, storyJersey, storyJerseys, storyPath, storyPlayer } from "@/lib/stories";
 import { organizationRef } from "@/lib/organization";
+import { autoLink, relatedLinks } from "@/lib/internalLinks";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -65,6 +66,15 @@ export default async function StoryPage({ params }: Props) {
   const page = `story_${s.slug}`;
   // Banner of the subject's jerseys (one per style) under the headline, on every screen size.
   const lineup = storyJerseys(s).map((j) => ({ ...j, offer: jerseyLink(j) })).filter((j) => j.offer);
+  // Players and teams named in the story link to their pages (first mention only); the story's own page is never linked.
+  const body = autoLink(s.body, { exclude: [storyPath(s)] });
+  const subjectPlayer = storyPlayer(s);
+  const keepReading = relatedLinks(s.related, {
+    player: subjectPlayer,
+    team: team ? { id: team.id, name: team.name, league: team.league } : undefined,
+    leagueId: league.id,
+    self: storyPath(s),
+  });
   const more = getStories(s.league).filter((x) => x.slug !== s.slug).slice(0, 4);
   const url = abs(storyPath(s));
   const ld = {
@@ -122,7 +132,7 @@ export default async function StoryPage({ params }: Props) {
 
           <div className="article-cols">
             <div className="prose article-body">
-              {s.body.map((p, i) => (isHeading(p) ? <h2 key={i}>{plain(p)}</h2> : <Paragraph key={i} text={p} />))}
+              {body.map((p, i) => (isHeading(p) ? <h2 key={i}>{plain(p)}</h2> : <Paragraph key={i} text={p} />))}
             </div>
 
             <aside className="buybox article-shop" aria-labelledby="shop-h">
@@ -147,7 +157,7 @@ export default async function StoryPage({ params }: Props) {
           <footer className="article-foot">
             <h2>Keep reading</h2>
             <ul className="article-related">
-              {s.related.map((r) => <li key={r.href}><Link href={r.href}>{r.label}</Link></li>)}
+              {keepReading.map((r) => <li key={r.href}><Link href={r.href}>{r.label}</Link></li>)}
             </ul>
             <h2>Sources</h2>
             <ul className="article-sources">

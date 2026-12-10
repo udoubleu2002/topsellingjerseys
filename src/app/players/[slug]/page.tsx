@@ -3,6 +3,8 @@ import { JerseyThumb } from "@/components/HomeBits";
 import { cityOfTeam, cityPath } from "@/lib/cities";
 import { StyleCompare, priceRange, ctaLabel, AltShop } from "@/components/ShopBits";
 import { getStories, storyPath } from "@/lib/stories";
+import { autoLink, mentionedPlayers, teamHref } from "@/lib/internalLinks";
+import { inline } from "@/lib/articles";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { isSearchIndexable } from "@/lib/indexing";
@@ -85,7 +87,9 @@ export default async function PlayerPage({ params }: Props) {
 
   // Related players: same current or last team first, then neighbors in the same ranking. Both are stated relationships.
   const teammates = team ? teamPlayers(team.id).filter((p) => p.id !== player.id) : [];
-  const stories = getStories().filter((st) => st.playerId === player.id || st.body.some((b) => b.includes(`(/players/${player.slug}/)`))).slice(0, 3);
+  // Stories about the player, then stories that mention them by name or link to their page.
+  const allStories = getStories();
+  const stories = [...allStories.filter((st) => st.playerId === player.id), ...allStories.filter((st) => st.playerId !== player.id && mentionedPlayers(st.body).has(player.id))].slice(0, 3);
   const neighbors = latest
     ? latest.ranking.entries.filter((e) => Math.abs(e.rank - latest.rank) <= 3 && e.playerId !== player.id).map((e) => ({ p: getPlayer(e.playerId)!, rank: e.rank }))
     : [];
@@ -182,14 +186,14 @@ export default async function PlayerPage({ params }: Props) {
               {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "") !== player.name && <p className="p-alt">Also spelled {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "")}</p>}
               <p className="p-meta" style={{ marginTop: 8 }}>
                 <span><strong>{teamLabel(player)}</strong></span>
-                <span>{league.name}</span>
+                <span><Link href={`/${league.slug}/`}>{league.name}</Link></span>
                 <span>{player.position}</span>
                 {player.number && <span>No. {player.number}</span>}
               </p>
               {intro && <p className="p-intro">{intro}</p>}
               {player.overview && <p className="lede p-overview">{player.overview}</p>}
               <dl className="facts">
-                <div><dt>Team</dt><dd>{team?.name ?? "—"}</dd></div>
+                <div><dt>Team</dt><dd>{team && city ? <Link href={teamHref(team.id, team.league) ?? cityPath(city)}>{team.name}</Link> : team?.name ?? "—"}</dd></div>
                 <div><dt>Position</dt><dd>{player.position}</dd></div>
                 <div><dt>Number</dt><dd>{player.number ?? "—"}</dd></div>
                 <div><dt>Born</dt><dd>{player.birthday ? fmtDate(player.birthday) : "Not verified"}</dd></div>
@@ -243,7 +247,7 @@ export default async function PlayerPage({ params }: Props) {
               <section className="block profile" aria-labelledby="ab-h">
                 <h2 id="ab-h">About {player.name}</h2>
                 <div className="prose">
-                  {profile.intro.map((p, i) => <p key={i}>{p}</p>)}
+                  {autoLink(profile.intro, { exclude: [`/players/${player.slug}/`], max: 4 }).map((p, i) => <p key={i}>{inline(p).map((part, j) => (part.href ? <Link key={j} href={part.href}>{part.text}</Link> : <span key={j}>{part.text}</span>))}</p>)}
                   <h3>Why the {player.name} jersey stands out</h3>
                   <ul className="jersey-points">
                     {profile.jerseyPoints.map((j) => <li key={j.label}><strong>{j.label}.</strong> {j.text}</li>)}
