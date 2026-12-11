@@ -23,6 +23,7 @@ export function SiteFooter() {
             <li><Link href="/cities/">Top jerseys by city</Link></li>
             <li><Link href="/jersey-gift-guide/">Jersey gift guide</Link></li>
             <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
+            <li><Link href="/guides/">Jersey guides: sizing, washing, framing</Link></li>
             <li><Link href="/news/">Jersey news</Link></li>
             <li><Link href="/rankings/">All reports and archive</Link></li>
             <li><Link href="/players/">All player pages</Link></li>

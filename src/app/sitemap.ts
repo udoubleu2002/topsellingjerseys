@@ -7,6 +7,7 @@ import { articlePath, getArticles } from "@/lib/articles";
 import { getStories, storyPath } from "@/lib/stories";
 import { getCities, cityPath } from "@/lib/cities";
 import { getLivePopularLists, popularListPath } from "@/lib/popularLists";
+import { getGuides, guidePath } from "@/lib/guides";
 
 export const dynamic = "force-static";
 
@@ -25,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const t of getTeamPages()) out.push({ url: abs(`${THROWBACK_BASE}${t.slug}/`), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.6 });
   for (const l of getLegendPages()) out.push({ url: abs(`${THROWBACK_BASE}${legendPageSlug(l)}/`), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.5 });
   for (const l of carts) out.push({ url: abs(popularListPath(l)), lastModified: l.checkedDate!, changeFrequency: "weekly", priority: 0.85 });
+  out.push({ url: abs("/guides/"), lastModified: getGuides("guide").map((g) => g.lastVerified).sort().at(-1), changeFrequency: "monthly", priority: 0.5 });
+  for (const g of getGuides()) out.push({ url: abs(guidePath(g)), lastModified: g.lastVerified, changeFrequency: "monthly", priority: g.section === "college" ? 0.7 : 0.6 });
   out.push({ url: abs("/best-selling-jerseys/"), lastModified: site.lastReviewed, changeFrequency: "weekly", priority: 0.85 });
   const articles = getArticles();
   if (articles.length) out.push({ url: abs("/jerseys/"), lastModified: articles.map((a) => a.lastVerified).sort().at(-1), changeFrequency: "weekly", priority: 0.7 });
