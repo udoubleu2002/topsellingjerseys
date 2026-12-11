@@ -10,6 +10,7 @@ import { outPath } from "@/lib/affiliate";
 import { jerseyImg } from "@/lib/img";
 import { abs } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
+import { collegePageFor, guidePath } from "@/lib/guides";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -74,7 +75,7 @@ export default async function PopularListPage({ params }: Props) {
                 <li key={e.id} className={photo ? "pl-row has-photo" : "pl-row"}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   {photo && <img className="pl-photo" {...jerseyImg(photo.image, 72)} alt={photo.title} width={72} height={72} loading={i < 4 ? "eager" : "lazy"} fetchPriority={i < 2 ? "high" : undefined} decoding="async" />}
-                  <span className="pl-name">{e.name}</span>
+                  <span className="pl-name">{(() => { const g = list.id === "college" ? collegePageFor(e.id) : undefined; return g ? <Link href={guidePath(g)}>{e.name}</Link> : e.name; })()}</span>
                   <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
                   {offer && (
                     <a className="pl-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">

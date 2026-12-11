@@ -1,0 +1,148 @@
+{
+  "_note": "Evergreen pages written for specific searches. section 'guide' pages live at /guides/<slug>/; section 'college' pages live under the College list at /popular-jerseys/college-jerseys/<slug>/ and carry a Fanatics shop link for list entry 'entryId'. Body uses the same mini-markdown as data/articles: '## ' starts a subheading, [text](/path/) is an internal link. Keep every fact sourced.",
+  "guides": [
+    {
+      "slug": "jeremiah-smith-jersey",
+      "section": "college",
+      "listId": "college",
+      "entryId": "jeremiah-smith",
+      "eyebrow": "College · Ohio State",
+      "title": "Jeremiah Smith Jersey: Ohio State No. 4 Buyer's Guide",
+      "headline": "Jeremiah Smith Jersey: What to Know Before You Buy the Ohio State No. 4",
+      "description": "Jeremiah Smith wears No. 4 for Ohio State. Why his jersey is college football's hottest, which versions to look for, and where to find an official one.",
+      "primaryKeyword": "Jeremiah Smith jersey",
+      "facts": [["School", "Ohio State"], ["Position", "Wide receiver"], ["Number", "No. 4"], ["Class (2026)", "Junior"]],
+      "body": [
+        "Jeremiah Smith wears **No. 4** for Ohio State, and his scarlet-and-gray jersey has become one of the most requested in college football. He is a 6-foot-4 wide receiver from Miami Gardens, Florida, and he has been a star since his first game in Columbus.",
+        "## Why fans want his jersey",
+        "Smith arrived as a freshman in 2024 and caught 76 passes for 1,315 yards and 15 touchdowns on a team that won the national championship. He was named Rose Bowl Offensive MVP and Big Ten Freshman of the Year that season.",
+        "He followed it with 87 catches for 1,243 yards and 12 touchdowns in 2025, when he was a unanimous All-American. In 2026 he led the country in receiving yards and receiving touchdowns, with 94 catches for 1,572 yards and 20 touchdowns, a Big Ten single-season record. Ohio State lists him as a Walter Camp Player of the Year and a Heisman Trophy finalist.",
+        "## Which jersey to buy",
+        "Look for the Ohio State home jersey in scarlet with a white No. 4, or the white road jersey with a scarlet No. 4. College jerseys now come in two kinds: plain number jerseys, which show only the number, and name-and-number jerseys, which add the player's name on the back under the college name, image and likeness rules. If you want his name on it, check the product title for \"Jeremiah Smith\" before you buy.",
+        "Kids' sizes sell out first around the holidays, so start with the youth jerseys if you are buying for a young fan. For how college and pro jerseys fit, see our [NFL jersey sizing guide](/guides/do-nfl-jerseys-run-big/).",
+        "## More college jerseys",
+        "See which college stars fans are buying on our [most popular college jerseys](/popular-jerseys/college-jerseys/) list, which we reorder every week by what readers buy. Texas quarterback [Arch Manning](/popular-jerseys/college-jerseys/arch-manning-jersey/) is the other name fans ask about most."
+      ],
+      "sources": [
+        { "label": "Ohio State Athletics: Jeremiah Smith roster profile", "url": "https://ohiostatebuckeyes.com/sports/football/roster/jeremiah-smith/10796" }
+      ],
+      "publishedDate": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "arch-manning-jersey",
+      "section": "college",
+      "listId": "college",
+      "entryId": "arch-manning",
+      "eyebrow": "College · Texas",
+      "title": "Arch Manning Jersey: Texas Longhorns No. 16 Buyer's Guide",
+      "headline": "Arch Manning Jersey: What to Know Before You Buy the Texas No. 16",
+      "description": "Arch Manning wears No. 16 at quarterback for Texas. Why his Longhorns jersey sells, which versions to look for, and where to find an official one.",
+      "primaryKeyword": "Arch Manning jersey",
+      "facts": [["School", "Texas"], ["Position", "Quarterback"], ["Number", "No. 16"], ["Hometown", "New Orleans"]],
+      "body": [
+        "Arch Manning wears **No. 16** at quarterback for the Texas Longhorns. He is a 6-foot-4 passer from New Orleans, where he played at Isidore Newman, the same high school as his uncles Peyton and Eli Manning.",
+        "## Why fans want his jersey",
+        "Few college players arrive with a famous name already attached. Manning is the son of Cooper Manning and the grandson of Archie Manning, and his jersey sold to fans before he started a game.",
+        "He became the full-time starter in 2025 and started all 13 games, passing for 2,942 yards and 24 touchdowns and running for 8 more. In December 2025 he chose to return to Texas for the 2026 season instead of entering the NFL Draft, which kept the burnt orange No. 16 in demand for another year.",
+        "## Which jersey to buy",
+        "Texas wears burnt orange at home and white on the road, and both versions carry No. 16. As with every college jersey today, you will find plain number jerseys and name-and-number jerseys sold under name, image and likeness deals. If you want \"Manning\" on the back, check that the product title names him.",
+        "For a gift, the youth sizes are the first to run short in December. Our [NFL jersey sizing guide](/guides/do-nfl-jerseys-run-big/) explains how loose or tailored each style fits.",
+        "## More college jerseys",
+        "Manning leads off our [most popular college jerseys](/popular-jerseys/college-jerseys/) list, which we reorder every week by what readers buy. Ohio State receiver [Jeremiah Smith](/popular-jerseys/college-jerseys/jeremiah-smith-jersey/) is the other college jersey fans ask about most."
+      ],
+      "sources": [
+        { "label": "Texas Athletics: Arch Manning roster profile", "url": "https://texaslonghorns.com/sports/football/roster/arch-manning/13613" },
+        { "label": "CBS Sports: Arch Manning returning to Texas for 2026", "url": "https://www.cbssports.com/college-football/news/arch-manning-returning-texas-2026-nfl-draft" }
+      ],
+      "publishedDate": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "do-nfl-jerseys-run-big",
+      "section": "guide",
+      "eyebrow": "Jersey guide · Sizing",
+      "title": "Do NFL Jerseys Run Big? Nike Game vs Limited vs Elite Fit",
+      "headline": "Do NFL Jerseys Run Big? How Nike's Game, Limited and Elite Jerseys Fit",
+      "description": "Men's Nike Game jerseys run loose, while Limited and Elite fit closer. What each style is made of, how it fits, and which size to order.",
+      "primaryKeyword": "do NFL jerseys run big",
+      "facts": [["Game", "Loose, relaxed fit; printed numbers"], ["Limited", "Standard fit (Vapor); stitched twill numbers"], ["Elite", "Standard fit; sewn twill, on-field details"]],
+      "body": [
+        "**Short answer:** the men's Nike Game jersey, the most common NFL jersey, does run roomy. Nike calls its fit \"loose\" and \"relaxed.\" The pricier Limited and Elite jerseys fit closer to the body, so they can feel a size smaller than a Game jersey with the same label.",
+        "## How each Nike NFL jersey fits",
+        "**Game.** Nike describes the men's Game jersey as \"a loose, relaxed fit,\" and the women's version as \"a streamlined standard fit.\" The name, number and team details are screen-printed. Most fans who wear a jersey over a hoodie or to a tailgate buy their usual T-shirt size.",
+        "**Limited.** The Vapor Untouchable Limited jersey has \"a standard fit\" for men and women, with stitched twill letters and numbers and the same back seam as the game-day uniform. The Speed Machine and Classic Limited men's jerseys run looser, like the Game jersey.",
+        "**Elite.** Every Elite jersey has \"a standard fit\" built for movement, with sewn-on twill numbers and the authentic details of what players wear. If you are between sizes, or plan to layer underneath, go up one size.",
+        "## Which size to order",
+        "Measure the chest of a jersey or T-shirt you like, then compare it with the retailer's size chart for that exact style, because Game, Limited and Elite each have their own chart. Youth jerseys are cut separately from adult sizes, so check the youth chart for kids.",
+        "If it is a gift and you are unsure, the Game jersey is the safest pick: it fits the widest range of body types and it is the least expensive. You can see which players' jerseys fans buy most on our [top selling NFL jerseys](/top-selling-nfl-jerseys/) list and in the [jersey gift guide](/jersey-gift-guide/).",
+        "## Keep it fitting",
+        "Heat shrinks jerseys and cracks printed numbers. Wash in cold water and hang it to dry, as explained in [how to wash a football jersey](/guides/how-to-wash-a-football-jersey/)."
+      ],
+      "sources": [
+        { "label": "Nike Help: How do Nike NFL jerseys differ?", "url": "https://www.nike.com/help/a/nfl-jersey" }
+      ],
+      "publishedDate": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "how-to-wash-a-football-jersey",
+      "section": "guide",
+      "eyebrow": "Jersey guide · Care",
+      "title": "How to Wash a Football Jersey Without Ruining the Numbers",
+      "headline": "How to Wash a Football Jersey Without Ruining the Numbers",
+      "description": "Turn it inside out, use cold water and a gentle cycle, and never put it in the dryer. Step-by-step care for printed and stitched jerseys.",
+      "primaryKeyword": "how to wash a football jersey",
+      "facts": [["Water", "Cold"], ["Cycle", "Gentle or delicate"], ["Dry", "Hang or lay flat, no dryer"], ["Avoid", "Bleach, fabric softener, irons on numbers"]],
+      "body": [
+        "**Short answer:** turn the jersey inside out, wash it in cold water on a gentle cycle with a mild detergent, and let it air dry. Heat is what ruins jerseys: it shrinks the fabric, peels heat-pressed numbers and cracks screen-printed ones.",
+        "## Step by step",
+        "1. **Check the care label.** It overrides any general advice, including this page.",
+        "2. **Treat stains first.** Dab a little mild detergent on the stain with a soft cloth. Don't scrub the numbers or name.",
+        "3. **Turn it inside out.** This protects the numbers, the name and any patches from rubbing against the drum and other clothes.",
+        "4. **Wash cold and gentle.** Use cold water and the gentle or delicate cycle. Wash it on its own or with similar colors, and keep zippers and Velcro out of the load.",
+        "5. **Skip bleach and fabric softener.** Bleach fades team colors, and softener can leave a film on the mesh and loosen the adhesive under heat-applied numbers.",
+        "6. **Air dry.** Hang it on a wide hanger or lay it flat, out of direct sun. Don't use the dryer, even on low.",
+        "7. **Don't iron the numbers.** If it needs smoothing, iron it inside out on low with a cloth between the iron and the fabric, or use a steamer.",
+        "## Printed vs stitched jerseys",
+        "Screen-printed jerseys, like Nike's Game jersey, are the most delicate, because the print cracks with heat and friction. Jerseys with stitched twill numbers hold up better, but the same rules apply. See [how Nike's jerseys differ](/guides/do-nfl-jerseys-run-big/).",
+        "## Signed and game-worn jerseys",
+        "Don't wash a signed jersey. Washing will fade or remove the signature. Keep it clean by displaying it, as explained in [how to frame a jersey](/guides/how-to-frame-a-jersey/)."
+      ],
+      "sources": [],
+      "publishedDate": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "how-to-frame-a-jersey",
+      "section": "guide",
+      "eyebrow": "Jersey guide · Display",
+      "title": "How to Frame a Jersey: Shadow Box Steps That Protect It",
+      "headline": "How to Frame a Jersey So It Looks Good and Lasts",
+      "description": "Use a shadow box, acid-free backing, UV-protective glazing and stitches instead of glue. A step-by-step guide to framing a jersey at home.",
+      "primaryKeyword": "how to frame a jersey",
+      "facts": [["Frame", "Shadow box with a few inches of depth"], ["Glazing", "UV-filtering acrylic or glass"], ["Backing", "Acid-free mat board"], ["Attach with", "Stitches or pins, never glue"]],
+      "body": [
+        "**Short answer:** fold the jersey so the name and number show, stitch or pin it to an acid-free backing, and seal it in a shadow box with UV-filtering acrylic or glass. Never glue a jersey, and keep it out of direct sunlight.",
+        "## What you need",
+        "- A **shadow box** frame with a few inches of depth, so the jersey isn't crushed against the glass.",
+        "- **UV-filtering glazing.** Acrylic is lighter and safer to hang than glass. Both fade jerseys more slowly when they block UV light.",
+        "- An **acid-free** mat board or foam backing. Regular cardboard yellows fabric over time.",
+        "- A needle and clear thread, or stainless pins, plus a little acid-free tissue for padding.",
+        "## Step by step",
+        "1. **Clean it first,** unless it is signed. A signed jersey should not be washed. See [how to wash a football jersey](/guides/how-to-wash-a-football-jersey/).",
+        "2. **Choose the side to show.** Most people show the back with the name and number. A signature usually goes on the front number or the back.",
+        "3. **Fold the sleeves** behind the body, or spread them out if the frame is wide enough. Pad any folds with acid-free tissue so they don't crease.",
+        "4. **Center it on the backing** and fix it in place with a few loose stitches through the backing at the shoulders, sides and hem. Pins work too, but stitches hold better and do less damage.",
+        "5. **Close the box** and hang it away from windows and heat, such as a radiator or a sunny wall.",
+        "## DIY or a professional framer?",
+        "A ready-made jersey shadow box is enough for most jerseys. For a signed or game-worn jersey, a professional framer who uses conservation materials is worth it, because a faded signature can't be restored.",
+        "## Framing a jersey as a gift",
+        "A framed jersey of a fan's favorite player makes a lasting present. Our [jersey gift guide](/jersey-gift-guide/) lists the jerseys fans want most this season."
+      ],
+      "sources": [],
+      "publishedDate": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    }
+  ]
+}
