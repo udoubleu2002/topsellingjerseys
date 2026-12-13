@@ -60,8 +60,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!league) return {};
   const ranking = getCurrentRanking(league.id);
   const copy = leagueCopy[league.id];
-  const title = ranking && copy ? copy.title(ranking) : `Top Selling ${league.name} Jerseys`;
-  return pageMeta({ title, description: copy?.meta ?? title, path: `/${league.slug}/`, image: `/${league.slug}/opengraph-image/` });
+  const leaderName = ranking ? getPlayer(ranking.entries[0]?.playerId ?? "")?.name : undefined;
+  const title = ranking && copy ? copy.title(ranking, leaderName) : `Top Selling ${league.name} Jerseys`;
+  return pageMeta({ title, description: ranking && copy ? copy.meta(ranking, leaderName) : title, path: `/${league.slug}/`, image: `/${league.slug}/opengraph-image/` });
 }
 
 export default async function LeaguePage({ params }: Props) {
@@ -102,7 +103,7 @@ export default async function LeaguePage({ params }: Props) {
       ? [{ q: `Who has the top-selling ${league.name} jersey?`, a: `${leader.name} ranked No. 1 in "${ranking.title}," published by ${ranking.publisher} on ${fmtDate(ranking.publishedDate)}, covering ${period(ranking.periodStart, ranking.periodEnd, ranking.periodLabel)}.` }]
       : []),
     ...(ranking && leader
-      ? [{ q: `What is the most popular ${league.name} jersey right now?`, a: `On the latest published list, the most popular ${league.name} jersey is ${leader.name}'s. The full order is shown above, exactly as the report published it.` }]
+      ? [{ q: `What is the No. 1 selling ${league.name} jersey right now?`, a: `${leader.name}'s. It is No. 1 on the newest ${league.name} ${ranking.unofficial ? "top sellers list" : "jersey sales list"}, published ${fmtDate(ranking.publishedDate)}${ranking.unofficial ? "" : `, and no newer list has been released, so it is the most current ranking available`}. The full order is shown above, exactly as the source published it.` }]
       : []),
     ...(ranking && filterTeams.length
       ? (() => {
