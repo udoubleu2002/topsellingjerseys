@@ -1,0 +1,26 @@
+/* Header menus (SiteHeader top-right Menu and MobileMenu). Kept out of globals.css so menu changes merge cleanly. */
+
+/* Wider screens: the Menu opens a full panel — quick links across the top, then every league, shop, cities, explore and guides. */
+.top-menu-panel { width: min(880px, calc(100vw - 32px)); max-height: calc(100dvh - 90px); overflow-y: auto; overscroll-behavior: contain; padding: 10px; gap: 6px; }
+.top-menu-panel a + a { border-top: 0; }
+.tm-quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--navy-line); }
+.tm-quick a { align-items: flex-start; background: rgba(255, 255, 255, .03); }
+.tm-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px 18px; padding: 8px 6px 4px; }
+.tm-cols h2 { margin: 6px 0 6px; font: 800 12px/1 var(--f-num); letter-spacing: .14em; text-transform: uppercase; color: #8fa0b8; }
+.tm-cols ul { list-style: none; margin: 0; padding: 0; }
+.tm-cols li { display: flex; align-items: center; gap: 6px; }
+.top-menu-panel .tm-cols a { flex: 1; padding: 7px 8px; margin-left: -8px; gap: 8px; font: 600 14px/1.25 var(--f-body); color: #e7edf5; }
+.top-menu-panel .tm-cols a:hover { color: #fff; }
+.top-menu-panel .tm-cols a[aria-current="page"] { color: var(--gold); }
+.top-menu-panel .tm-cols .tm-report { flex: none; margin: 0; padding: 4px 6px; font: 700 11px/1 var(--f-num); letter-spacing: .06em; text-transform: uppercase; color: #8fa0b8; }
+.top-menu-panel .tm-cols .mm-dot { width: 8px; height: 8px; }
+@media (max-width: 1100px) { .tm-quick { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Keyboard focus is always visible on the menu buttons and links. */
+.top-menu summary:focus-visible, .mobile-menu summary:focus-visible, .top-menu-panel a:focus-visible, .mobile-panel a:focus-visible, .mm-league > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Phone: the page behind an open menu stays put, and the panel always fits the screen. */
+html.menu-lock, html.menu-lock body { overflow: hidden; }
+.mobile-panel { max-height: calc(100dvh - 66px); padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+.mobile-panel [aria-current="page"] { color: var(--gold); }
+.mm-list + .mm-list { border-top: 0; }
