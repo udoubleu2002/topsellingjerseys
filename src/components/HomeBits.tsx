@@ -97,7 +97,7 @@ export function FeaturedPlayer() {
         </div>
         <div className="feature-copy">
           <p className="kicker">Player of the week · Week of {fmtShortDate(f.weekOf)}</p>
-          {appearance && <p className="feature-fresh"><FreshBadge ranking={appearance.ranking} long /></p>}
+          {appearance && <p className="feature-fresh"><FreshBadge ranking={appearance.ranking} /></p>}
           <h2 id="feature-h" className="feature-h">{f.headline}</h2>
           <p className="feature-dek">{f.dek}</p>
           <p className="feature-who">
@@ -137,7 +137,7 @@ export function LeagueTopFive({ league, ranking }: { league: League; ranking: Ra
           <p className="lt5-lg">{league.name} · {league.sport}</p>
           <h2 id={`h-${league.id}`}><Link href={`/${league.slug}/`}>Top Selling {league.name} Jerseys</Link></h2>
           <p className="lt5-meta">
-            <FreshBadge ranking={ranking} long />
+            <FreshBadge ranking={ranking} />
             <span>{ranking.publisher}</span>
             <span><a href={ranking.sourceUrl} target="_blank" rel="noopener">Published {fmtShortDate(ranking.publishedDate)}</a></span>
             <span>Sales: {ranking.periodStart && ranking.periodEnd ? `${fmtShortDate(ranking.periodStart)} – ${fmtShortDate(ranking.periodEnd)}` : ranking.periodLabel}</span>
