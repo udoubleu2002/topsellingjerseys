@@ -1,0 +1,96 @@
+/* Jersey News index (/news/): sport tabs that stick under the masthead, a Latest row, then one section per league
+   with photo cards and a collapsed list of older stories. Kept out of globals.css so news changes merge cleanly. */
+
+.news-page { --mast-h: 66px; padding-bottom: 48px; }
+.news-fresh { margin: 0; font: 700 12px/1 var(--f-num); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+
+/* Sport tabs: same dots and navy as the site menu. Plain #anchor links; the bar scrolls sideways when it doesn't fit. */
+.nj { position: sticky; top: var(--mast-h); z-index: 30; background: rgba(11, 16, 23, .94); backdrop-filter: saturate(1.4) blur(8px); border-block: 1px solid var(--line); }
+.nj-row { list-style: none; margin: 0; padding: 10px 0; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; }
+.nj-row::-webkit-scrollbar { display: none; }
+.nj-row li { flex: none; scroll-snap-align: start; }
+.nj-tab { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font: 700 14px/1 var(--f-body); white-space: nowrap; transition: border-color .15s, background .15s; }
+.nj-tab:hover { border-color: var(--lg, var(--gold)); }
+.nj-tab[aria-current="true"] { background: var(--navy-2); border-color: var(--lg, var(--gold)); box-shadow: inset 0 -2px 0 var(--lg, var(--gold)); }
+.nj-tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.nj-tab .mm-dot { width: 9px; height: 9px; }
+.nj-count { font: 700 12px/1 var(--f-num); color: var(--muted); letter-spacing: .04em; }
+
+/* Sections land below the masthead and the tab bar. */
+.news-sec { padding-top: 36px; scroll-margin-top: calc(var(--mast-h) + 60px); }
+.news-sec .section-head h2 { display: flex; align-items: center; gap: 12px; }
+.news-sec .section-head h2 .mm-dot { width: 12px; height: 12px; }
+
+/* Story cards: white photo tile on top, league tag, headline, one-line summary, subject and date. */
+.nc-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.nc { min-width: 0; }
+.nc-link { height: 100%; display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--lg, var(--gold)); border-radius: var(--radius); overflow: hidden; color: var(--ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+.nc-link:hover { border-color: var(--line-2); border-top-color: var(--lg, var(--gold)); transform: translateY(-2px); }
+.nc-link:hover .nc-hl { text-decoration: underline; text-underline-offset: 3px; }
+.nc-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.nc-thumb { aspect-ratio: 2 / 1; background: #fff; display: grid; place-items: center; overflow: hidden; }
+.nc-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+.nc-fallback { width: 100%; height: 100%; display: grid; place-items: center; background: var(--lg, var(--navy)); color: #fff; font: 800 28px/1 var(--f-num); letter-spacing: .08em; }
+.nc-text { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; min-width: 0; }
+.nc-tag { display: inline-flex; align-items: center; gap: 6px; font: 700 11.5px/1 var(--f-num); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+.nc-tag .mm-dot { width: 8px; height: 8px; }
+.nc-hl { margin: 0; font: 700 17px/1.3 var(--f-body); }
+.nc-dek { color: var(--ink-2); font-size: 14.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* Inside a league section the tag would repeat the heading, so only Latest shows it. */
+.news-sec:not(#latest) .nc-tag { display: none; }
+.nc-meta { margin-top: auto; color: var(--muted); font-size: 13px; }
+
+/* Latest: a big lead story beside three smaller ones. */
+.nc-latest { grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; }
+.nc-latest .is-lead { grid-row: span 2; }
+.nc-latest .nc:not(.is-lead) .nc-link { grid-template-columns: 120px minmax(0, 1fr); grid-template-rows: none; }
+.nc-latest .nc:not(.is-lead) .nc-thumb { aspect-ratio: auto; height: 100%; min-height: 120px; }
+.nc-latest .nc:not(.is-lead) .nc-dek { display: none; }
+.nc-latest .nc:not(.is-lead):nth-child(4) { grid-column: 2 / span 2; }
+.nc-latest .is-lead .nc-thumb { aspect-ratio: 16 / 9; }
+.nc-latest .is-lead .nc-hl { font: 700 clamp(21px, 2vw, 26px)/1.25 var(--f-body); }
+.nc-latest .is-lead .nc-dek { font-size: 16px; -webkit-line-clamp: 3; }
+
+/* Older stories: a quiet, collapsed list so every story stays linked without a wall of cards. */
+.nc-more { margin-top: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.nc-more > summary { display: flex; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; list-style: none; font: 700 15px/1.2 var(--f-body); color: var(--ink); }
+.nc-more > summary::-webkit-details-marker { display: none; }
+.nc-more > summary::after { content: ""; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg) translateY(-3px); transition: transform .15s; }
+.nc-more[open] > summary::after { transform: rotate(-135deg) translateY(-3px); }
+.nc-more > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.nc-count { padding: 3px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); font: 700 12px/1 var(--f-num); }
+.nc-archive { list-style: none; margin: 0; padding: 0 16px 8px; columns: 2; column-gap: 32px; }
+.nc-archive li { break-inside: avoid; display: grid; gap: 3px; padding: 10px 0; border-top: 1px solid var(--line); }
+.nc-archive a { color: var(--ink); font-weight: 600; font-size: 14.5px; line-height: 1.35; text-decoration: none; }
+.nc-archive a:hover { text-decoration: underline; }
+.nc-archive time { color: var(--muted); font-size: 12.5px; }
+.nc-top { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; }
+.nc-top:hover { color: var(--ink); text-decoration: underline; }
+
+@media (max-width: 980px) {
+  .nc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nc-latest { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .nc-latest .is-lead { grid-column: 1 / -1; grid-row: auto; }
+  .nc-latest .nc:not(.is-lead):nth-child(4) { grid-column: auto; }
+}
+
+/* Phone: compact rows (photo left, text right) so more stories fit on screen; the lead story stays a full card. */
+@media (max-width: 640px) {
+  .news-sec { padding-top: 28px; }
+  .nc-grid, .nc-latest { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .nc:not(.is-lead) .nc-link { grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: none; border-top-width: 1px; border-left: 3px solid var(--lg, var(--gold)); }
+  .nc:not(.is-lead) .nc-thumb { aspect-ratio: auto; height: 100%; min-height: 96px; }
+  .nc:not(.is-lead) .nc-thumb img { padding: 6px; }
+  .nc:not(.is-lead) .nc-text { padding: 10px 12px; gap: 5px; }
+  .nc:not(.is-lead) .nc-hl { font-size: 15.5px; }
+  .nc:not(.is-lead) .nc-dek { display: none; }
+  .nc-latest .nc:not(.is-lead) .nc-link { grid-template-columns: 96px minmax(0, 1fr); }
+  .nc-latest .nc:not(.is-lead) .nc-thumb { min-height: 96px; }
+  .nc-archive { columns: 1; padding: 0 14px 6px; }
+  .nj-tab { min-height: 36px; padding: 0 12px; font-size: 13.5px; }
+  .nc-latest .is-lead .nc-thumb { aspect-ratio: auto; height: 190px; }
+  .nc-latest .is-lead .nc-hl { font-size: 20px; }
+  .nc-latest .is-lead .nc-dek { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .nc-link, .nj-tab { transition: none; } .nc-link:hover { transform: none; } }
