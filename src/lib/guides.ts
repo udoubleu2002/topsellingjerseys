@@ -21,6 +21,8 @@ export const GuideSchema = z.object({
   facts: z.array(z.tuple([z.string(), z.string()])).max(6),
   body: z.array(z.string().min(1)).min(3),
   sources: z.array(z.object({ label: z.string(), url: z.string().url() })),
+  /** Shop buttons for the side box: ids from data/partner-links.json (each opens /out/link-<id>/). */
+  shopLinks: z.array(z.string()).max(4).optional(),
   publishedDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   lastVerified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
 }).refine((g) => g.section !== "college" || (!!g.listId && !!g.entryId), { message: "college pages need listId and entryId" });

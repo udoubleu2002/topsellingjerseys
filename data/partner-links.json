@@ -7,6 +7,12 @@
     { "id": "lids-nfl-throwback", "merchantId": "lids", "query": "NFL throwback jerseys", "label": "NFL throwbacks", "group": "throwback", "added": "2026-12-01" },
     { "id": "lids-nba-hardwood-classics", "merchantId": "lids", "query": "NBA Hardwood Classics jerseys", "label": "NBA Hardwood Classics", "group": "throwback", "added": "2026-12-01" },
     { "id": "lids-mlb-cooperstown", "merchantId": "lids", "query": "MLB Cooperstown Collection jerseys", "label": "MLB Cooperstown Collection", "group": "throwback", "added": "2026-12-01" },
-    { "id": "lids-nhl-vintage", "merchantId": "lids", "query": "NHL vintage jerseys", "label": "NHL vintage jerseys", "group": "throwback", "added": "2026-12-01" }
+    { "id": "lids-nhl-vintage", "merchantId": "lids", "query": "NHL vintage jerseys", "label": "NHL vintage jerseys", "group": "throwback", "added": "2026-12-01" },
+    { "id": "jersey-display-case", "merchantId": "default", "query": "jersey display case", "label": "Jersey display cases", "group": "guide", "added": "2026-12-12" },
+    { "id": "nfl-jerseys-sale", "merchantId": "default", "query": "NFL jerseys sale", "label": "NFL jerseys on sale", "group": "guide", "added": "2026-12-12" },
+    { "id": "custom-nfl-jersey", "merchantId": "default", "query": "custom NFL jersey", "label": "Custom NFL jerseys", "group": "guide", "added": "2026-12-12" },
+    { "id": "knicks-jerseys", "merchantId": "default", "query": "New York Knicks jerseys", "label": "Knicks jerseys", "group": "guide", "added": "2026-12-12" },
+    { "id": "nba-all-star-jerseys", "merchantId": "default", "query": "NBA All-Star jerseys", "label": "NBA All-Star jerseys", "group": "guide", "added": "2026-12-12" },
+    { "id": "nhl-jerseys", "merchantId": "default", "query": "NHL jerseys", "label": "NHL jerseys", "group": "guide", "added": "2026-12-12" }
   ]
 }

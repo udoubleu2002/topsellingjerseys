@@ -2610,3 +2610,8 @@ a.shopcard-art { cursor: pointer; transition: transform .15s ease; } a.shopcard-
 .rank-next { padding: 16px 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 6px 0; }
 .rank-next[hidden] { display: none; }
 .rank-next-h { margin: 0 0 10px; font-weight: 800; font-size: 15px; }
+
+/* Guide shop box: stacked buttons, the second one outlined. */
+.article-shop .btn-shop + .btn-shop { margin-top: 8px; }
+.btn-shop.btn-shop-alt { background: transparent; color: var(--accent); border: 2px solid var(--accent); box-shadow: none; }
+.btn-shop.btn-shop-alt:hover { background: var(--accent); color: #fff; }

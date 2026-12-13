@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { blocks, guidePath, getGuides, type Guide, type Span } from "@/lib/guides";
 import { getPopularLists, popularOffer, popularListPath, entryTag } from "@/lib/popularLists";
-import { outPath } from "@/lib/affiliate";
+import { outPath, partnerLink, partnerOffer } from "@/lib/affiliate";
 import { abs } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { organizationRef } from "@/lib/organization";
@@ -18,6 +18,7 @@ export function GuideView({ g }: { g: Guide }) {
   const list = g.listId ? getPopularLists().find((l) => l.id === g.listId) : undefined;
   const entry = list?.entries.find((e) => e.id === g.entryId);
   const offer = list && entry ? popularOffer(list, entry) : null;
+  const shops = (g.shopLinks ?? []).map((id) => { const l = partnerLink(id); return l ? partnerOffer(l) : null; }).filter((o) => !!o);
   const more = getGuides(g.section).filter((x) => x.slug !== g.slug);
   const crumbs = g.section === "college" && list
     ? [{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }, { name: entry?.name ?? g.headline, href: guidePath(g) }]
@@ -68,6 +69,22 @@ export function GuideView({ g }: { g: Guide }) {
                 </a>
                 <p className="shop-note">Opens {offer.merchantName} search results for {entry.name} jerseys, with every style, size and price they carry.</p>
                 <p className="disclosure">This is an affiliate link. We may earn a commission if you buy, at no extra cost to you. <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.</p>
+              </>
+            ) : shops.length > 0 ? (
+              <>
+                <h2 id="side-h">Shop now</h2>
+                {shops.map((o, i) => (
+                  <a key={o.id} className={i === 0 ? "btn-shop" : "btn-shop btn-shop-alt"} href={`${outPath(o.id)}?at=guide_${g.slug}`} rel="sponsored nofollow noopener" target="_blank"
+                    data-track="affiliate_click" data-offer={o.id} data-placement="guide_page" data-page={`guide_${g.slug}`}>
+                    {o.label} at {o.merchantName}
+                  </a>
+                ))}
+                <p className="shop-note">Opens the retailer&apos;s current listings, with every style, size and price they carry.</p>
+                <p className="disclosure">These are affiliate links. We may earn a commission if you buy, at no extra cost to you. <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.</p>
+                <ul className="side-links">
+                  <li><Link href="/jersey-gift-guide/">Jersey gift guide</Link></li>
+                  <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
+                </ul>
               </>
             ) : (
               <>

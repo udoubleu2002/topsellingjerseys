@@ -2,7 +2,9 @@ import { describe, it, expect } from "vitest";
 import fs from "node:fs";
 import { getGuides, guidePath, guideLinks, blocks, collegePageFor } from "@/lib/guides";
 import { getPopularLists } from "@/lib/popularLists";
-import { getLeagues } from "@/lib/data";
+import { getLeagues, getPlayers } from "@/lib/data";
+import { getCities } from "@/lib/cities";
+import { partnerLink } from "@/lib/affiliate";
 
 describe("guides", () => {
   const guides = getGuides();
@@ -23,9 +25,15 @@ describe("guides", () => {
     const known = new Set([
       ...guides.map(guidePath), "/guides/", "/jersey-gift-guide/", "/black-friday-jersey-deals/", "/popular-jerseys/college-jerseys/",
       ...getLeagues().map((l) => `/${l.slug}/`),
+      ...getPlayers().map((p) => `/players/${p.slug}/`),
+      ...getCities().map((c) => `/cities/${c.slug}/`),
     ]);
     for (const g of guides) for (const href of guideLinks(g)) expect(known.has(href), `${g.slug} links to ${href}`).toBe(true);
     expect(fs.existsSync("src/app/jersey-gift-guide")).toBe(true);
+  });
+
+  it("shop buttons point at real partner links", () => {
+    for (const g of guides) for (const id of g.shopLinks ?? []) expect(partnerLink(id), `${g.slug} shop link ${id}`).toBeTruthy();
   });
 
   it("groups steps and bullets into lists", () => {

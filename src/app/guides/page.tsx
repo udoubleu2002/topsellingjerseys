@@ -6,8 +6,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getGuides, guidePath } from "@/lib/guides";
 
 export const metadata: Metadata = pageMeta({
-  title: "Jersey Guides: Sizing, Washing and Framing",
-  description: "Practical guides for jersey owners: how NFL jerseys fit, how to wash a jersey without ruining the numbers, and how to frame one.",
+  title: "Jersey Guides: Buying, Sizing, Care and Display",
+  description: "Practical jersey guides: how NFL jerseys fit, where to find real jerseys for less, Knicks and All-Star jerseys, washing, framing and what the C and A mean.",
   path: "/guides/",
 });
 
@@ -19,7 +19,7 @@ export default function GuidesIndex() {
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Jersey guides", href: "/guides/" }]} />
         <header className="wrap page-head">
           <h1>Jersey Guides</h1>
-          <p className="lede">How to pick the right size, keep a jersey looking new, and show it off.</p>
+          <p className="lede">How to pick the right jersey and size, pay less for a real one, keep it looking new, and show it off.</p>
         </header>
         <section className="wrap section">
           <ul className="article-list">
