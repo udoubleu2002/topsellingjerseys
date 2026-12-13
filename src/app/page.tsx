@@ -102,6 +102,15 @@ export default function Home() {
               <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
               <small>Checked daily</small>
             </li>
+            {/* Second: "College & More" was the most clicked link on the home page in Clarity (Nov.-Dec. 2026). */}
+            {lists.length > 0 && (
+              <li style={{ "--lg": "#0f7a6c" } as React.CSSProperties}>
+                {listThumbs.length > 0 && <span className="pl-thumbs">{listThumbs.map((x) => <img key={x.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.name}, ${x.list}`} width={96} height={96} decoding="async" />)}</span>}
+                <Link href="/popular-jerseys/"><strong>College, soccer &amp; WBC</strong></Link>
+                <span>{listThumbs.length ? `Top picks: ${listThumbs.map((x) => `${x.name} (${x.list})`).join(", ")}` : lists.map((l) => l.name).join(", ")}</span>
+                <small>Updated weekly</small>
+              </li>
+            )}
             <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>
               {leaders.length > 0 && <span className="pl-thumbs">{leaders.map((x) => <img key={x.league.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.player.name}, No. 1 in the ${x.league.name}`} width={96} height={96} decoding="async" />)}</span>}
               <Link href="/best-selling-jerseys/"><strong>Best sellers now</strong></Link>
@@ -114,14 +123,6 @@ export default function Home() {
                 <Link href={THROWBACK_BASE}><strong>Throwback jerseys</strong></Link>
                 <span>Most searched: {throwbacks.slice(0, 3).map((l) => l.name).join(", ")}</span>
                 <small>Vintage NFL, NBA, MLB and NHL legends</small>
-              </li>
-            )}
-            {lists.length > 0 && (
-              <li style={{ "--lg": "#0f7a6c" } as React.CSSProperties}>
-                {listThumbs.length > 0 && <span className="pl-thumbs">{listThumbs.map((x) => <img key={x.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.name}, ${x.list}`} width={96} height={96} decoding="async" />)}</span>}
-                <Link href="/popular-jerseys/"><strong>College, soccer &amp; WBC</strong></Link>
-                <span>{listThumbs.length ? `Top picks: ${listThumbs.map((x) => `${x.name} (${x.list})`).join(", ")}` : lists.map((l) => l.name).join(", ")}</span>
-                <small>Updated weekly</small>
               </li>
             )}
           </ul>

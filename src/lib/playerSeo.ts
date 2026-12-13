@@ -2,12 +2,15 @@ import { teamNickname } from "./cities";
 import type { League, Player, Team } from "./schema";
 import { fmtDate, age } from "./format";
 import { site } from "./config";
+import { asciiName } from "./content";
 
 type Appearance = { ranking: { title: string; publisher: string; publishedDate: string; periodStart: string | null; periodEnd: string | null; periodLabel: string }; rank: number; reportTeam?: Team };
 type Ctx = { player: Player; league: League; team?: Team; latest?: Appearance };
 
 /** Search title: puts the jersey number in when it still fits on one search-result line. */
 export function playerTitle({ player, league, team, latest }: Ctx): string {
+  // Searchers type "luka doncic jersey" and "jokic jerseys", so the title drops accents; the page heading keeps them.
+  player = { ...player, name: asciiName(player.name) };
   if (!latest) {
     // Not on a sales list: target the player's team jersey search, e.g. "Leo Carlsson #91 Anaheim Ducks Jersey".
     // Only a current team is used; a retired player's last team is often not the jersey fans look for.
