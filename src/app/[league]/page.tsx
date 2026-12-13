@@ -147,7 +147,7 @@ export default async function LeaguePage({ params }: Props) {
               {copy && <p className="lede">{copy.intro}</p>}
               {ranking && (
                 <>
-                  <p className="lg-hero-fresh"><FreshBadge ranking={ranking} long /></p>
+                  <p className="lg-hero-fresh"><FreshBadge ranking={ranking} /></p>
                   <p className="lg-hero-meta">
                     <span>{ranking.publisher}</span>
                     <span>Published {fmtShortDate(ranking.publishedDate)}</span>
