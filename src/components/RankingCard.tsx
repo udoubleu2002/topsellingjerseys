@@ -4,6 +4,7 @@ import { getPlayer, getTeam, getProducts, rankMovement, entryTeams } from "@/lib
 import { playerOffers } from "@/lib/affiliate";
 import { ProductImage } from "./ProductImage";
 import { ShopButton } from "./ShopButton";
+import { AmazonButton } from "./AmazonButton";
 import { HaveJersey } from "./HaveJersey";
 import { PriceTag } from "./PriceTag";
 import { ctaLabel, AltShop } from "./ShopBits";
@@ -50,6 +51,7 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
                 <span className="sr-only">Shop {player.name} Jerseys</span><span aria-hidden="true">Shop</span>
               </ShopButton>
             )}
+            {offer && <AmazonButton compact query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_row_amazon", page }} />}
             <span className="rchev" aria-hidden="true" />
             <span className="sr-only">Show details</span>
           </span>
@@ -76,6 +78,7 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
               <p className="shop-note">No verified retailer listing yet.</p>
             )}
             {products[0] && offer?.kind === "product" && <PriceTag product={products[0]} />}
+            {offer && <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_amazon", page }} />}
             {secondary && <AltShop offer={secondary} product={products[0]} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_alt", page }} />}
             <TrustNote merchant={offer?.merchantName} />
             <HaveJersey name={player.name} league={ranking.league} />

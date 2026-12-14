@@ -5,6 +5,7 @@ import { productOffer, outPath, type Offer, playerOffer } from "@/lib/affiliate"
 import type { CityPick, CityRow, CityStory } from "@/lib/cities";
 import { fmtShortDate } from "@/lib/format";
 import { jerseyImg } from "@/lib/img";
+import { AmazonButton } from "./AmazonButton";
 
 const money = (n: number, c: string) => new Intl.NumberFormat("en-US", { style: "currency", currency: c, maximumFractionDigits: n % 1 ? 2 : 0 }).format(n);
 const FALLBACK = { primary: "#334155", secondary: "#ffffff", accent: "#94a3b8" };
@@ -123,6 +124,7 @@ export function CityList({ rows, page, at, showLeague, start = 1 }: { rows: City
                   <span className="cta-text">Shop</span>
                 </OutLink>
               )}
+              {offer && <AmazonButton compact query={`${r.player.name} jersey`} label={`Compare ${r.player.name} jerseys on Amazon`} ctx={{ league: r.ranking.league, playerId: r.player.id, rank: r.rank, placement: `${at}_amazon`, page }} />}
             </span>
           </li>
         );

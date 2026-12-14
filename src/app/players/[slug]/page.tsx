@@ -14,6 +14,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Product } from "@/lib/schema";
 import { ProductImage } from "@/components/ProductImage";
 import { ShopButton } from "@/components/ShopButton";
+import { AmazonButton } from "@/components/AmazonButton";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { PriceTag } from "@/components/PriceTag";
 import { productStyle, styleTags } from "@/lib/productStyle";
@@ -212,6 +213,7 @@ export default async function PlayerPage({ params }: Props) {
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
                     {ctaLabel(primary, jersey)}
                   </ShopButton>
+                  <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_amazon", page }} />
                   {secondary && <AltShop offer={secondary} product={jersey} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_alt", page }} />}
                   <TrustNote merchant={primary.merchantName} />
                   <GiftNote merchant={primary.merchantName} />
