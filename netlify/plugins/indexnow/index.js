@@ -15,30 +15,9 @@ const path = require("node:path");
 
 const KEY = process.env.INDEXNOW_KEY || "5baf1b3f218a58745db1ed9ed8f0f8ee";
 const ENDPOINT = "https://api.indexnow.org/indexnow";
-const FIRST_RUN_DAYS = 7;
+const { parseSitemap, changedUrls, FIRST_RUN_DAYS } = require("./sitemap");
 const BATCH = 10000;
 const SNAPSHOT = path.join(process.cwd(), ".indexnow-sitemap.json");
-
-/** url -> lastmod ("" when the sitemap gives none) from a built sitemap.xml. */
-function parseSitemap(xml) {
-  const out = {};
-  for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
-    const loc = /<loc>([^<]+)<\/loc>/.exec(m[1]);
-    if (!loc) continue;
-    const mod = /<lastmod>([^<]+)<\/lastmod>/.exec(m[1]);
-    out[loc[1].trim()] = mod ? mod[1].trim() : "";
-  }
-  return out;
-}
-
-/** URLs to ping: new or changed since the previous snapshot, or recent ones when there is no snapshot. */
-function changedUrls(now, prev, today = new Date()) {
-  if (!prev) {
-    const since = new Date(today.getTime() - FIRST_RUN_DAYS * 864e5).toISOString().slice(0, 10);
-    return Object.keys(now).filter((u) => now[u] && now[u].slice(0, 10) >= since);
-  }
-  return Object.keys(now).filter((u) => !(u in prev) || prev[u] !== now[u]);
-}
 
 const onSuccess = async ({ constants, utils }) => {
   if (process.env.CONTEXT !== "production") return console.log("indexnow: not a production deploy; skipped");
@@ -80,4 +59,4 @@ const onSuccess = async ({ constants, utils }) => {
   }
 };
 
-module.exports = { onSuccess, parseSitemap, changedUrls };
+module.exports = { onSuccess };

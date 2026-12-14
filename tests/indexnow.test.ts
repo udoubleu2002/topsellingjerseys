@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 const require = createRequire(import.meta.url);
-const { parseSitemap, changedUrls } = require("../netlify/plugins/indexnow/index.js");
+const { parseSitemap, changedUrls } = require("../netlify/plugins/indexnow/sitemap.js");
 const KEY = "5baf1b3f218a58745db1ed9ed8f0f8ee";
 
 const xml = `<urlset><url><loc>https://x.com/</loc><lastmod>2026-11-16</lastmod></url>
@@ -22,6 +22,9 @@ describe("indexnow plugin", () => {
     const prev = { "https://x.com/": "2026-11-16", "https://x.com/a/": "2026-12-01" };
     expect(changedUrls(parseSitemap(xml), prev)).toEqual(["https://x.com/a/", "https://x.com/about/"]);
     expect(changedUrls(parseSitemap(xml), parseSitemap(xml))).toEqual([]);
+  });
+  it("plugin module exports only Netlify event handlers", () => {
+    expect(Object.keys(require("../netlify/plugins/indexnow/index.js"))).toEqual(["onSuccess"]);
   });
   it("hosts the key file the plugin uses", () => {
     expect(fs.readFileSync(path.join(process.cwd(), "public", `${KEY}.txt`), "utf8").trim()).toBe(KEY);
