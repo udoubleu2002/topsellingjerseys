@@ -2615,3 +2615,21 @@ a.shopcard-art { cursor: pointer; transition: transform .15s ease; } a.shopcard-
 .article-shop .btn-shop + .btn-shop { margin-top: 8px; }
 .btn-shop.btn-shop-alt { background: transparent; color: var(--accent); border: 2px solid var(--accent); box-shadow: none; }
 .btn-shop.btn-shop-alt:hover { background: var(--accent); color: #fff; }
+
+/* Amazon: a quieter second option beside the main shop button (components/AmazonButton.tsx). */
+.amz-btn { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 8px 14px; border-radius: 4px; border: 1px solid var(--line-2); background: transparent; color: inherit; font: 600 14px/1.2 var(--f-body); text-decoration: none; }
+.amz-btn:hover { border-color: #e88a00; }
+.amz-btn .amz-arrow { font-size: 12px; color: #e88a00; }
+.amz-sm { min-height: 30px; padding: 0 10px; font-size: 12.5px; white-space: nowrap; }
+.amz-copy-prices { display: none; }
+html[data-amz-copy="prices"] .amz-copy-compare { display: none; }
+html[data-amz-copy="prices"] .amz-copy-prices { display: inline; }
+/* A/B placement: "below" moves the button under the other shop links, just above the disclosure. */
+html[data-amz-place="below"] .buybox > .amz-slot, html[data-amz-place="below"] .shop-col > .amz-slot { order: 50; }
+html[data-amz-place="below"] .buybox > .disclosure { order: 60; }
+.crow-end .amz-sm { min-height: 34px; }
+@media (max-width: 640px) {
+  /* Phone ranking rows: Shop on top, Amazon under it, in the same column. */
+  .rdet > summary.lrow { grid-template-areas: "rank tile name shop chev" "rank tile team shop chev" "rank tile acts amz chev"; }
+  .rdet > summary.lrow .amz-sm { grid-area: amz; justify-self: end; min-height: 22px; padding: 0 6px; font-size: 11.5px; margin-top: 3px; }
+}

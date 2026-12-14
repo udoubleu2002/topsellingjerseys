@@ -6,6 +6,7 @@ import "./menu.css";
 import { site } from "@/lib/config";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Analytics } from "@/components/Analytics";
+import { AmazonAB } from "@/components/AmazonAB";
 import { Tags } from "@/components/Tags";
 import { SaleStrip } from "@/components/SaleStrip";
 
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <SiteFooter />
         <Analytics />
+        <AmazonAB />
         <Tags />
       </body>
     </html>

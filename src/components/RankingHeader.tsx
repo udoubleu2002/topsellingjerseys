@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AMAZON_DISCLOSURE, amazonEnabled } from "@/lib/amazon";
 import type { Ranking } from "@/lib/schema";
 import { fmtDate, fmtShortDate, period, daysBetween } from "@/lib/format";
 import { site } from "@/lib/config";
@@ -86,7 +87,8 @@ export function ReportNotes({ ranking }: { ranking: Ranking }) {
 export function AffiliateNote() {
   return (
     <p className="disclosure">
-      Shopping links go to retailers such as Fanatics and Lids, and we may earn a commission on qualifying purchases at no cost to you.{" "}
+      Shopping links go to retailers such as Fanatics{amazonEnabled() ? ", Lids and Amazon" : " and Lids"}, and we may earn a commission on qualifying purchases at no cost to you.{" "}
+      {amazonEnabled() && <>{AMAZON_DISCLOSURE}{" "}</>}
       <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.
     </p>
   );
