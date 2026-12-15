@@ -2601,6 +2601,7 @@ a.shopcard-art { cursor: pointer; transition: transform .15s ease; } a.shopcard-
 .sale-strip-text { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .sale-strip-text strong { font-weight: 800; }
 .sale-strip-clock { font: 700 13px/1 var(--f-num); letter-spacing: .06em; text-transform: uppercase; color: #ffe3a3; white-space: nowrap; }
+.sale-strip-code { font: 800 13px/1 var(--f-num); letter-spacing: .1em; text-transform: uppercase; border: 1px dashed #ffe3a3; color: #ffe3a3; padding: 4px 7px; border-radius: 3px; white-space: nowrap; }
 .sale-strip-clock::before { content: "⏱ "; }
 .sale-strip-go { flex: none; background: #fff; color: var(--red); font-weight: 800; padding: 7px 12px; border-radius: 4px; white-space: nowrap; }
 .sale-strip-in:hover .sale-strip-go, .sale-strip-in:focus-visible .sale-strip-go { background: var(--gold-tint); text-decoration: underline; }

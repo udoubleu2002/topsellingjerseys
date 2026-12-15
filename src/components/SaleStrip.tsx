@@ -8,13 +8,14 @@ const WEEKDAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const shortDay = (iso: string) => { const [, m, d] = iso.split("-").map(Number); return `${WEEKDAY[new Date(`${iso}T12:00:00Z`).getUTCDay()]} ${m}/${d}`; };
 
 /**
- * A bold sitewide bar above every page for sitewide retailer sales (promotions with no code and no league limit).
+ * A bold sitewide bar above every page for sitewide retailer sales (promotions with no code and no league limit, or any
+ * promotion marked `banner: true`, whose code then shows in the bar).
  * Pages are static, so every day's sale is baked in and the browser shows only today's (US Eastern), like the deals bar;
  * when no sale is running the bar disappears on its own.
  */
 export function SaleStrip() {
   const today = promoDay();
-  const sales = getScheduledPromotions(undefined, today).filter((p) => !p.code && p.leagues.length === 0);
+  const sales = getScheduledPromotions(undefined, today).filter((p) => p.banner ?? (!p.code && p.leagues.length === 0));
   if (!sales.length) return null;
   const live = (p: (typeof sales)[number]) => p.startDate <= today && p.endDate >= today;
   return (
@@ -46,6 +47,7 @@ export function SaleStrip() {
             <span className="sale-strip-tag">{oneDay ? "Today only" : `Thru ${shortDay(p.endDate)}`}</span>
             <span className="sale-strip-text">
               <strong>{p.headline}</strong>
+              {p.code && <span className="sale-strip-code">Code {p.code}</span>}
               <Countdown ends={p.endDate} className="sale-strip-clock" />
             </span>
             <span className="sale-strip-go">Shop {store} →</span>

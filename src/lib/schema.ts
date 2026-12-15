@@ -121,6 +121,8 @@ export const PromotionSchema = z.object({
   leagues: z.array(z.string()),
   source: z.string(),
   lastVerified: isoDate,
+  /** Show in the red sitewide sale bar. Defaults to sitewide sales with no code; set true for a headline code, false to keep a deal in the deals box only. */
+  banner: z.boolean().optional(),
 });
 
 export type League = z.infer<typeof LeagueSchema>;
