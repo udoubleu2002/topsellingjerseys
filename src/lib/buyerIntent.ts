@@ -29,6 +29,30 @@ export function loadBuyerIntent(): BuyerIntent | null {
   return (cache = fs.existsSync(f) ? BuyerIntentSchema.parse(JSON.parse(fs.readFileSync(f, "utf8"))) : null);
 }
 
+const HotSchema = z.object({ note: z.string().optional(), updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), sources: z.array(z.object({ label: z.string(), url: z.string().url() })), players: z.array(z.string()) });
+export type HotJerseys = z.infer<typeof HotSchema>;
+let hotCache: HotJerseys | null | undefined;
+/** data/hot-jerseys.json: players Fanatics reports as top sellers right now (sales, not searches). */
+export function loadHotJerseys(): HotJerseys | null {
+  if (hotCache !== undefined) return hotCache;
+  const f = path.join(process.cwd(), "data", "hot-jerseys.json");
+  return (hotCache = fs.existsSync(f) ? HotSchema.parse(JSON.parse(fs.readFileSync(f, "utf8"))) : null);
+}
+
+/**
+ * "Popular jerseys right now": Fanatics' current top sellers first (data/hot-jerseys.json), then buyer-intent players
+ * to fill the box. `hot` is how many came from the sales reports, so the caption can say where the list comes from.
+ */
+export function popularNow({ league, exclude = [], n = 5 }: { league?: string; exclude?: string[]; n?: number } = {}): { players: Player[]; hot: number } {
+  const hot = (loadHotJerseys()?.players ?? [])
+    .map((id) => getPlayer(id))
+    .filter((p): p is Player => !!p && !exclude.includes(p.id) && (!league || p.leagues.includes(league)))
+    .filter((p) => promotableJerseys(getProducts(p.id), p).length > 0)
+    .slice(0, n);
+  const rest = priorityPlayers({ league, exclude: [...exclude, ...hot.map((p) => p.id)], n: n - hot.length });
+  return { players: [...hot, ...rest], hot: hot.length };
+}
+
 /**
  * Priority players with a jersey photo we can show, best first. "close" and "unseen" players alternate, so the pages
  * nearest page 1 get the push that pays off soonest and the big searches Google hasn't matched to us yet still get links.
