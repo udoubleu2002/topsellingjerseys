@@ -9,7 +9,8 @@ import { AffiliateNote } from "@/components/RankingHeader";
 import { JsonLd } from "@/components/JsonLd";
 import { CityList, CityPicks, CityPodium, CityStories, PlayerBanner } from "@/components/CityBits";
 import { CityArt, CityCard } from "@/components/CityCards";
-import { getCurrentRanking } from "@/lib/data";
+import { getCurrentRanking, loadStore } from "@/lib/data";
+import { AmazonButton } from "@/components/AmazonButton";
 import { fmtShortDate } from "@/lib/format";
 import { getCities, getCity, cityLeagues, cityPath, cityPicks, cityRanked, cityStories, cityTeams, cityFeatured, cityIntro, nearbyCities, teamNickname } from "@/lib/cities";
 import { teamOffer, outPath, getCityLegends } from "@/lib/affiliate";
@@ -47,6 +48,7 @@ export default async function CityPage({ params }: Props) {
   const city = getCity((await params).slug);
   if (!city) notFound();
   const page = `city_${city.slug}`;
+  const listedTeams = new Set(loadStore().products.filter((x) => !x.flagged).map((x) => x.teamId));
   const lost = lostStadiums(city.slug);
   const teams = cityTeams(city);
   const leagues = cityLeagues(city);
@@ -154,6 +156,21 @@ export default async function CityPage({ params }: Props) {
                         ) : null;
                       })}
                     </p>
+                    {(() => {
+                      // Teams with no jersey listings from our shops get an Amazon search, so every team has a jersey link.
+                      const bare = lTeams.filter((t) => !listedTeams.has(t.id));
+                      return bare.length > 0 ? (
+                        <p className="city-teams city-amz">
+                          {bare.map((t, j) => (
+                            <span key={t.id}>
+                              {j > 0 && " · "}
+                              {t.name} jerseys{" "}
+                              <AmazonButton compact query={`${t.name} jersey`} label={`Compare ${t.name} jerseys on Amazon`} ctx={{ league: l.id, playerId: "", placement: `city_team_amazon_${l.id}`, page }} />
+                            </span>
+                          ))}
+                        </p>
+                      ) : null;
+                    })()}
                   </section>
                 </div>
               );

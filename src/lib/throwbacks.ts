@@ -171,3 +171,21 @@ export function legendItemList(name: string, url: string, ls: Legend[]) {
     itemListElement: ls.slice(0, 30).map((l, i) => ({ "@type": "ListItem", position: i + 1, name: legendJerseyName(l), ...(legendPagePath(l) ? { url: abs(legendPagePath(l)!) } : {}) })),
   };
 }
+
+/**
+ * The homepage throwback row: the most searched legends, spread across leagues so the row is not all NFL.
+ * Each league gets up to its share (NFL 3, NBA 3, MLB 2, NHL 2), any open spots go to the next most searched,
+ * and the row keeps most-searched-first order.
+ */
+export function homeLegends(count = 10, shares: Record<string, number> = { nfl: 3, nba: 3, mlb: 2, nhl: 2 }): Legend[] {
+  const all = getLegendPages();
+  const taken = new Map<string, number>();
+  const picked = new Set<Legend>();
+  for (const l of all) {
+    if (picked.size >= count) break;
+    const n = taken.get(l.league) ?? 0;
+    if (n < (shares[l.league] ?? 0)) { picked.add(l); taken.set(l.league, n + 1); }
+  }
+  for (const l of all) { if (picked.size >= count) break; picked.add(l); }
+  return all.filter((l) => picked.has(l));
+}
