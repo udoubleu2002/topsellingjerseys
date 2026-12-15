@@ -2651,3 +2651,6 @@ html[data-amz-place="below"] .buybox > .disclosure { order: 60; }
   .pl-buy { margin-top: 10px; }
   .pl-buy .pl-shop { flex: 1; margin-top: 0; }
 }
+
+/* Homepage throwbacks: 10 cards fill two rows of 5 (desktop) and five rows of 2 (phone). At 3 across, show 9. */
+@media (min-width: 641px) and (max-width: 1100px) { .home-legends > li:nth-child(n+10) { display: none; } }

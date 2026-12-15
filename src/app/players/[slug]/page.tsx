@@ -277,6 +277,7 @@ export default async function PlayerPage({ params }: Props) {
                       {search.label}
                     </ShopButton>
                   )}
+                  <AmazonButton query={`${player.name} ${team?.name ?? ""} jersey`.replace(/\s+/g, " ")} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_empty_amazon", page }} />
                 </div>
               )}
               {youthBlock.length > 0 && (

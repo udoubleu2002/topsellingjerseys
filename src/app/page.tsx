@@ -12,7 +12,7 @@ import "./cities.css";
 import { getStories, storyPath } from "@/lib/stories";
 import { fmtShortDate } from "@/lib/format";
 import { TeamShopDirectory, LegendCard } from "@/components/ShopBits";
-import { getLegendPages, THROWBACK_BASE } from "@/lib/throwbacks";
+import { getLegendPages, homeLegends, THROWBACK_BASE } from "@/lib/throwbacks";
 import { getLegendProduct, getLivePopularLists, getPopularProduct } from "@/lib/popularLists";
 import { promoDay } from "@/lib/promoDay";
 import type { Product } from "@/lib/schema";
@@ -148,8 +148,8 @@ export default function Home() {
               <h2 id="tb-home-h" className="sec-h">Most searched throwback jerseys</h2>
               <Link className="sec-more" href={THROWBACK_BASE}>All throwbacks →</Link>
             </div>
-            <ol className="shopcards">
-              {throwbacks.slice(0, 6).map((l) => <LegendCard key={l.slug} legend={l} page="home" placement="home_legend" />)}
+            <ol className="shopcards home-legends">
+              {homeLegends().map((l) => <LegendCard key={l.slug} legend={l} page="home" placement="home_legend" />)}
             </ol>
           </section>
         )}
