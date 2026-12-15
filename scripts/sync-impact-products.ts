@@ -3,7 +3,9 @@
  * Needs IMPACT_ACCOUNT_SID and IMPACT_AUTH_TOKEN (Impact: Settings > API). Only items from the Lids campaign are used:
  * IMPACT_LIDS_CAMPAIGN_ID, else the one in AFFILIATE_DEEPLINK_LIDS, else 9679. Items must come from catalog IMPACT_LIDS_CATALOG_ID (default 5267, the Lids Main Feed).
  * When the Main Feed has no jersey for a player, the Lids Canada Feed (IMPACT_LIDSCA_CATALOG_ID, default 6641) is tried,
- * since some players (Phillies stars, for one) are listed only there; those listings are saved as Lids Canada.
+ * and when neither Lids feed has one, the Fanatics Product Catalog (IMPACT_FANATICS_CATALOG_ID, default 5042, campaign
+ * IMPACT_FANATICS_CAMPAIGN_ID, default 9663) is tried, since many players (Phillies stars, most of the NBA and WNBA, newer
+ * MLS signings) are listed only there. Those listings are saved as Lids Canada or Fanatics, with that feed's tracking link.
  * It also finds a jersey photo for each player on the popular lists (data/popular-lists.json) and writes
  * data/popular-products.json.
  * Hand-entered products are kept; only the previous feed products are replaced.
@@ -28,6 +30,9 @@ const token = process.env.IMPACT_AUTH_TOKEN;
 const campaignId = process.env.IMPACT_LIDS_CAMPAIGN_ID || campaignFromLink(process.env.AFFILIATE_DEEPLINK_LIDS) || "9679";
 const catalogId = process.env.IMPACT_LIDS_CATALOG_ID || DIAGNOSTIC_CATALOG_ID;
 const canadaCatalogId = process.env.IMPACT_LIDSCA_CATALOG_ID || "6641";
+const fanaticsCampaignId = process.env.IMPACT_FANATICS_CAMPAIGN_ID || "9663";
+// The US Fanatics catalogs. Fanatics' UK and European catalogs share the campaign, so the catalog is what keeps them out.
+const fanaticsCatalogIds = (process.env.IMPACT_FANATICS_CATALOG_ID || "5042,5812").split(",").map((c) => c.trim()).filter(Boolean);
 const all = process.argv.includes("--all");
 const dry = process.argv.includes("--dry");
 const file = path.join(process.cwd(), "data", "products.json");
@@ -129,17 +134,24 @@ async function main() {
     if (tried > 1 && picks.length) console.log(`deep  ${p.name}: matched after ${tried} searches`);
     // Some players' jerseys are only in the Lids Canada Feed. Use those rather than show no jersey at all.
     let merchant = "lids";
+    let feed: { campaignId: string; catalogId: string } = { campaignId, catalogId };
     if (!picks.length) {
       picks = pickJerseys(items, p, team, { campaignId, catalogId: canadaCatalogId });
-      if (picks.length) { merchant = "lidsca"; console.log(`ca    ${p.name}: using the Lids Canada Feed`); }
+      if (picks.length) { merchant = "lidsca"; feed = { campaignId, catalogId: canadaCatalogId }; console.log(`ca    ${p.name}: using the Lids Canada Feed`); }
+    }
+    // Many jerseys (Phillies stars, most of the NBA and WNBA) are only in the Fanatics catalog. Use it before showing none.
+    for (const cat of fanaticsCatalogIds) {
+      if (picks.length) break;
+      picks = pickJerseys(items, p, team, { campaignId: fanaticsCampaignId, catalogId: cat });
+      if (picks.length) { merchant = "fanatics"; feed = { campaignId: fanaticsCampaignId, catalogId: cat }; console.log(`fan   ${p.name}: using the Fanatics catalog ${cat}`); }
     }
     // Also keep one youth and one women's jersey when the feed has them: shoppers search "<player> youth jersey" a lot.
     // Ranked players get their own youth search, since the plain search rarely surfaces kids' sizes.
     if (picks.length && ranked.has(p.id) && !items.some((i) => i.Name && productStyle({ title: i.Name, edition: null }).fit === "Youth")) {
       try { items = items.concat(await search(`${p.name} youth jersey`)); } catch (e) { if (/ 40[13] /.test((e as Error).message)) throw e; }
     }
-    if (picks.length && merchant === "lids") {
-      const pool = pickJerseys(items, p, team, { campaignId, catalogId, limit: 60 });
+    if (picks.length && merchant !== "lidsca") {
+      const pool = pickJerseys(items, p, team, { ...feed, limit: 60 });
       for (const fit of ["Youth", "Women's"]) {
         if (picks.some((i) => productStyle({ title: i.Name!, edition: null }).fit === fit)) continue;
         const extra = pool.find((i) => !picks.includes(i) && productStyle({ title: i.Name!, edition: null }).fit === fit);
@@ -166,7 +178,7 @@ async function main() {
       seen.add(prod.id);
       fresh.push(prod);
     }
-    console.log(`${picks.length ? "found" : "none "} ${p.name}: ${picks.map((i) => i.Name).join(" | ") || `${items.length} search results over ${tried} searches, no matching Lids jersey`}`);
+    console.log(`${picks.length ? "found" : "none "} ${p.name}: ${picks.map((i) => i.Name).join(" | ") || `${items.length} search results over ${tried} searches, no matching Lids or Fanatics jersey`}`);
     await sleep(300);
   }
 
@@ -177,6 +189,11 @@ async function main() {
   const { errors } = checkStore({ ...store, products: merged });
   for (const e of errors) console.error(process.env.GITHUB_ACTIONS ? `::error::${e}` : `error ${e}`);
   if (!dry) fs.writeFileSync(file, `${JSON.stringify(merged, null, 2)}\n`);
+  // Teams with few jerseys, so thin coverage shows up in the run log instead of on the site.
+  const perTeam = new Map<string, number>();
+  for (const x of merged) if (!x.flagged) perTeam.set(x.teamId, (perTeam.get(x.teamId) ?? 0) + 1);
+  const thin = store.teams.filter((t) => (perTeam.get(t.id) ?? 0) < 3).map((t) => `${t.name} (${perTeam.get(t.id) ?? 0})`);
+  if (thin.length) console.log(`${process.env.GITHUB_ACTIONS ? "::warning::" : ""}${thin.length} teams have fewer than 3 jerseys: ${thin.join(", ")}`);
   console.log(`${process.env.GITHUB_ACTIONS ? "::notice::" : ""}${withPhoto} of ${players.length} players have a Lids jersey (${failed} searches failed); ${fresh.length} feed products${dry ? " (dry run, nothing written)" : ` written (${merged.length} products total)`}.`);
 }
 
