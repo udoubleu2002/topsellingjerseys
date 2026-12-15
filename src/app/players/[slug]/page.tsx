@@ -29,6 +29,7 @@ import { StickyShop } from "@/components/StickyShop";
 import { DealsBar } from "@/components/Deals";
 import { JsonLd } from "@/components/JsonLd";
 import { LidsAd } from "@/components/LidsAd";
+import { AutographBox } from "@/components/AutographBox";
 import { PopularJerseys } from "@/components/PopularJerseys";
 import { RotatingSlot } from "@/components/SideRail";
 import { rectFor } from "@/lib/lidsAds";
@@ -390,7 +391,7 @@ export default async function PlayerPage({ params }: Props) {
               </section>
             )}
             <PopularJerseys league={league.id} exclude={[player.id]} page={page} boxClass="side-box" />
-            <RotatingSlot at="player_side_lids"><LidsAd banner={rectFor(league.id)} at="player_side_lids" /></RotatingSlot>
+            {league.id === "nhl" ? <RotatingSlot at="player_side_lids"><LidsAd banner={rectFor(league.id)} at="player_side_lids" /></RotatingSlot> : <AutographBox at="player_side_autograph" />}
             <section className="side-box">
               <h2>Full ranking</h2>
               <Link className="btn-ghost" href={`/${league.slug}/#rank-${latest?.rank ?? 1}`}>Top Selling {league.name} Jerseys</Link>

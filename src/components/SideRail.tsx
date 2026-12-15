@@ -11,6 +11,7 @@ import { fmtShortDate } from "@/lib/format";
 import { getLatestNews } from "@/lib/news";
 import { getStories, storyPath } from "@/lib/stories";
 import { LidsAd } from "./LidsAd";
+import { AutographBox } from "./AutographBox";
 import { rectFor, lidsBanner, pinnedRailBanner, ROTATION_BANNER_ID, ROTATION_SHARE } from "@/lib/lidsAds";
 import { AdRotation } from "./AdRotation";
 import { ShowUntil } from "./ShowUntil";
@@ -105,7 +106,7 @@ export function SideRail({ active, lead, hideStories = false, hideNews = false, 
         </div>
       </section>}
 
-      {!cityAds && <RotatingSlot at="rail_lids"><LidsAd banner={rectFor(active)} at="rail_lids" /></RotatingSlot>}
+      {!cityAds && (active === "nhl" ? <RotatingSlot at="rail_lids"><LidsAd banner={rectFor(active)} at="rail_lids" /></RotatingSlot> : <AutographBox at="rail_autograph" />)}
 
       {pv && pvRows.length > 0 && (
         <section className="rail-box">

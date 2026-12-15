@@ -60,7 +60,7 @@ export default function HolidayDealsPage() {
           <div className="sec-head"><h2 id="bf-codes-h" className="sec-h">Lids promo codes and sales</h2></div>
           {promos.length === 0 && <p>No Lids code is live right now. When Lids releases a new code, it shows up here with its end date. The markdowns below need no code.</p>}
         </section>
-        <DealsBar page="black_friday" />
+        <DealsBar page="black_friday" keep />
         <div className="wrap" style={{ marginTop: 18 }}><AffiliateNote /></div>
 
         {leagues.map(({ league, picks, ranking }) => (
