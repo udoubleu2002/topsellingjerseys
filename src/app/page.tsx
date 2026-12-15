@@ -149,7 +149,7 @@ export default function Home() {
               <Link className="sec-more" href={THROWBACK_BASE}>All throwbacks →</Link>
             </div>
             <ol className="shopcards">
-              {throwbacks.slice(0, 5).map((l) => <LegendCard key={l.slug} legend={l} page="home" placement="home_legend" />)}
+              {throwbacks.slice(0, 6).map((l) => <LegendCard key={l.slug} legend={l} page="home" placement="home_legend" />)}
             </ol>
           </section>
         )}

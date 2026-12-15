@@ -1,0 +1,9 @@
+{
+  "note": "Players Fanatics names as top sellers right now, from its own reports (not search demand). Leads the \"Popular jerseys right now\" box, best first, mixing sports so the home page shows more than one league. Refresh when Fanatics publishes a new list; drop it once it is older than about six weeks.",
+  "updated": "2026-12-15",
+  "sources": [
+    { "label": "Fanatics top-selling NFL jerseys, first half of the 2026 season (Nov 19)", "url": "https://chicago.suntimes.com/bears/2026/11/19/bears-qb-caleb-williams-has-top-selling-jersey-on-fanatics-for-first-month-of-nfl-season" },
+    { "label": "Fanatics Thanksgiving weekend top sellers (Dec 1)", "url": "https://www.foxbusiness.com/sports/fanatics-smash-multiple-thanksgiving-weekend-sales-records-bears-caleb-williams-merch-fly-off-shelves" }
+  ],
+  "players": ["caleb-williams", "josh-allen", "jaxon-smith-njigba", "lebron-james", "shohei-ohtani", "jordan-love", "fred-warner", "jalen-brunson", "victor-wembanyama", "jahmyr-gibbs", "fernando-mendoza"]
+}

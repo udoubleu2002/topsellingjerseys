@@ -1,5 +1,46 @@
 [
   {
+    "id": "2026-12-01-fanatics-thanksgiving-caleb-williams",
+    "date": "2026-12-01",
+    "sport": "football",
+    "headline": "Fanatics sets Thanksgiving weekend sales records as Caleb Williams merch flies off shelves",
+    "outlet": "Fox Business",
+    "url": "https://www.foxbusiness.com/sports/fanatics-smash-multiple-thanksgiving-weekend-sales-records-bears-caleb-williams-merch-fly-off-shelves",
+    "players": [
+      "Caleb Williams",
+      "Josh Allen",
+      "LeBron James",
+      "Shohei Ohtani"
+    ],
+    "playerId": "caleb-williams"
+  },
+  {
+    "id": "2026-11-19-nfl-caleb-williams-first-half",
+    "date": "2026-11-19",
+    "sport": "football",
+    "headline": "Caleb Williams has the top-selling NFL jersey on Fanatics for the first half of the season",
+    "outlet": "Chicago Sun-Times",
+    "url": "https://chicago.suntimes.com/bears/2026/11/19/bears-qb-caleb-williams-has-top-selling-jersey-on-fanatics-for-first-month-of-nfl-season",
+    "players": [
+      "Caleb Williams",
+      "Josh Allen",
+      "Jordan Love"
+    ],
+    "playerId": "caleb-williams"
+  },
+  {
+    "id": "2026-11-19-nfl-jaxon-smith-njigba",
+    "date": "2026-11-19",
+    "sport": "football",
+    "headline": "Jaxon Smith-Njigba is No. 3 in NFL jersey sales, the only non-QB in the top three",
+    "outlet": "Heavy",
+    "url": "https://heavy.com/sports/nfl/seattle-seahawks/seahawks-jaxon-smith-njigba-nfl-jersey-sales-fanatics/",
+    "players": [
+      "Jaxon Smith-Njigba"
+    ],
+    "playerId": "jaxon-smith-njigba"
+  },
+  {
     "id": "2026-10-12-rangers-naderi-shankland",
     "date": "2026-10-12",
     "sport": "soccer",
