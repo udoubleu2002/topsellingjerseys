@@ -6,11 +6,15 @@ import { CopyCode } from "./CopyCode";
 import { ShopButton } from "./ShopButton";
 import { DealsSyncScript } from "./DealsSyncScript";
 
+/** Off sitewide since Dec 15, 2026 at the owner's request; only the holiday deals page (`keep`) still shows the bar. */
+export const DEALS_BAR_SITEWIDE = false;
+
 /**
  * Retailer promotions from data/promotions.json. Pages are static, so this renders today's deals plus the ones starting
  * in the next few days (hidden), and the browser shows each only between its dates in US Eastern time.
  */
-export function DealsBar({ league, page }: { league?: string; page: string }) {
+export function DealsBar({ league, page, keep = false }: { league?: string; page: string; keep?: boolean }) {
+  if (!DEALS_BAR_SITEWIDE && !keep) return null;
   const today = promoDay();
   const promos = getScheduledPromotions(league, today);
   if (!promos.length) return null;

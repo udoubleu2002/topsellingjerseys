@@ -22,12 +22,19 @@ export function SiteFooter() {
             ))}
             <li><Link href="/best-selling-jerseys/">Best selling jerseys</Link></li>
             <li><Link href="/cities/">Top jerseys by city</Link></li>
-            <li><Link href="/jersey-gift-guide/">Jersey gift guide</Link></li>
-            <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
-            <li><Link href="/guides/">Jersey guides: sizing, washing, framing</Link></li>
-            <li><Link href="/news/">Jersey news</Link></li>
             <li><Link href="/rankings/">All reports and archive</Link></li>
             <li><Link href="/players/">All player pages</Link></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Guides</h2>
+          <ul>
+            <li><Link href="/jersey-gift-guide/">Jersey gift guide</Link></li>
+            <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
+            <li><Link href="/guides/autographed-jerseys/">Autographed jerseys</Link></li>
+            <li><Link href="/guides/how-to-frame-a-jersey/">Jersey frames and display cases</Link></li>
+            <li><Link href="/guides/">All jersey guides</Link></li>
+            <li><Link href="/news/">Jersey news</Link></li>
           </ul>
         </div>
         <div>

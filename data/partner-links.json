@@ -13,6 +13,8 @@
     { "id": "custom-nfl-jersey", "merchantId": "default", "query": "custom NFL jersey", "label": "Custom NFL jerseys", "group": "guide", "added": "2026-12-12" },
     { "id": "knicks-jerseys", "merchantId": "default", "query": "New York Knicks jerseys", "label": "Knicks jerseys", "group": "guide", "added": "2026-12-12" },
     { "id": "nba-all-star-jerseys", "merchantId": "default", "query": "NBA All-Star jerseys", "label": "NBA All-Star jerseys", "group": "guide", "added": "2026-12-12" },
-    { "id": "nhl-jerseys", "merchantId": "default", "query": "NHL jerseys", "label": "NHL jerseys", "group": "guide", "added": "2026-12-12" }
+    { "id": "nhl-jerseys", "merchantId": "default", "query": "NHL jerseys", "label": "NHL jerseys", "group": "guide", "added": "2026-12-12" },
+    { "id": "autographed-jerseys", "merchantId": "default", "query": "autographed jerseys", "label": "Autographed jerseys", "group": "guide", "added": "2026-12-15" },
+    { "id": "game-used-jerseys", "merchantId": "default", "query": "game used jerseys", "label": "Game-used jerseys", "group": "guide", "added": "2026-12-15" }
   ]
 }
