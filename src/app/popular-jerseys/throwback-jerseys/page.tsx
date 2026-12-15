@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { VintageSection, hasVintage } from "@/components/VintageSection";
 import { getTeamPages, THROWBACK_BASE, DECADES, decadeLegends, decadePath, getLegendPages, topLine, legendItemList, legendSearches, legendJerseyName } from "@/lib/throwbacks";
 import { JsonLd } from "@/components/JsonLd";
+import { AmazonBox } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Throwback Sports Jerseys: Vintage & Classic NFL, NBA, MLB & NHL Legends",
@@ -45,6 +46,7 @@ export default function ThrowbackPage() {
         )}
         <VintageSection page="vintage" />
         <JsonLd data={legendItemList("Most searched throwback jerseys", THROWBACK_BASE, top)} />
+        <AmazonBox queries={["NFL", "NBA", "MLB", "NHL"].map((l) => ({ query: `${l} throwback jerseys`, text: `${l} throwbacks` }))} page={"throwbacks"} placement="throwbacks_amazon" title="Throwbacks on Amazon" />
       </main>
     </>
   );

@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { abs } from "@/lib/config";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Shop the Top Selling Jerseys in Every League",
@@ -71,6 +72,7 @@ export default function ShopPage() {
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={ld} />
+        <AmazonBox queries={leagueQueries()} page={"shop"} placement="shop_amazon" />
       </main>
     </>
   );

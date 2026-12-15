@@ -19,6 +19,7 @@ import { abs } from "@/lib/config";
 import { jerseyImg } from "@/lib/img";
 import { lostStadiums } from "@/lib/stadiumLinks";
 import "../../cities.css";
+import { AmazonBox } from "@/components/AmazonBox";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -173,6 +174,8 @@ export default async function CityPage({ params }: Props) {
                 </section>
               ) : null;
             })()}
+
+            <AmazonBox look="side" title={`${city.name} team jerseys on Amazon`} queries={teams.map((t) => ({ query: `${t.name} jerseys`, text: `${t.name} jerseys` }))} page={page} placement="city_teams_amazon" />
 
             {lost && <p className="city-lost">Before today&apos;s teams, {city.name} had ballparks and arenas that are gone now. <a href={lost.url}>LostStadiums</a> tells their stories.</p>}
 

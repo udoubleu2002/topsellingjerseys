@@ -16,6 +16,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getLeagueBySlug, getCurrentRanking, getRankings, getPlayer, getTeam, getAnyTeam, getProducts, entryTeams } from "@/lib/data";
 import { JerseyArt, rankedJersey } from "@/components/HomeBits";
 import { ShopButton } from "@/components/ShopButton";
+import { AmazonButton } from "@/components/AmazonButton";
 import { RankFilter } from "@/components/RankFilter";
 import { FreshBadge } from "@/components/Freshness";
 import { playerOffer } from "@/lib/affiliate";
@@ -170,6 +171,7 @@ export default async function LeaguePage({ params }: Props) {
                       Shop this jersey
                     </ShopButton>
                   )}
+                  <AmazonButton compact query={`${leader.name} jersey`} label={`Compare ${leader.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: leader.id, rank: 1, placement: "league_hero_amazon", page: pageId }} />
                 </div>
               </div>
             )}
@@ -218,7 +220,7 @@ export default async function LeaguePage({ params }: Props) {
             <p className="lede">How many players each team has on the latest list, with its best-ranked jersey. Teams are as credited in the report.</p>
             <div className="table-wrap">
               <table className="table">
-                <thead><tr><th scope="col">Team</th><th scope="col">Players on the list</th><th scope="col">Best rank</th><th scope="col">Top jersey</th></tr></thead>
+                <thead><tr><th scope="col">Team</th><th scope="col">Players on the list</th><th scope="col">Best rank</th><th scope="col">Top jersey</th><th scope="col"><span className="sr-only">Amazon</span></th></tr></thead>
                 <tbody>
                   {salesByTeam.map((t) => (
                     <tr key={t.id}>
@@ -226,6 +228,7 @@ export default async function LeaguePage({ params }: Props) {
                       <td>{t.count}</td>
                       <td>No. {t.best}</td>
                       <td><Link href={`/players/${t.top.slug}/`}>{t.top.name} jersey</Link></td>
+                      <td><AmazonButton compact text="Amazon" query={`${t.name} jerseys`} label={`Search ${t.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: "", placement: "league_team_amazon", page: pageId }} /></td>
                     </tr>
                   ))}
                 </tbody>

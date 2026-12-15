@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { AmazonButton } from "@/components/AmazonButton";
+import { AMAZON_DISCLOSURE, amazonEnabled } from "@/lib/amazon";
 import { JsonLd } from "@/components/JsonLd";
 import { getPopularList, getLivePopularLists, popularListPath, popularOffer, entryTag, getPopularProduct } from "@/lib/popularLists";
 import { outPath } from "@/lib/affiliate";
@@ -77,11 +79,14 @@ export default async function PopularListPage({ params }: Props) {
                   {photo && <img className="pl-photo" {...jerseyImg(photo.image, 72)} alt={photo.title} width={72} height={72} loading={i < 4 ? "eager" : "lazy"} fetchPriority={i < 2 ? "high" : undefined} decoding="async" />}
                   <span className="pl-name">{(() => { const g = list.id === "college" ? collegePageFor(e.id) : undefined; return g ? <Link href={guidePath(g)}>{e.name}</Link> : e.name; })()}</span>
                   <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
-                  {offer && (
-                    <a className="pl-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">
-                      Shop at {offer.merchantName}
-                    </a>
-                  )}
+                  <span className="pl-buy">
+                    {offer && (
+                      <a className="pl-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">
+                        Shop at {offer.merchantName}
+                      </a>
+                    )}
+                    <AmazonButton compact query={`${e.name} jersey`} label={`Compare ${e.name} jerseys on Amazon`} ctx={{ league: list.id, playerId: e.id, placement: "popular_row_amazon", page: `popular_${list.id}` }} />
+                  </span>
                 </li>
               );
             })}
@@ -89,7 +94,7 @@ export default async function PopularListPage({ params }: Props) {
           {list.sources.length > 0 && (
             <p className="pl-src">Starting order from: {list.sources.map((x, i) => <span key={x.url}>{i ? "; " : ""}<a href={x.url} rel="nofollow noopener" target="_blank">{x.title}</a></span>)}.</p>
           )}
-          <p className="pl-aff">Shop links are affiliate links, so we may earn a commission when you buy.</p>
+          <p className="pl-aff">Shop links are affiliate links, so we may earn a commission when you buy.{amazonEnabled() && <> {AMAZON_DISCLOSURE}</>}</p>
         </section>
         {others.length > 0 && (
           <section className="wrap section" aria-labelledby="cl-more">

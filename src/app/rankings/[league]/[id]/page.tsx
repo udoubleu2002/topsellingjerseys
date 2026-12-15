@@ -8,6 +8,7 @@ import { Freshness } from "@/components/RankingHeader";
 import { Movement } from "@/components/Movement";
 import { getRankings, getRanking, getLeague, getPlayer, getTeam, getCurrentRanking, rankMovement, getPreviousInSeries, reportStatus, entryTeams } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
+import { AmazonBox, leagueAmazonQueries } from "@/components/AmazonBox";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -103,6 +104,7 @@ export default async function ReportPage({ params }: Props) {
             <Link href="/rankings/">All reports</Link>
           </nav>
         </section>
+        <AmazonBox queries={leagueAmazonQueries(lid)} page={`report_${lid}`} placement="report_amazon" league={lid} />
       </main>
     </>
   );
