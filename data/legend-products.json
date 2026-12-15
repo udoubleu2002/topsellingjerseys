@@ -2,10 +2,10 @@
   "note": "Jersey photos for the throwback legends, from the Lids Impact feeds. Written by npm run products:sync.",
   "products": {
     "michael-jordan": {
-      "title": "Men's Mitchell & Ness Michael Jordan White Chicago Bulls 1997/98 Hardwood Classics Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_pi3902000_ff_3902288-a76630d588b968ac2716_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Michael Jordan Black Chicago Bulls 1997/98 Hardwood Classics Authentic Jersey",
+      "image": "https://feeds.frgimages.com/_pi3633000_ff_3633455-e3f695e928db3549d71d_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3902288&u=https%3A%2F%2Fwww.lids.com%2Fnba-chicago-bulls%2Fjerseys%2Fmichael-jordan-chicago-bulls-mitchell-and-ness-1997%2F98-hardwood-classics-authentic-jersey-white%2Fo-1369%2Bt-58692845%2Bd-28997150%2Bf-4558420%2Bz-9-1904056173&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3633455&u=https%3A%2F%2Fwww.lids.com%2Fnba-chicago-bulls%2Fjerseys%2Fmichael-jordan-chicago-bulls-mitchell-and-ness-1997%2F98-hardwood-classics-authentic-jersey-black%2Fo-4603%2Bt-81812856%2Bd-95886038%2Bf-7611604%2Bz-9-3447998094&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "bo-jackson": {
@@ -23,10 +23,10 @@
       "lastVerified": "2026-12-15"
     },
     "jerry-rice": {
-      "title": "Men's Mitchell & Ness Jerry Rice White San Francisco 49ers Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610374-1b610a77d30301823db0_full.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Jerry Rice White San Francisco 49ers Retired Player Game Jersey",
+      "image": "https://feeds.frgimages.com/_pi4825000_ff_4825924-aa187ebca34a3a9a22ad_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610374&u=https%3A%2F%2Fwww.lids.com%2Fnfl-san-francisco-49ers%2Fjerseys%2Fjerry-rice-san-francisco-49ers-mitchell-and-ness-legacy-replica-jersey-white%2Fo-4627%2Bt-70152696%2Bd-3999719%2Bf-5322203%2Bz-8-969749164&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4825924&u=https%3A%2F%2Fwww.lids.com%2Fnfl-san-francisco-49ers%2Fjerseys%2Fjerry-rice-san-francisco-49ers-nike-retired-player-game-jersey-white%2Fo-3549%2Bt-92483763%2Bd-17114861%2Bf-7219285%2Bz-9-3154335497&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "joe-montana": {
@@ -37,10 +37,10 @@
       "lastVerified": "2026-12-15"
     },
     "barry-sanders": {
-      "title": "Men's Mitchell & Ness Barry Sanders Blue Detroit Lions Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-3610439+u-6d6mbidomurx6xnk8uve+v-nmh3jymyyphd4jgxs8ck.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Barry Sanders Blue Detroit Lions Retired Player Game Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-200422514+u-l0zwy4jbgcnkkjdhctkt+v-aojd6kpaohbmhtalbznd.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610439&u=https%3A%2F%2Fwww.lids.com%2Fnfl-detroit-lions%2Fjerseys%2Fbarry-sanders-detroit-lions-mitchell-and-ness-legacy-replica-jersey-blue%2Fo-4627%2Bt-36049175%2Bd-84887138%2Bf-7840307%2Bz-9-1178160067&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=200422514&u=https%3A%2F%2Fwww.lids.com%2Fnfl-detroit-lions%2Fjerseys%2Fbarry-sanders-detroit-lions-nike-retired-player-game-jersey-blue%2Fo-2416%2Bt-47717975%2Bd-73227150%2Bf-414199231%2Bz-9-2880295101&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "walter-payton": {
@@ -51,10 +51,10 @@
       "lastVerified": "2026-12-15"
     },
     "dan-marino": {
-      "title": "Men's Nike Dan Marino White Miami Dolphins Retired Player Jersey",
-      "image": "https://feeds.frgimages.com/_pi4268000_ff_4268285-bd17529f9c08e50d2f17_full.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Dan Marino Aqua Miami Dolphins Retired Player Jersey",
+      "image": "https://feeds.frgimages.com/_pi4268000_ff_4268266-d780458ba994b0ff55fc_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4268285&u=https%3A%2F%2Fwww.lids.com%2Fnfl-miami-dolphins%2Fjerseys%2Fdan-marino-miami-dolphins-nike-retired-player-jersey-white%2Fo-2461%2Bt-81483605%2Bd-06004894%2Bf-6842585%2Bz-9-546087911&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4268266&u=https%3A%2F%2Fwww.lids.com%2Fnfl-miami-dolphins%2Fjerseys%2Fdan-marino-miami-dolphins-nike-retired-player-jersey-aqua%2Fo-2427%2Bt-58828161%2Bd-40000472%2Bf-6416020%2Bz-9-3908025539&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "emmitt-smith": {
@@ -82,7 +82,7 @@
       "title": "Men's Mitchell & Ness Larry Bird White Boston Celtics Hardwood Classics 1985/86 Swingman Jersey",
       "image": "https://feeds.frgimages.com/_pi2751000_ff_2751338_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751338&u=https%3A%2F%2Fwww.lids.com%2Fnba-boston-celtics%2Ft-shirts%2Flarry-bird-boston-celtics-mitchell-and-ness-hardwood-classics-1985%2F86-swingman-jersey-white%2Fo-3592%2Bt-58928342%2Bd-62774232%2Bf-5600174%2Bz-9-2519559915&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751338&u=https%3A%2F%2Fwww.lids.com%2Fnba-boston-celtics%2Fjerseys%2Flarry-bird-boston-celtics-mitchell-and-ness-hardwood-classics-1985%2F86-swingman-jersey-white%2Fo-1370%2Bt-47692742%2Bd-4088596%2Bf-9113776%2Bz-8-581983511&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "magic-johnson": {
@@ -93,17 +93,17 @@
       "lastVerified": "2026-12-15"
     },
     "ken-griffey-jr": {
-      "title": "Men's Nike Ken Griffey Jr. White Seattle Mariners  Home Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-2001873514+u-au6hmrqrmkcen4ak7fvc+v-g5hucenakb2aydjsvujs.png?_hv=2&w=2000",
+      "title": "Men's Nike Ken Griffey Jr. White Seattle Mariners Home Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-2000005081+u-l193u1y5wbh4cnsoxm5i+v-82wzchqkzgvfkksdks1f.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2001873514&u=https%3A%2F%2Fwww.lids.com%2Fmlb-seattle-mariners%2Fjerseys%2Fken-griffey-jr-seattle-mariners-nike-home-replica-jersey-white%2Fo-5643%2Bt-69128817%2Bd-0600480%2Bf-6619973968%2Bz-8-2806608289&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2000005081&u=https%3A%2F%2Fwww.lids.com%2Fmlb-seattle-mariners%2Fjerseys%2Fken-griffey-jr-seattle-mariners-nike-home-replica-jersey-white%2Fo-2332%2Bt-69564428%2Bd-40004849%2Bf-4365429025%2Bz-9-2806608289&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "derek-jeter": {
-      "title": "Men's Mitchell & Ness Derek Jeter Navy New York Yankees Authentic Batting Practice Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-4653261+u-pfghwvhugfiw4bkieeih+v-luy8zw9m6gv90gzboqj5.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Derek Jeter White New York Yankees Cooperstown Collection Authentic Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-5305969+u-nc97dcfmpney2ss8sd4q+v-5uzxdu6lh7jblkin5fpn.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4653261&u=https%3A%2F%2Fwww.lids.com%2Fmlb-new-york-yankees%2Fjerseys%2Fderek-jeter-new-york-yankees-mitchell-and-ness-authentic-batting-practice-jersey-navy%2Fo-3465%2Bt-70114343%2Bd-7322268%2Bf-0367633%2Bz-8-1578771993&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=5305969&u=https%3A%2F%2Fwww.lids.com%2Fmlb-new-york-yankees%2Fjerseys%2Fderek-jeter-new-york-yankees-mitchell-and-ness-cooperstown-collection-authentic-jersey-white%2Fo-3476%2Bt-25551010%2Bd-28447183%2Bf-8020071%2Bz-9-3665330362&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "wayne-gretzky": {
@@ -121,10 +121,10 @@
       "lastVerified": "2026-12-15"
     },
     "patrick-ewing": {
-      "title": "Men's Mitchell & Ness Patrick Ewing White New York Knicks 1996-97 Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204655892+u-sx2ttrbmelavqhmystcd+v-a23pscxvjju45t4gpkry.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Patrick Ewing White New York Knicks 1985/86 Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_pi4247000_ff_4247090-a96823ce8dccb06fcf54_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204655892&u=https%3A%2F%2Fwww.lids.com%2Fnba-new-york-knicks%2Fjerseys%2Fpatrick-ewing-new-york-knicks-mitchell-and-ness-1996-97-hardwood-classics-swingman-jersey-white-%2Fo-1336%2Bt-69810720%2Bd-17662672%2Bf-330457954%2Bz-9-287299739&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4247090&u=https%3A%2F%2Fwww.lids.com%2Fnba-new-york-knicks%2Fjerseys%2Fpatrick-ewing-new-york-knicks-mitchell-and-ness-1985%2F86-hardwood-classics-swingman-jersey-white%2Fo-4614%2Bt-70708542%2Bd-28335916%2Bf-8314832%2Bz-9-1379630450&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "lawrence-taylor": {
@@ -163,17 +163,24 @@
       "lastVerified": "2026-12-15"
     },
     "ryne-sandberg": {
-      "title": "Men's Mitchell & Ness Ryne Sandberg Royal Chicago Cubs Cooperstown Collection 1997 Mesh Batting Practice Button-Up Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-202644256+u-hxkf3ugvraxiybrn0z9k+v-jh8nmdv0yaggpmf99vuu.jpg?_hv=2&w=2000",
+      "title": "Men's Ryne Sandberg White Chicago Cubs Cooperstown Collection 1987 Authentic Player Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-5287267+u-2nadpx3p9bwkcdhpky8y+v-4eundp9jrzrxs0fbwxq4.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202644256&u=https%3A%2F%2Fwww.lids.com%2Fmlb-chicago-cubs%2Fjerseys%2Fryne-sandberg-chicago-cubs-mitchell-and-ness-cooperstown-collection-1997-mesh-batting-practice-button-up-jersey-royal%2Fo-2398%2Bt-81666499%2Bd-84774894%2Bf-490203020%2Bz-9-1175850668&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=5287267&u=https%3A%2F%2Fwww.lids.com%2Fmlb-chicago-cubs%2Fjerseys%2Fryne-sandberg-chicago-cubs-cooperstown-collection-1987-authentic-player-jersey-white%2Fo-3454%2Bt-03994299%2Bd-95442650%2Bf-8786656%2Bz-9-3468133824&intsrc=APIG_5267",
+      "lastVerified": "2026-12-15"
+    },
+    "troy-aikman": {
+      "title": "Men's Mitchell & Ness Troy Aikman Navy Dallas Cowboys 1995 Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-202634194+u-npseepnzaoh20whci1uf+v-vcn8nxtjpllt3xqjnq1q.jpg?_hv=2&w=2000",
+      "merchantId": "lids",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202634194&u=https%3A%2F%2Fwww.lids.com%2Fnfl-dallas-cowboys%2Fjerseys%2Ftroy-aikman-dallas-cowboys-mitchell-and-ness-1995-legacy-replica-jersey-navy%2Fo-4616%2Bt-70935728%2Bd-3900599%2Bf-371157148%2Bz-8-2441905876&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "dirk-nowitzki": {
-      "title": "Men's Mitchell & Ness Dirk Nowitzki Blue Dallas Mavericks 1998/99 Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_pi2751000_ff_2751347_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Dirk Nowitzki Navy Dallas Mavericks 2011/12 Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_pi4437000_ff_4437740-d44e712852a67b0788c5_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751347&u=https%3A%2F%2Fwww.lids.com%2Fnba-dallas-mavericks%2Fjerseys%2Fdirk-nowitzki-dallas-mavericks-mitchell-and-ness-1998%2F99-hardwood-classics-swingman-jersey-blue%2Fo-1336%2Bt-36703970%2Bd-28448272%2Bf-3088619%2Bz-9-2373348843&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4437740&u=https%3A%2F%2Fwww.lids.com%2Fnba-dallas-mavericks%2Fjerseys%2Fdirk-nowitzki-dallas-mavericks-mitchell-and-ness-2011%2F12-hardwood-classics-swingman-jersey-navy%2Fo-4614%2Bt-03581714%2Bd-39555938%2Bf-8532853%2Bz-9-1601509019&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "reggie-white": {
@@ -205,10 +212,10 @@
       "lastVerified": "2026-12-15"
     },
     "steve-young": {
-      "title": "Men's Nike Steve Young Scarlet San Francisco 49ers Retired Player Alternate Game Jersey",
-      "image": "https://feeds.frgimages.com/_pi4768000_ff_4768467-260a12647bbfa0f767b5_full.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Steve Young Scarlet San Francisco 49ers Retired Player Game Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-4825883+u-mksjjv16i3fw1pd4elzk+v-fpfyt2phuyr3kojmsc0z.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4768467&u=https%3A%2F%2Fwww.lids.com%2Fnfl-san-francisco-49ers%2Fjerseys%2Fsteve-young-san-francisco-49ers-nike-retired-player-alternate-game-jersey-scarlet%2Fo-1338%2Bt-92049318%2Bd-62332694%2Bf-5058373%2Bz-9-746681031&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4825883&u=https%3A%2F%2Fwww.lids.com%2Fnfl-san-francisco-49ers%2Fjerseys%2Fsteve-young-san-francisco-49ers-nike-retired-player-game-jersey-scarlet%2Fo-9150%2Bt-92376041%2Bd-4022824%2Bf-9751225%2Bz-8-2987188543&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "darrell-green": {
@@ -216,70 +223,70 @@
       "image": "https://feeds.frgimages.com/_pi3604000_ff_3604329-9d669aa8e9f7dc5f2bc7_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3604329&u=https%3A%2F%2Fwww.lids.com%2Fnfl-washington-football-team%2Fjerseys%2Fdarrell-green-washington-football-team-mitchell-and-ness-legacy-replica-jersey-white%2Fo-2483%2Bt-0156700354%2Bd-065563%2Bf-3174824%2Bz-8-4257865087&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "art-monk": {
       "title": "Men's Nike Art Monk  White Washington Commanders Alternate 2 Super Bowl Era Game Jersey",
       "image": "https://feeds.frgimages.com/_ss5_p-203536637+u-r3t4lpczk5kho0qipt7u+v-nja0h2chax1ycetbsuyo.png?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203536637&u=https%3A%2F%2Fwww.lids.com%2Fnfl-washington-commanders%2Fjerseys%2Fart-monk-washington-commanders-nike-alternate-2-super-bowl-era-game-jersey-white%2Fo-7972%2Bt-25714992%2Bd-8499482%2Bf-920924574%2Bz-8-534912595&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "joe-theismann": {
       "title": "Men's Mitchell & Ness Joe Theismann White Washington Football Team Legacy Replica Jersey",
       "image": "https://feeds.frgimages.com/_pi4401000_ff_4401480-f64f712c9742589e1fd3_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4401480&u=https%3A%2F%2Fwww.lids.com%2Fnfl-washington-football-team%2Fjerseys%2Fjoe-theismann-washington-football-team-mitchell-and-ness-legacy-replica-jersey-white%2Fo-1394%2Bt-6778589276%2Bd-405554%2Bf-0150125%2Bz-8-1000314460&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "vince-carter": {
       "title": "Mitchell & Ness Vince Carter Toronto Raptors 1998/99 Throwback Authentic Jersey - Purple",
       "image": "https://feeds.frgimages.com/_pi795000_ff_795756_xl.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=795756&u=https%3A%2F%2Fwww.lids.com%2Fnba-toronto-raptors%2Fjerseys%2Fmitchell-and-ness-vince-carter-toronto-raptors-1998%2F99-throwback-authentic-jersey-purple%2Fo-3547%2Bt-14583140%2Bd-17449349%2Bf-036280%2Bz-9-2229747062&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "joe-carter": {
       "title": "Men's Mitchell & Ness Joe Carter Royal Toronto Blue Jays Authentic Batting Practice Jersey",
       "image": "https://feeds.frgimages.com/_ss5_p-1299663+u-l29aj1pm7krkyqgbltta+v-n9frtdififim01htqtxi.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=1299663&u=https%3A%2F%2Fwww.lids.com%2Fmlb-toronto-blue-jays%2Fjerseys%2Fjoe-carter-toronto-blue-jays-mitchell-and-ness-authentic-batting-practice-jersey-royal%2Fo-3421%2Bt-36902346%2Bd-84227116%2Bf-4428801%2Bz-9-1264340123&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "hakeem-olajuwon": {
-      "title": "Men's Mitchell & Ness Hakeem Olajuwon Red Houston Rockets 1993/94 Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_pi2751000_ff_2751356_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Hakeem Olajuwon Navy Houston Rockets 1996/97 Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_pi2751000_ff_2751357_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751356&u=https%3A%2F%2Fwww.lids.com%2Fnba-houston-rockets%2Fjerseys%2Fhakeem-olajuwon-houston-rockets-mitchell-and-ness-1993%2F94-hardwood-classics-swingman-jersey-red%2Fo-3569%2Bt-25368408%2Bd-17330472%2Bf-5374157%2Bz-9-2552417890&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751357&u=https%3A%2F%2Fwww.lids.com%2Fnba-houston-rockets%2Fjerseys%2Fhakeem-olajuwon-houston-rockets-mitchell-and-ness-1996%2F97-hardwood-classics-swingman-jersey-navy%2Fo-3547%2Bt-81472820%2Bd-39221550%2Bf-5135570%2Bz-9-70924193&intsrc=APIG_5267",
+      "lastVerified": "2026-12-15"
     },
     "nolan-ryan": {
       "title": "Men's Nike Nolan Ryan White Houston Astros Throwback Cooperstown Collection Limited Jersey",
       "image": "https://feeds.frgimages.com/_ss5_p-201933683+u-xpvut7ampc66v7gp1ihs+v-syqo7qi3wctgxcipfyc6.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=201933683&u=https%3A%2F%2Fwww.lids.com%2Fmlb-houston-astros%2Fjerseys%2Fnolan-ryan-houston-astros-nike-throwback-cooperstown-collection-limited-jersey-white%2Fo-3409%2Bt-14887596%2Bd-62667172%2Bf-502702240%2Bz-9-3456447641&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "craig-biggio": {
-      "title": "Men's Nike Craig Biggio White Houston Astros Home Retired Player Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-2000805312+u-n7mwmjqi7hdxydutgbve+v-ioeqsbq32gjnsqi9qpj0.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Craig Biggio White Houston Astros Throwback Cooperstown Collection Limited Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-202223976+u-p25swagftxgnjxujg0oc+v-ri0p9pbd4obvj8emicsq.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2000805312&u=https%3A%2F%2Fwww.lids.com%2Fmlb-houston-astros%2Fjerseys%2Fcraig-biggio-houston-astros-nike-home-retired-player-replica-jersey-white%2Fo-3454%2Bt-69003141%2Bd-84229383%2Bf-5560143500%2Bz-9-3642428412&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202223976&u=https%3A%2F%2Fwww.lids.com%2Fmlb-houston-astros%2Fjerseys%2Fcraig-biggio-houston-astros-nike-throwback-cooperstown-collection-limited-jersey-white%2Fo-1287%2Bt-58556485%2Bd-40551594%2Bf-387781327%2Bz-9-3168485526&intsrc=APIG_5267",
+      "lastVerified": "2026-12-15"
     },
     "jeff-bagwell": {
       "title": "Men's Nike Jeff Bagwell White Houston Astros Throwback Cooperstown Collection Limited Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-200256665+u-tjeyfzuuycrxxo6fizd3+v-jyxat8setfviwdxzj9ig.jpg?_hv=2&w=2000",
+      "image": "https://feeds.frgimages.com/_ss5_p-202223981+u-2tpw4zbgneuuc3j2w2ss+v-yac4n0ajjezrhblkz6jg.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=200256665&u=https%3A%2F%2Fwww.lids.com%2Fmlb-houston-astros%2Fjerseys%2Fjeff-bagwell-houston-astros-nike-throwback-cooperstown-collection-limited-jersey-white%2Fo-2332%2Bt-25776418%2Bd-62111572%2Bf-432917276%2Bz-9-2218097647&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202223981&u=https%3A%2F%2Fwww.lids.com%2Fmlb-houston-astros%2Fjerseys%2Fjeff-bagwell-houston-astros-nike-throwback-cooperstown-collection-limited-jersey-white%2Fo-2309%2Bt-69222096%2Bd-62228272%2Bf-408442509%2Bz-9-2218097647&intsrc=APIG_5267",
+      "lastVerified": "2026-12-15"
     },
     "deion-sanders-falcons": {
       "title": "Men's Nike Deion Sanders Red Atlanta Falcons Retired Player Game Jersey",
       "image": "https://feeds.frgimages.com/_ss5_p-203376625+u-ntxgzbabogj8y6afksge+v-h1i4datggizaiukohcsq.png?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203376625&u=https%3A%2F%2Fwww.lids.com%2Fnfl-atlanta-falcons%2Fjerseys%2Fdeion-sanders-atlanta-falcons-nike-retired-player-game-jersey-red%2Fo-2483%2Bt-03157843%2Bd-28881538%2Bf-483440806%2Bz-9-1001299553&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "dominique-wilkins": {
       "title": "Men's Mitchell & Ness Dominique Wilkins Red Atlanta Hawks 1986/87 Hardwood Classics Swingman Jersey",
@@ -324,10 +331,10 @@
       "lastVerified": "2026-12-15"
     },
     "steve-largent": {
-      "title": "Men's Mitchell & Ness Steve Largent Royal Seattle Seahawks Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610465-1f9ddd68f4d64e4c28fc_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Steve Largent White Seattle Seahawks Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610466-df26d88aaa6dbca87300_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610465&u=https%3A%2F%2Fwww.lids.com%2Fnfl-seattle-seahawks%2Fjerseys%2Fsteve-largent-seattle-seahawks-mitchell-and-ness-legacy-replica-jersey-royal%2Fo-2483%2Bt-70598242%2Bd-17779305%2Bf-5485206%2Bz-9-3542692194&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610466&u=https%3A%2F%2Fwww.lids.com%2Fnfl-seattle-seahawks%2Fjerseys%2Fsteve-largent-seattle-seahawks-mitchell-and-ness-legacy-replica-jersey-white%2Fo-1394%2Bt-58486064%2Bd-39116027%2Bf-4564029%2Bz-9-650982995&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "ichiro-suzuki": {
@@ -359,10 +366,10 @@
       "lastVerified": "2026-12-15"
     },
     "randy-moss": {
-      "title": "Men's Nike Randy Moss White Minnesota Vikings Retired Player Game Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-200325343+u-yhr6oivqrotbfhee98ax+v-f2sqtgxsavetayxxg08v.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Randy Moss Purple Minnesota Vikings Game Retired Player Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-3974198+u-fveqi4mi30hzgflbol0p+v-vqpzngrbk7m8kfunjcg1.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=200325343&u=https%3A%2F%2Fwww.lids.com%2Fnfl-minnesota-vikings%2Fjerseys%2Frandy-moss-minnesota-vikings-nike-retired-player-game-jersey-white%2Fo-1372%2Bt-92601495%2Bd-51663749%2Bf-379934806%2Bz-9-2791579663&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3974198&u=https%3A%2F%2Fwww.lids.com%2Fnfl-minnesota-vikings%2Fjerseys%2Frandy-moss-minnesota-vikings-nike-game-retired-player-jersey-purple%2Fo-9150%2Bt-36153662%2Bd-1733264%2Bf-8287701%2Bz-8-1599007090&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "kevin-garnett": {
@@ -394,10 +401,10 @@
       "lastVerified": "2026-12-14"
     },
     "terrell-davis": {
-      "title": "Men's Nike Terrell Davis Orange Denver Broncos Retired Player Alternate Game Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-202048301+u-lu0jce09urersd9vmerp+v-xurktld1zqararwi2gxt.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Terrell Davis Orange Denver Broncos 1995 Authentic Throwback Retired Player Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-203193841+u-lnkniyghxpfhm1pjstfv+v-xwupkg6xdrydjfzhyfa3.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202048301&u=https%3A%2F%2Fwww.lids.com%2Fnfl-denver-broncos%2Fjerseys%2Fterrell-davis-denver-broncos-nike-retired-player-alternate-game-jersey-orange%2Fo-5716%2Bt-81598052%2Bd-1733600%2Bf-387899666%2Bz-8-524447010&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203193841&u=https%3A%2F%2Fwww.lids.com%2Fnfl-denver-broncos%2Fjerseys%2Fterrell-davis-denver-broncos-mitchell-and-ness-1995-authentic-throwback-retired-player-jersey-orange%2Fo-1327%2Bt-03378063%2Bd-51660472%2Bf-323479301%2Bz-9-4140239418&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "dikembe-mutombo": {
@@ -482,7 +489,7 @@
       "image": "https://feeds.frgimages.com/_ss5_p-203656894+u-tavwerblpytubmntucss+v-xxhlwnhr3rkcq5w8qzqe.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203656894&u=https%3A%2F%2Fwww.lids.com%2Fnhl-montreal-canadiens%2Fjerseys%2Fpatrick-roy-montreal-canadiens-mitchell-and-ness-1992-power-play-jersey-white%2Fo-1351%2Bt-92932966%2Bd-84444827%2Bf-352572638%2Bz-9-2555348263&intsrc=APIG_5267",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     "guy-lafleur": {
       "title": "Men's Mitchell & Ness Guy Lafleur White Montreal Canadiens 1971 Power Play Jersey",
@@ -562,10 +569,10 @@
       "lastVerified": "2026-12-15"
     },
     "tony-gwynn": {
-      "title": "Men's Mitchell & Ness Tony Gwynn Gold San Diego Padres Big & Tall Cooperstown Mesh Batting Practice Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-203787586+u-ljblqn9pd33rfs2nif4a+v-xysj5nk8kbdvitr8mkgf.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Tony Gwynn Gold San Diego Padres Authentic Batting Practice Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-200640050+u-5qpmo7ysnxxdewdbjiya+v-sosyingqcsmnt0ugfnvj.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203787586&u=https%3A%2F%2Fwww.lids.com%2Fmlb-san-diego-padres%2Fjerseys%2Ftony-gwynn-san-diego-padres-mitchell-and-ness-big-and-tall-cooperstown-mesh-batting-practice-jersey-gold%2Fo-2343%2Bt-92900082%2Bd-3966597%2Bf-692760138%2Bz-8-2762358047&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=200640050&u=https%3A%2F%2Fwww.lids.com%2Fmlb-san-diego-padres%2Fjerseys%2Ftony-gwynn-san-diego-padres-mitchell-and-ness-authentic-batting-practice-jersey-gold%2Fo-3409%2Bt-69017771%2Bd-17558250%2Bf-506617108%2Bz-9-3958579625&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "junior-seau": {
@@ -660,10 +667,10 @@
       "lastVerified": "2026-12-10"
     },
     "peyton-manning": {
-      "title": "Men's Mitchell & Ness Peyton Manning White Indianapolis Colts Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi3604000_ff_3604304-3ac69faed3e4fa2929bd_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Peyton Manning Royal Indianapolis Colts Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610405-09853e728e597d25ae46_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3604304&u=https%3A%2F%2Fwww.lids.com%2Fnfl-indianapolis-colts%2Fjerseys%2Fpeyton-manning-indianapolis-colts-mitchell-and-ness-legacy-replica-jersey-white%2Fo-2494%2Bt-47600389%2Bd-84004850%2Bf-5540382%2Bz-9-516918643&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610405&u=https%3A%2F%2Fwww.lids.com%2Fnfl-indianapolis-colts%2Fjerseys%2Fpeyton-manning-indianapolis-colts-mitchell-and-ness-legacy-replica-jersey-royal%2Fo-9161%2Bt-47590356%2Bd-8499264%2Bf-9060984%2Bz-8-4121847918&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "eddie-george": {
@@ -744,10 +751,10 @@
       "lastVerified": "2026-12-15"
     },
     "karl-malone": {
-      "title": "Men's Mitchell & Ness Karl Malone Purple Utah Jazz 1996/97 Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_pi2751000_ff_2751387_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Karl Malone White Utah Jazz 1996/97 Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_pi3641000_ff_3641636-0af9e58d8cd9a3f4d120_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2751387&u=https%3A%2F%2Fwww.lids.com%2Fnba-utah-jazz%2Fjerseys%2Fkarl-malone-utah-jazz-mitchell-and-ness-1996%2F97-hardwood-classics-swingman-jersey-purple%2Fo-1314%2Bt-58256452%2Bd-51008272%2Bf-3803932%2Bz-9-3698766722&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3641636&u=https%3A%2F%2Fwww.lids.com%2Fnba-utah-jazz%2Fjerseys%2Fkarl-malone-utah-jazz-mitchell-and-ness-1996%2F97-hardwood-classics-swingman-jersey-white%2Fo-3536%2Bt-25032018%2Bd-73886016%2Bf-6961843%2Bz-9-1730885026&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "john-stockton": {
@@ -919,10 +926,10 @@
       "lastVerified": "2026-12-15"
     },
     "ivan-rodriguez": {
-      "title": "Men's Nike Ivan Rodriguez White Texas Rangers Throwback Cooperstown Collection Limited Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-202096382+u-qhkjeqwsgtl8qs0enygm+v-sd1xt5ezmyihsnoncjpd.jpg?_hv=2&w=2000",
+      "title": "Men's Nike Ivan Rodriguez White Texas Rangers Home Retired Player Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-2000805266+u-yx9qhwh1fnrrkmuxsqlm+v-pm72slbsa3qbxngjy9ng.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202096382&u=https%3A%2F%2Fwww.lids.com%2Fmlb-texas-rangers%2Fjerseys%2Fivan-rodriguez-texas-rangers-nike-throwback-cooperstown-collection-limited-jersey-white%2Fo-3410%2Bt-47784578%2Bd-39441538%2Bf-516733623%2Bz-9-4004656235&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2000805266&u=https%3A%2F%2Fwww.lids.com%2Fmlb-texas-rangers%2Fjerseys%2Fivan-rodriguez-texas-rangers-nike-home-retired-player-replica-jersey-white%2Fo-4521%2Bt-47568945%2Bd-17113783%2Bf-6245646394%2Bz-9-3614270773&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "tony-dorsett": {
@@ -930,7 +937,7 @@
       "image": "https://feeds.frgimages.com/_ss5_p-203671189+u-y8dldjmgdanjwf7lpg3a+v-3shri9a2aln3vtfj2cqe.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203671189&u=https%3A%2F%2Fwww.lids.com%2Fnfl-dallas-cowboys%2Fjerseys%2Ftony-dorsett-dallas-cowboys-mitchell-and-ness-retired-legacy-replica-player-jersey-white%2Fo-3505%2Bt-70263595%2Bd-06995961%2Bf-500800174%2Bz-9-1326700913&intsrc=APIG_5267",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
     },
     "roger-staubach": {
       "title": "Men's Mitchell & Ness Roger Staubach White Dallas Cowboys 1975 Authentic Throwback Retired Player Jersey",
@@ -1045,10 +1052,10 @@
       "lastVerified": "2026-12-15"
     },
     "earl-campbell": {
-      "title": "Men's Mitchell & Ness Earl Campbell Light Blue Houston Oilers Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610433-c91d0f3a7336e28ad206_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Earl Campbell White Houston Oilers 1979 Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-201451144+u-gwojobrue3szuvxs0ldn+v-ilo1w9ryek0qpgdsnnga.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610433&u=https%3A%2F%2Fwww.lids.com%2Fgridiron-classic-teams-houston-oilers%2Fjerseys%2Fearl-campbell-houston-oilers-mitchell-and-ness-legacy-replica-jersey-light-blue%2Fo-1235%2Bt-35979998%2Bd-84445938%2Bf-4949321%2Bz-9-331709419&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=201451144&u=https%3A%2F%2Fwww.lids.com%2Fgridiron-classic-teams-houston-oilers%2Fjerseys%2Fearl-campbell-houston-oilers-mitchell-and-ness-1979-legacy-replica-jersey-white%2Fo-3413%2Bt-02972221%2Bd-73990461%2Bf-511373834%2Bz-9-4243316803&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "andre-johnson": {
@@ -1087,10 +1094,10 @@
       "lastVerified": "2026-12-15"
     },
     "zach-thomas": {
-      "title": "Men's Mitchell & Ness Zach Thomas White Miami Dolphins Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi4401000_ff_4401459-93023d3cb4edbb20c830_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Zach Thomas Aqua Miami Dolphins Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_pi3610000_ff_3610411-4450bd1aee4150597fdf_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4401459&u=https%3A%2F%2Fwww.lids.com%2Fnfl-miami-dolphins%2Fjerseys%2Fzach-thomas-miami-dolphins-mitchell-and-ness-legacy-replica-jersey-white%2Fo-3505%2Bt-92153638%2Bd-06770483%2Bf-7492789%2Bz-9-3485209153&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3610411&u=https%3A%2F%2Fwww.lids.com%2Fnfl-miami-dolphins%2Fjerseys%2Fzach-thomas-miami-dolphins-mitchell-and-ness-legacy-replica-jersey-aqua%2Fo-1349%2Bt-92935872%2Bd-95447150%2Bf-4009980%2Bz-9-1250730731&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "mark-duper": {
@@ -1178,10 +1185,10 @@
       "lastVerified": "2026-12-15"
     },
     "carmelo-anthony": {
-      "title": "Men's Mitchell & Ness Carmelo Anthony White Denver Nuggets Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_pi4380000_ff_4380708-ca2996ad99e65e232a03_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Carmelo Anthony Navy Denver Nuggets Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_pi5058000_ff_5058049-7d6c0c0f2aaf3b460e12_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4380708&u=https%3A%2F%2Fwww.lids.com%2Fnba-denver-nuggets%2Fjerseys%2Fcarmelo-anthony-denver-nuggets-mitchell-and-ness-hardwood-classics-swingman-jersey-white%2Fo-2447%2Bt-36587337%2Bd-84118283%2Bf-6715436%2Bz-9-1723135489&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=5058049&u=https%3A%2F%2Fwww.lids.com%2Fnba-denver-nuggets%2Fjerseys%2Fcarmelo-anthony-denver-nuggets-mitchell-and-ness-hardwood-classics-swingman-jersey-navy%2Fo-2447%2Bt-36694037%2Bd-39882649%2Bf-7484472%2Bz-9-2238369340&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "todd-helton": {
@@ -1248,17 +1255,17 @@
       "lastVerified": "2026-12-11"
     },
     "hines-ward": {
-      "title": "Men's Mitchell & Ness Hines Ward Black Pittsburgh Steelers Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi5041000_ff_5041185-e7d482a3a7c768961f77_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Hines Ward White Pittsburgh Steelers 2005 Authentic Throwback Retired Player Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-203193844+u-pp7x9bdrcrtrsnbyscdo+v-zjpurhjdkxcxhpukziah.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=5041185&u=https%3A%2F%2Fwww.lids.com%2Fnfl-pittsburgh-steelers%2Fjerseys%2Fhines-ward-pittsburgh-steelers-mitchell-and-ness-legacy-replica-jersey-black%2Fo-1327%2Bt-69044805%2Bd-95441549%2Bf-6201584%2Bz-9-1115777201&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203193844&u=https%3A%2F%2Fwww.lids.com%2Fnfl-pittsburgh-steelers%2Fjerseys%2Fhines-ward-pittsburgh-steelers-mitchell-and-ness-2005-authentic-throwback-retired-player-jersey-white%2Fo-3538%2Bt-47045994%2Bd-95886094%2Bf-537142720%2Bz-9-3440158085&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "troy-polamalu": {
       "title": "Men's Mitchell & Ness Troy Polamalu Black Pittsburgh Steelers Legacy Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi5041000_ff_5041184-fb9389b46f1af868a81f_full.jpg?_hv=2&w=2000",
+      "image": "https://feeds.frgimages.com/_pi3604000_ff_3604330-5656aeb95e24c6779e8f_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=5041184&u=https%3A%2F%2Fwww.lids.com%2Fnfl-pittsburgh-steelers%2Fjerseys%2Ftroy-polamalu-pittsburgh-steelers-mitchell-and-ness-legacy-replica-jersey-black%2Fo-1350%2Bt-92373772%2Bd-73335905%2Bf-6534451%2Bz-9-532367885&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3604330&u=https%3A%2F%2Fwww.lids.com%2Fnfl-pittsburgh-steelers%2Fjerseys%2Ftroy-polamalu-pittsburgh-steelers-mitchell-and-ness-legacy-replica-jersey-black%2Fo-2427%2Bt-25607127%2Bd-62113783%2Bf-5820056%2Bz-9-532367885&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "marcus-allen-chiefs": {
@@ -1395,10 +1402,10 @@
       "lastVerified": "2026-12-15"
     },
     "charles-woodson-packers": {
-      "title": "Men's Mitchell & Ness Charles Woodson Green Green Bay Packers Big & Tall 2010 Retired Player Replica Jersey",
-      "image": "https://feeds.frgimages.com/_pi4025000_ff_4025313-d748782a44bdf51565c2_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Charles Woodson Green Green Bay Packers 2010 Authentic Throwback Retired Player Jersey",
+      "image": "https://feeds.frgimages.com/_pi3614000_ff_3614371-3eeaf194c8cd19ec073c_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4025313&u=https%3A%2F%2Fwww.lids.com%2Fnfl-green-bay-packers%2Fjerseys%2Fcharles-woodson-green-bay-packers-mitchell-and-ness-big-and-tall-2010-retired-player-replica-jersey-green%2Fo-2416%2Bt-47719121%2Bd-62445950%2Bf-6162239%2Bz-9-1303235125&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3614371&u=https%3A%2F%2Fwww.lids.com%2Fnfl-green-bay-packers%2Fjerseys%2Fcharles-woodson-green-bay-packers-2010-mitchell-and-ness-authentic-throwback-retired-player-jersey-green%2Fo-6894%2Bt-81930265%2Bd-8411591%2Bf-2404952%2Bz-8-1179370067&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "johnny-bench": {
@@ -1423,10 +1430,10 @@
       "lastVerified": "2026-12-15"
     },
     "dwight-freeney": {
-      "title": "Men's Nike Dwight Freeney  Royal Indianapolis Colts Team Retired Player Game Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-202318460+u-h3lrtf0bz0cfekda6b58+v-seostgar3sgylbwky2ju.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Dwight Freeney White Indianapolis Colts 2006 Legacy Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-201452194+u-v8k84porgwuaayy85qhi+v-0r1wdhiecn5honk21bx4.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202318460&u=https%3A%2F%2Fwww.lids.com%2Fnfl-indianapolis-colts%2Fjerseys%2Fdwight-freeney-indianapolis-colts-nike-team-retired-player-game-jersey-royal%2Fo-5716%2Bt-69710345%2Bd-069996%2Bf-872717976%2Bz-7-3468405024&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=201452194&u=https%3A%2F%2Fwww.lids.com%2Fnfl-indianapolis-colts%2Fjerseys%2Fdwight-freeney-indianapolis-colts-mitchell-and-ness-2006-legacy-replica-jersey-white%2Fo-2461%2Bt-14719201%2Bd-28995950%2Bf-462142389%2Bz-9-1008119926&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "reggie-wayne": {
@@ -1581,7 +1588,7 @@
       "image": "https://feeds.frgimages.com/_ss5_p-202030954+u-ottmlsngwbfdnhqbsrar+v-uxprsdqzkqtzgv0kdwmk.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202030954&u=https%3A%2F%2Fwww.lids.com%2Fnfl-new-york-jets%2Fjerseys%2Fcurtis-martin-new-york-jets-nike-retired-player-alternate-game-jersey-white%2Fo-1338%2Bt-14048299%2Bd-39445916%2Bf-333019299%2Bz-9-2064306260&intsrc=APIG_5267",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-15"
     },
     "cam-newton": {
       "title": "Men's Nike Cam Newton  Black Carolina Panthers Team Retired Game Jersey",
@@ -1619,10 +1626,10 @@
       "lastVerified": "2026-12-15"
     },
     "kevin-garnett-celtics": {
-      "title": "Men's Mitchell & Ness Kevin Garnett Kelly Green Boston Celtics 2007-08 Hardwood Classics Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-203569891+u-akvkfvxljrifdu2cdbjl+v-lhhfdkwgcygpek8uvava.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Kevin Garnett Kelly Green Boston Celtics 2007/08 Hardwood Classics Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-4211279+u-3sqrfi9sddzme5mcn65e+v-job5rwvtdun46o9cf9gh.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203569891&u=https%3A%2F%2Fwww.lids.com%2Fnba-boston-celtics%2Fjerseys%2Fkevin-garnett-boston-celtics-mitchell-and-ness-2007-08-hardwood-classics-authentic-jersey-kelly-green%2Fo-3525%2Bt-81146108%2Bd-62885949%2Bf-521629476%2Bz-9-2839512980&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=4211279&u=https%3A%2F%2Fwww.lids.com%2Fnba-boston-celtics%2Fjerseys%2Fkevin-garnett-boston-celtics-mitchell-and-ness-2007%2F08-hardwood-classics-swingman-jersey-kelly-green%2Fo-2447%2Bt-69367275%2Bd-62447150%2Bf-6674945%2Bz-9-844165071&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "manu-ginobili-spurs": {
@@ -1640,10 +1647,10 @@
       "lastVerified": "2026-12-15"
     },
     "baron-davis": {
-      "title": "Men's Mitchell & Ness Baron Davis Navy Golden State Warriors 2006/07 Hardwood Classics Swingman Jersey",
-      "image": "https://feeds.frgimages.com/_pi3628000_ff_3628057-44c3a0b44c6b4ec49bcb_full.jpg?_hv=2&w=2000",
+      "title": "Men's Mitchell & Ness Baron Davis Royal Golden State Warriors Hardwood Classics 2004/05 Swingman Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-202689578+u-efy8wpoqvthide4wwbst+v-47jdjvty61vtz5pwsy4h.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3628057&u=https%3A%2F%2Fwww.lids.com%2Fnba-golden-state-warriors%2Fjerseys%2Fbaron-davis-golden-state-warriors-mitchell-and-ness-2006%2F07-hardwood-classics-swingman-jersey-navy%2Fo-1358%2Bt-81258429%2Bd-84991538%2Bf-4100875%2Bz-9-2351063797&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202689578&u=https%3A%2F%2Fwww.lids.com%2Fnba-golden-state-warriors%2Fjerseys%2Fbaron-davis-golden-state-warriors-mitchell-and-ness-hardwood-classics-2004%2F05-swingman-jersey-royal%2Fo-7903%2Bt-25471785%2Bd-2899372%2Bf-226761405%2Bz-8-750062735&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "jerry-west": {
@@ -1682,10 +1689,10 @@
       "lastVerified": "2026-12-15"
     },
     "willie-stargell": {
-      "title": "Men's Mitchell & Ness Willie Stargell White Pittsburgh Pirates Cooperstown Collection 1979 Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-201214180+u-p3qtimr15tgkptgty8er+v-bdkaojuuryl5lv32cqbp.jpg?_hv=2&w=2000",
+      "title": "Willie Stargell Pittsburgh Pirates Mitchell & Ness Cooperstown Collection Authentic Jersey - Gold",
+      "image": "https://feeds.frgimages.com/_pi3292000_ff_3292165-9f7953211950f3d71474_full.jpg?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=201214180&u=https%3A%2F%2Fwww.lids.com%2Fmlb-pittsburgh-pirates%2Fjerseys%2Fwillie-stargell-pittsburgh-pirates-mitchell-and-ness-cooperstown-collection-1979-authentic-jersey-white%2Fo-1254%2Bt-03676680%2Bd-2844486%2Bf-707896521%2Bz-8-3234025094&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=3292165&u=https%3A%2F%2Fwww.lids.com%2Fmlb-pittsburgh-pirates%2Fjerseys%2Fwillie-stargell-pittsburgh-pirates-mitchell-and-ness-cooperstown-collection-authentic-jersey-gold%2Fo-4509%2Bt-36450091%2Bd-28661538%2Bf-7226157%2Bz-9-3012261076&intsrc=APIG_5267",
       "lastVerified": "2026-12-15"
     },
     "dale-murphy": {
