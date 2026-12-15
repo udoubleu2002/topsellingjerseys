@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import type { Player, Product, Ranking, Team } from "./schema";
-import { getAnyTeam, getCurrentRanking, getLeagues, getPlayer, getPlayers, getProducts, getTeam } from "./data";
+import { getAnyTeam, getCurrentRanking, getLeagues, getPlayer, getPlayers, getProducts, getRankings, getTeam } from "./data";
 import { getStories, storyJersey, storyPath, storyPlayer } from "./stories";
 import { articlePath, getArticles } from "./articles";
 
@@ -145,6 +145,43 @@ export function cityPicks(c: City, exclude: Set<string>, max = 12, league?: stri
     for (const list of byTeam) if (list[i] && out.length < max) out.push(list[i]);
   }
   return out;
+}
+
+export type TeamJersey = { player: Player; teamId: string; league: string; product?: Product; rank?: number };
+
+/**
+ * A team's four (or `max`) most sold player jerseys, best seller first. Most sold means: the player's rank on the league's
+ * latest sales list, then the best rank they reached on an earlier list of that league, then players with the most
+ * jersey styles in the Lids feed. A player counts for a team the same way as in cityRanked (current team, or the team the
+ * report credited when they have none). Players with a jersey photo come before ones without, among the unranked.
+ */
+export function teamTopJerseys(teamId: string, max = 4): TeamJersey[] {
+  const team = getAnyTeam(teamId);
+  if (!team) return [];
+  const reports = getRankings(team.league).filter((r) => r.status === "published");
+  const current = getCurrentRanking(team.league);
+  const now = new Map<string, number>();
+  const best = new Map<string, number>();
+  const credited = new Set<string>();
+  for (const r of reports) {
+    for (const e of r.entries) {
+      const p = getPlayer(e.playerId);
+      if (!p) continue;
+      const tid = p.teamId ?? e.teamIdAtReport ?? p.lastTeamId;
+      if (tid !== teamId) continue;
+      credited.add(p.id);
+      if (r === current) now.set(p.id, e.rank);
+      best.set(p.id, Math.min(best.get(p.id) ?? Infinity, e.rank));
+    }
+  }
+  // Free agents whose last team this was come last: their jerseys in these colors are still sold.
+  const pool = getPlayers().filter((p) => p.teamId === teamId || credited.has(p.id) || (!p.teamId && p.lastTeamId === teamId));
+  const styles = (id: string) => getProducts(id).filter((x) => x.productType === "jersey").length;
+  return pool
+    .map((p) => ({ p, fa: p.teamId ? 0 : 1, product: jerseyOf(p.id), now: now.get(p.id) ?? Infinity, best: best.get(p.id) ?? Infinity, styles: styles(p.id) }))
+    .sort((a, b) => a.now - b.now || a.best - b.best || a.fa - b.fa || Number(!!b.product?.image) - Number(!!a.product?.image) || b.styles - a.styles || a.p.name.localeCompare(b.p.name))
+    .slice(0, max)
+    .map((x) => ({ player: x.p, teamId, league: team.league, product: x.product, rank: Number.isFinite(x.now) ? x.now : undefined }));
 }
 
 /** Players on a team, best-known first (players with a Lids jersey photo, then by name). */

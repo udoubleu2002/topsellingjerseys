@@ -7,11 +7,11 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SideRail } from "@/components/SideRail";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { JsonLd } from "@/components/JsonLd";
-import { CityList, CityPicks, CityPodium, CityStories, PlayerBanner } from "@/components/CityBits";
+import { CityList, CityPicks, CityPodium, CityStories, TeamJerseys } from "@/components/CityBits";
 import { CityArt, CityCard } from "@/components/CityCards";
 import { getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
-import { getCities, getCity, cityLeagues, cityPath, cityPicks, cityRanked, cityStories, cityTeams, cityFeatured, cityIntro, nearbyCities, teamNickname } from "@/lib/cities";
+import { getCities, getCity, cityLeagues, cityPath, cityPicks, cityRanked, cityStories, cityTeams, cityFeatured, cityIntro, nearbyCities, teamNickname, teamTopJerseys } from "@/lib/cities";
 import { teamOffer, outPath, getCityLegends } from "@/lib/affiliate";
 import { LegendCard } from "@/components/ShopBits";
 import { leagueList } from "@/lib/bestSelling";
@@ -54,7 +54,6 @@ export default async function CityPage({ params }: Props) {
   const ranked = cityRanked(city);
   const overall = ranked.slice(0, OVERALL);
   const lead = cityFeatured(city);
-  const rankedIds = new Set(ranked.map((r) => r.player.id));
   const others = getCities().filter((c) => c.slug !== city.slug);
 
   const ld = {
@@ -115,11 +114,7 @@ export default async function CityPage({ params }: Props) {
             </section>
 
             {leagues.map((l, i) => {
-              const rows = ranked.filter((r) => r.ranking.league === l.id);
               const lTeams = teams.filter((t) => t.league === l.id);
-              const teamStore = lTeams.map((t) => teamOffer(t)).find((o) => o)?.merchantName;
-              const more = cityPicks(city, rankedIds, rows.length ? 4 : 5, l.id);
-              const star = rows[0] ?? more[0];
               const rk = getCurrentRanking(l.id);
               return (
                 <div key={l.id}>
@@ -134,27 +129,19 @@ export default async function CityPage({ params }: Props) {
                         From <a href={rk.sourceUrl} target="_blank" rel="noopener">{rk.title}</a> ({rk.publisher}) · {rk.periodLabel} · published {fmtShortDate(rk.publishedDate)}
                       </p>
                     )}
-                    {star && <PlayerBanner row={star} league={l} cityName={city.name} page={page} />}
-                    {rows.length > 1 ? (
-                      <CityList rows={rows.slice(1)} page={page} at={`city_${l.id}`} start={2} />
-                    ) : rows.length === 1 ? null : (
-                      <p className="city-sub">No {city.name} players are on the latest {l.name} sales list.</p>
-                    )}
-                    {(rows.length ? more : more.filter((m) => m !== star)).length > 0 && (
-                      <CityPicks picks={(rows.length ? more : more.filter((m) => m !== star)).slice(0, 4)} page={page} at={`city_picks_${l.id}`} />
-                    )}
-                    <p className="city-teams">
-                      Shop all{teamStore ? ` at ${teamStore}` : ""}:{" "}
-                      {lTeams.map((t, j) => {
-                        const o = teamOffer(t);
-                        return o ? (
-                          <span key={t.id}>
-                            {j > 0 && " · "}
-                            <a href={`${outPath(o.id)}?at=city_team_${l.id}`} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-offer={o.id} data-offer-kind={o.kind} data-merchant={o.merchantId} data-league={l.id} data-placement={`city_team_${l.id}`} data-page={page}>{t.name}</a>
-                          </span>
-                        ) : null;
-                      })}
-                    </p>
+                    {lTeams.map((t) => {
+                      const top = teamTopJerseys(t.id, 4);
+                      const o = teamOffer(t);
+                      return top.length > 0 ? (
+                        <div key={t.id} className="cteam">
+                          <div className="cteam-head">
+                            <h3>{t.name}</h3>
+                            {o && <a href={`${outPath(o.id)}?at=city_team_${l.id}`} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-offer={o.id} data-offer-kind={o.kind} data-merchant={o.merchantId} data-league={l.id} data-placement={`city_team_head_${l.id}`} data-page={page}>All {t.name} jerseys →</a>}
+                          </div>
+                          <TeamJerseys items={top} page={page} at={`city_team_top_${l.id}`} />
+                        </div>
+                      ) : null;
+                    })}
                   </section>
                 </div>
               );
