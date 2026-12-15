@@ -6,6 +6,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ShopButton } from "@/components/ShopButton";
 import { TrustNote } from "@/components/TrustNote";
+import { AmazonButton } from "@/components/AmazonButton";
+import { AMAZON_DISCLOSURE, amazonEnabled } from "@/lib/amazon";
 import { JsonLd } from "@/components/JsonLd";
 import { getAnyTeam, getCurrentRanking, getLeague, getPlayer } from "@/lib/data";
 import { articleOffer } from "@/lib/affiliate";
@@ -100,14 +102,16 @@ export default async function ArticlePage({ params }: Props) {
               {offer ? (
                 <>
                   <ShopButton offer={offer} ctx={{ league: league.id, playerId: a.slug, placement: "article_shop", page }}>{a.shopLabel.replace(/\bat Lids\b/, `at ${offer.merchantName}`)}</ShopButton>
+                  <AmazonButton query={`${a.player} jersey`} label={`Compare ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {a.player} jerseys, with every style, size and price they carry.</p>
                 </>
               ) : (
-                <p className="shop-note">No retailer link is available yet.</p>
+                <AmazonButton query={`${a.player} jersey`} label={`Compare ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
               )}
               <p className="disclosure">
                 This page contains affiliate links. We may earn a commission if you make a purchase through our links, at no additional cost to you.{" "}
+                {amazonEnabled() && <>{AMAZON_DISCLOSURE}{" "}</>}
                 <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.
               </p>
             </aside>

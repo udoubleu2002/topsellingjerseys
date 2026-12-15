@@ -9,6 +9,7 @@ import { jerseyImg } from "@/lib/img";
 import { fmtDate } from "@/lib/format";
 import { hasVintage } from "@/components/VintageSection";
 import { getLegends } from "@/lib/affiliate";
+import { AmazonBox } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Most Popular Soccer, College and World Baseball Classic Jerseys",
@@ -57,6 +58,7 @@ export default function PopularJerseysPage() {
             )}
           </ul>
         </section>
+        <AmazonBox queries={getLivePopularLists().map((l) => ({ query: `${l.name} jerseys`, text: `${l.name} jerseys` }))} page={"popular"} placement="popular_amazon" />
       </main>
     </>
   );

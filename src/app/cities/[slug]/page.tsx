@@ -9,8 +9,7 @@ import { AffiliateNote } from "@/components/RankingHeader";
 import { JsonLd } from "@/components/JsonLd";
 import { CityList, CityPicks, CityPodium, CityStories, PlayerBanner } from "@/components/CityBits";
 import { CityArt, CityCard } from "@/components/CityCards";
-import { getCurrentRanking, loadStore } from "@/lib/data";
-import { AmazonButton } from "@/components/AmazonButton";
+import { getCurrentRanking } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
 import { getCities, getCity, cityLeagues, cityPath, cityPicks, cityRanked, cityStories, cityTeams, cityFeatured, cityIntro, nearbyCities, teamNickname } from "@/lib/cities";
 import { teamOffer, outPath, getCityLegends } from "@/lib/affiliate";
@@ -20,6 +19,7 @@ import { abs } from "@/lib/config";
 import { jerseyImg } from "@/lib/img";
 import { lostStadiums } from "@/lib/stadiumLinks";
 import "../../cities.css";
+import { AmazonBox } from "@/components/AmazonBox";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -48,7 +48,6 @@ export default async function CityPage({ params }: Props) {
   const city = getCity((await params).slug);
   if (!city) notFound();
   const page = `city_${city.slug}`;
-  const listedTeams = new Set(loadStore().products.filter((x) => !x.flagged).map((x) => x.teamId));
   const lost = lostStadiums(city.slug);
   const teams = cityTeams(city);
   const leagues = cityLeagues(city);
@@ -156,21 +155,6 @@ export default async function CityPage({ params }: Props) {
                         ) : null;
                       })}
                     </p>
-                    {(() => {
-                      // Teams with no jersey listings from our shops get an Amazon search, so every team has a jersey link.
-                      const bare = lTeams.filter((t) => !listedTeams.has(t.id));
-                      return bare.length > 0 ? (
-                        <p className="city-teams city-amz">
-                          {bare.map((t, j) => (
-                            <span key={t.id}>
-                              {j > 0 && " · "}
-                              {t.name} jerseys{" "}
-                              <AmazonButton compact query={`${t.name} jersey`} label={`Compare ${t.name} jerseys on Amazon`} ctx={{ league: l.id, playerId: "", placement: `city_team_amazon_${l.id}`, page }} />
-                            </span>
-                          ))}
-                        </p>
-                      ) : null;
-                    })()}
                   </section>
                 </div>
               );
@@ -190,6 +174,8 @@ export default async function CityPage({ params }: Props) {
                 </section>
               ) : null;
             })()}
+
+            <AmazonBox look="side" title={`${city.name} team jerseys on Amazon`} queries={teams.map((t) => ({ query: `${t.name} jerseys`, text: `${t.name} jerseys` }))} page={page} placement="city_teams_amazon" />
 
             {lost && <p className="city-lost">Before today&apos;s teams, {city.name} had ballparks and arenas that are gone now. <a href={lost.url}>LostStadiums</a> tells their stories.</p>}
 

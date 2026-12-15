@@ -17,6 +17,7 @@ import { ShowUntil } from "./ShowUntil";
 import { SportJersey } from "./SportJersey";
 import { PopularJerseys } from "./PopularJerseys";
 import { RailFit } from "./RailFit";
+import { AmazonBox, leagueAmazonQueries } from "./AmazonBox";
 
 /** Labeled placeholder for a display ad. Sizes follow standard IAB units so a real ad tag can drop in later. */
 export function AdSlot({ size, id, className = "" }: { size: "300x250" | "300x600" | "320x100"; id: string; className?: string }) {
@@ -146,6 +147,8 @@ export function SideRail({ active, lead, hideStories = false, hideNews = false, 
       )}
 
       {!minimal && shop && <RailShop {...shop} />}
+
+      {!minimal && <AmazonBox look="rail" queries={leagueAmazonQueries(active)} league={active ?? ""} placement="rail_amazon" page={active ? `league_${active}` : "home"} />}
 
       {!minimal && <PopularJerseys league={active} page={active ? `league_${active}` : "home"} />}
 

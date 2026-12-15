@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getGuides, guidePath } from "@/lib/guides";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Jersey Guides: Buying, Sizing, Care and Display",
@@ -33,6 +34,7 @@ export default function GuidesIndex() {
             ))}
           </ul>
         </section>
+        <AmazonBox queries={leagueQueries()} page={"guides"} placement="guides_amazon" />
       </main>
     </>
   );

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { InfoPage } from "@/components/InfoPage";
+import { AmazonBox } from "@/components/AmazonBox";
 import { JsonLd } from "@/components/JsonLd";
 import { HaveJersey } from "@/components/HaveJersey";
 import { bestSellingByLeague, leagueList } from "@/lib/bestSelling";
@@ -79,6 +80,7 @@ export default function BestSellingJerseys() {
           </ol>
           <p className="shop-note">{ranking.scope} {ranking.methodology}{ranking.limitations.length > 0 ? ` ${ranking.limitations.join(" ")}` : ""}</p>
           <p><Link className="bs-more" href={`/${league.slug}/`}>See all {total} top selling {league.name} jerseys →</Link></p>
+          <AmazonBox look="side" title={`${league.name} jerseys on Amazon`} queries={[...entries.slice(0, 3).map((e) => ({ query: `${e.player.name} jersey`, text: `${e.player.name} jersey` })), { query: `${league.name} jerseys`, text: `All ${league.name} jerseys` }]} league={league.id} page="best_selling" placement="best_selling_amazon" />
         </section>
       ))}
       <h2>Questions</h2>

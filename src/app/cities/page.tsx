@@ -9,6 +9,7 @@ import { getCities, featuredCities, cityLeagues, cityPath } from "@/lib/cities";
 import { CityJump } from "@/components/CityJump";
 import { getLeagues } from "@/lib/data";
 import "../cities.css";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Top Selling Jerseys by City",
@@ -70,6 +71,7 @@ export default function CitiesPage() {
             </nav>
           </div>
         </section>
+        <AmazonBox queries={leagueQueries()} page={"cities"} placement="cities_amazon" />
       </main>
     </>
   );

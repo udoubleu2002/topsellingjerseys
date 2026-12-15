@@ -7,9 +7,27 @@ import { outPath, partnerLink, partnerOffer } from "@/lib/affiliate";
 import { abs } from "@/lib/config";
 import { fmtDate } from "@/lib/format";
 import { organizationRef } from "@/lib/organization";
+import { AMAZON_DISCLOSURE, amazonEnabled } from "@/lib/amazon";
+import { AmazonButton } from "./AmazonButton";
 
 function Spans({ spans }: { spans: Span[] }) {
   return <>{spans.map((s, i) => (s.href ? <Link key={i} href={s.href}>{s.text}</Link> : s.bold ? <strong key={i}>{s.text}</strong> : <span key={i}>{s.text}</span>))}</>;
+}
+
+/**
+ * What to search on Amazon for a guide: the player for a college page, the keyword when it names a product
+ * ("Knicks jersey"), and for a question ("do NFL jerseys run big") the league or sport it is about.
+ */
+export function guideAmazonQuery(keyword: string, entryName?: string): string {
+  if (entryName) return `${entryName} jersey`;
+  if (!/^(do|does|how|what|why|where|when|is|are|can|should)\b/i.test(keyword)) return keyword;
+  const league = keyword.match(/\b(NFL|NBA|WNBA|MLB|NHL|MLS)\b/i)?.[1];
+  if (league) return `${league.toUpperCase()} jerseys`;
+  if (/hockey/i.test(keyword)) return "NHL jerseys";
+  if (/basketball/i.test(keyword)) return "NBA jerseys";
+  if (/baseball/i.test(keyword)) return "MLB jerseys";
+  if (/soccer/i.test(keyword)) return "soccer jerseys";
+  return "NFL jerseys";
 }
 
 /** One page from data/guides.json: a how-to guide or a college player jersey page. */
@@ -19,6 +37,7 @@ export function GuideView({ g }: { g: Guide }) {
   const entry = list?.entries.find((e) => e.id === g.entryId);
   const offer = list && entry ? popularOffer(list, entry) : null;
   const shops = (g.shopLinks ?? []).map((id) => { const l = partnerLink(id); return l ? partnerOffer(l) : null; }).filter((o) => !!o);
+  const amzQuery = guideAmazonQuery(g.primaryKeyword, entry?.name);
   const more = getGuides(g.section).filter((x) => x.slug !== g.slug);
   const crumbs = g.section === "college" && list
     ? [{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }, { name: `${list.name} Jerseys`, href: popularListPath(list) }, { name: entry?.name ?? g.headline, href: guidePath(g) }]
@@ -95,6 +114,12 @@ export function GuideView({ g }: { g: Guide }) {
                   <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
                   <li><Link href="/popular-jerseys/college-jerseys/">Most popular college jerseys</Link></li>
                 </ul>
+              </>
+            )}
+            {amazonEnabled() && (
+              <>
+                <AmazonButton query={amzQuery} label={`Compare ${amzQuery} on Amazon`} ctx={{ league: "", playerId: entry?.id ?? "", placement: g.section === "college" ? "college_amazon" : "guide_amazon", page: `${g.section === "college" ? "college" : "guide"}_${g.slug}` }} />
+                <p className="disclosure">{AMAZON_DISCLOSURE}</p>
               </>
             )}
           </aside>
