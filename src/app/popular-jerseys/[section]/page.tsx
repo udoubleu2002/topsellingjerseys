@@ -32,6 +32,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
+/** "Lamine Yamal" -> "LY": the tile shown when a player has no jersey photo in the feed. */
+const initials = (name: string) => name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+
 /** The note shown on every list: how the order is set. */
 function OrderNote({ checkedDate, fromReports }: { checkedDate: string; fromReports: boolean }) {
   return (
@@ -67,18 +70,24 @@ export default async function PopularListPage({ params }: Props) {
             <OrderNote checkedDate={list.checkedDate!} fromReports={list.sources.length > 0} />
           </div>
         </header>
-        <section className="wrap section" aria-labelledby="cl-h">
+        <section className="wrap section" aria-labelledby="cl-h" style={{ "--lg": list.accent } as React.CSSProperties}>
           <div className="sec-head"><h2 id="cl-h" className="sec-h">{list.name} player jerseys</h2></div>
-          <ul className="pl-list">
+          <ul className="pl-grid">
             {list.entries.map((e, i) => {
               const offer = popularOffer(list, e);
               const photo = getPopularProduct(list.id, e.id);
+              const g = list.id === "college" ? collegePageFor(e.id) : undefined;
               return (
-                <li key={e.id} className={photo ? "pl-row has-photo" : "pl-row"}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {photo && <img className="pl-photo" {...jerseyImg(photo.image, 72)} alt={photo.title} width={72} height={72} loading={i < 4 ? "eager" : "lazy"} fetchPriority={i < 2 ? "high" : undefined} decoding="async" />}
-                  <span className="pl-name">{(() => { const g = list.id === "college" ? collegePageFor(e.id) : undefined; return g ? <Link href={guidePath(g)}>{e.name}</Link> : e.name; })()}</span>
-                  <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
+                <li key={e.id} className="pl-card">
+                  <div className="pl-card-art">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    {photo ? <img {...jerseyImg(photo.image, 240)} alt={photo.title} width={240} height={240} loading={i < 4 ? "eager" : "lazy"} fetchPriority={i < 2 ? "high" : undefined} decoding="async" />
+                      : <span className="pl-card-tile" aria-hidden="true">{initials(e.name)}</span>}
+                  </div>
+                  <div className="pl-card-body">
+                    <span className="pl-name">{g ? <Link href={guidePath(g)}>{e.name}</Link> : e.name}</span>
+                    <span className="pl-group"><span className="sr-only">{list.groupLabel}: </span>{e.group}</span>
+                  </div>
                   <span className="pl-buy">
                     {offer && (
                       <a className="pl-shop" href={`${outPath(offer.id)}?at=${entryTag(e)}`} rel="sponsored nofollow noopener" target="_blank">
