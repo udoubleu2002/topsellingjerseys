@@ -40,8 +40,8 @@ export function getPopularLists(): PopularList[] {
 }
 let live: PopularList[] | undefined;
 /**
- * Lists that have had at least one weekly check, showing only players with a jersey in the feed (a matched
- * product in data/popular-products.json). Before the first product sync there is no file, and every entry shows.
+ * Lists that have had at least one weekly check, showing the players with a jersey in the feed (a matched
+ * product in data/popular-products.json), topped up to MIN_SHOWN players. Before the first product sync there is no file, and every entry shows.
  * A list left with no entries is hidden. The full lists (getPopularLists) still drive the sync and old Shop links.
  */
 export function getLivePopularLists(): PopularList[] {
@@ -49,8 +49,18 @@ export function getLivePopularLists(): PopularList[] {
   const synced = fs.existsSync(path.join(process.cwd(), "data", "popular-products.json"));
   return (live = getPopularLists()
     .filter((l) => !!l.checkedDate)
-    .map((l) => (synced ? { ...l, entries: l.entries.filter((e) => !!getPopularProduct(l.id, e.id)) } : l))
+    .map((l) => (synced ? { ...l, entries: withMinimum(l) } : l))
     .filter((l) => l.entries.length > 0));
+}
+/** Every list page shows at least this many players (or the whole list when it is shorter). */
+export const MIN_SHOWN = 15;
+/**
+ * Players with a jersey photo in the feed, in list order, topped up to MIN_SHOWN with the next players in the list
+ * order (shown with a number tile instead of a photo; their shop link is still a search at the retailer).
+ */
+function withMinimum(l: PopularList): PopularEntry[] {
+  let extra = Math.max(0, MIN_SHOWN - l.entries.filter((e) => !!getPopularProduct(l.id, e.id)).length);
+  return l.entries.filter((e) => !!getPopularProduct(l.id, e.id) || extra-- > 0);
 }
 export const getPopularList = (slug: string) => getLivePopularLists().find((l) => l.slug === slug);
 export const popularListPath = (l: Pick<PopularList, "slug">) => `/popular-jerseys/${l.slug}/`;

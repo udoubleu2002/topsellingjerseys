@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { League } from "@/lib/schema";
 import { getAnyTeam, getTeam } from "@/lib/data";
 import { productOffer, outPath, type Offer, playerOffer } from "@/lib/affiliate";
-import type { CityPick, CityRow, CityStory } from "@/lib/cities";
+import type { CityPick, CityRow, CityStory, TeamJersey } from "@/lib/cities";
 import { fmtShortDate } from "@/lib/format";
 import { jerseyImg } from "@/lib/img";
 import { AmazonButton } from "./AmazonButton";
@@ -150,6 +150,33 @@ export function CityPicks({ picks, page, at = "city_picks" }: { picks: CityPick[
                 {p.product.price != null && p.product.currency && <strong>{money(p.product.price, p.product.currency)}</strong>}
                 <span>Lids →</span>
               </span>
+            </span>
+          </OutLink>
+        );
+      })}
+    </div>
+  );
+}
+
+/**
+ * A team's most sold player jerseys (teamTopJerseys), four across. Each card opens that player's jersey at the retailer;
+ * players with no photo in the feed show a drawn jersey in team colors.
+ */
+export function TeamJerseys({ items, page, at }: { items: TeamJersey[]; page: string; at: string }) {
+  return (
+    <div className="cpicks cteam-picks">
+      {items.map((j) => {
+        const o = offerFor(j);
+        if (!o) return null;
+        const c = getTeam(j.teamId)?.colors ?? FALLBACK;
+        const img = j.product?.image;
+        return (
+          <OutLink key={j.player.id} offer={o} at={at} page={page} league={j.league} playerId={j.player.id} className="cpick" label={`Shop ${j.player.name} jerseys at ${o.merchantName}`}>
+            <span className="cpick-img">{img ? <img {...jerseyImg(img.url, 240)} alt="" loading="lazy" decoding="async" width={240} height={240} /> : <JerseyGlyph number={j.player.number} colors={c} size={150} />}</span>
+            <span className="cpick-body">
+              <span className="cpick-name">{j.player.name}</span>
+              <span className="cpick-team">{j.rank ? `No. ${j.rank} on the ${j.league.toUpperCase()} sales list` : j.player.position ?? ""}</span>
+              <span className="cpick-foot"><span>{o.merchantName} →</span></span>
             </span>
           </OutLink>
         );
