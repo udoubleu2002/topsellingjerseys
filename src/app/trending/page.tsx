@@ -8,6 +8,7 @@ import { JerseyThumb, TopTeams, WeeklyTrending } from "@/components/HomeBits";
 import { getTrends, topRisers, newEntries, pageviewTrending } from "@/lib/trending";
 import { getPlayer } from "@/lib/data";
 import { fmtShortDate } from "@/lib/format";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Trending Jerseys This Week: Top 5 in Every League",
@@ -65,6 +66,7 @@ export default function TrendingPage() {
             </ul>
           </section>
         )}
+        <AmazonBox queries={leagueQueries()} page={"trending"} placement="trending_amazon" />
       </main>
     </>
   );

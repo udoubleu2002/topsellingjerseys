@@ -19,6 +19,7 @@ import { jerseyImg } from "@/lib/img";
 import { fmtShortDate } from "@/lib/format";
 import { abs, site } from "@/lib/config";
 import type { League, Product } from "@/lib/schema";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 const PATH = "/jersey-gift-guide/";
 
@@ -188,6 +189,7 @@ export default function GiftGuidePage() {
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={ld} />
+        <AmazonBox queries={leagueQueries()} page={"gift_guide"} placement="gift_amazon" title="Jersey gifts on Amazon" />
       </main>
     </>
   );

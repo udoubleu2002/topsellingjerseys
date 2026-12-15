@@ -9,6 +9,7 @@ import { getLeagues } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
 import { getStories, storyJersey, storyPath, type Story } from "@/lib/stories";
 import { jerseyImg } from "@/lib/img";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Jersey News: Today's Biggest Stories in Every League",
@@ -106,6 +107,7 @@ export default function NewsIndex() {
             </section>
           );
         })}
+        <AmazonBox queries={leagueQueries()} page={"news"} placement="news_amazon" />
       </main>
     </>
   );

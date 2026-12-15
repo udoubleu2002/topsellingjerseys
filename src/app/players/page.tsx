@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getLeagues, getPlayers, getTeam, isIndexable } from "@/lib/data";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({ title: "All Player Jersey Pages", description: "Every player on Top Selling Jerseys, grouped by league and team, for the NFL, NBA, WNBA, MLB, NHL and MLS. Each page has the player's jersey sales rank, highlights and where to buy.", path: "/players/" });
 
@@ -50,6 +51,7 @@ export default function PlayerDirectory() {
             );
           })}
         </div>
+        <AmazonBox queries={leagueQueries()} page={"players"} placement="players_amazon" />
       </main>
     </>
   );

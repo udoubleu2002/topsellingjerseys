@@ -15,6 +15,7 @@ import { jerseyImg } from "@/lib/img";
 import { fmtShortDate } from "@/lib/format";
 import { abs, site } from "@/lib/config";
 import { pctOff, saleTopSellers } from "@/lib/blackFriday";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 const PATH = "/black-friday-jersey-deals/";
 
@@ -100,6 +101,7 @@ export default function HolidayDealsPage() {
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={ld} />
+        <AmazonBox queries={leagueQueries()} page={"black_friday"} placement="deals_amazon" />
       </main>
     </>
   );

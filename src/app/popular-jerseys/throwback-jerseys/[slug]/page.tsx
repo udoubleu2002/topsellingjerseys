@@ -7,6 +7,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LegendCard, AltShop } from "@/components/ShopBits";
 import { ShopButton } from "@/components/ShopButton";
+import { AmazonButton } from "@/components/AmazonButton";
+import { AmazonBox } from "@/components/AmazonBox";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { getLegends, partnerLink, partnerOffer, type Legend } from "@/lib/affiliate";
 import { getLegendProduct, hasLegendJersey } from "@/lib/popularLists";
@@ -116,6 +118,7 @@ function DecadePage({ decade: d }: { decade: Decade }) {
           ))}
           <DecadeLinks except={d.slug} />
           <p>More throwbacks: {THROWBACK_SPORTS.filter((s) => leagueLegends(s.league).length > 0).map((s, i) => <span key={s.league}>{i ? " · " : ""}<Link href={leaguePagePath(s.league)}>{s.heading}</Link></span>)} · <Link href={THROWBACK_BASE}>All throwback jerseys</Link></p>
+          <AmazonBox look="side" title="Throwbacks on Amazon" queries={ls.slice(0, 3).map((x) => ({ query: `${x.name} throwback jersey`, text: `${x.name} throwback` }))} page={page} placement="throwback_amazon" />
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={legendItemList(d.h1, decadePath(d), ls)} />
@@ -155,6 +158,7 @@ function TeamPageView({ team }: { team: Team }) {
           <TeamLinks except={team.teamId} />
           <DecadeLinks />
           <p>More throwbacks: {sport && <><Link href={leaguePagePath(sport.league)}>{sport.heading}</Link> · </>}<Link href={THROWBACK_BASE}>All throwback jerseys</Link></p>
+          <AmazonBox look="side" title="Throwbacks on Amazon" queries={[{ query: `${team.name} throwback jerseys`, text: `${team.name} throwbacks` }, ...team.legends.slice(0, 3).map((x) => ({ query: `${x.name} throwback jersey`, text: `${x.name} throwback` }))]} league={team.league} page={page} placement="throwback_team_amazon" />
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={legendItemList(heading, `${THROWBACK_BASE}${team.slug}/`, team.legends)} />
@@ -188,6 +192,7 @@ function LeaguePage({ league, heading, h1, dek }: { league: string; heading: str
           <TeamLinks league={league} />
           <DecadeLinks />
           <p style={{ marginTop: 22 }}>More throwbacks: {others.map((s, i) => <span key={s.league}>{i ? " · " : ""}<Link href={leaguePagePath(s.league)}>{s.heading}</Link></span>)} · <Link href={THROWBACK_BASE}>All throwback jerseys</Link></p>
+          <AmazonBox look="side" title="Throwbacks on Amazon" queries={ls.slice(0, 3).map((x) => ({ query: `${x.name} throwback jersey`, text: `${x.name} throwback` }))} league={league} page={page} placement="throwback_amazon" />
           <div style={{ marginTop: 18 }}><AffiliateNote /></div>
         </section>
         <JsonLd data={legendItemList(h1, leaguePagePath(league), ls)} />
@@ -243,6 +248,7 @@ function LegendPage({ legend: l }: { legend: Legend }) {
                 <dt>League</dt><dd style={{ margin: 0 }}>{league?.name ?? l.league.toUpperCase()}</dd>
               </dl>
               {offer && <div style={{ maxWidth: 340 }}><ShopButton offer={offer} ctx={ctx}>{`Shop ${l.name} ${nick} jerseys at ${offer.merchantName}`}</ShopButton></div>}
+              <div style={{ maxWidth: 340, marginTop: 8 }}><AmazonButton query={`${l.name} ${nick} throwback jersey`} label={`Compare ${l.name} throwback jerseys on Amazon`} ctx={{ ...ctx, placement: "legend_page_amazon" }} /></div>
               {second && <div style={{ marginTop: 8 }}><AltShop offer={second} ctx={ctx} /></div>}
               {THROWBACK_LINES[l.league] && <p style={{ marginTop: 18, maxWidth: 620 }}>{THROWBACK_LINES[l.league]}</p>}
             </div>

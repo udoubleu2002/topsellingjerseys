@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getAnyTeam, getLeague, getLeagues } from "@/lib/data";
 import { articlePath, getArticles } from "@/lib/articles";
+import { AmazonBox, leagueQueries } from "@/components/AmazonBox";
 
 export const metadata: Metadata = pageMeta({
   title: "Jerseys to Watch: The Next Potential Top Sellers",
@@ -41,6 +42,7 @@ export default function JerseysToWatch() {
             </ul>
           </section>
         ))}
+        <AmazonBox queries={leagueQueries()} page={"articles"} placement="articles_amazon" />
       </main>
     </>
   );

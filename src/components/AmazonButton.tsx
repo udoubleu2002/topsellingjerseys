@@ -6,9 +6,10 @@ import type { TrackContext } from "./ShopButton";
  * never through /out/, so the destination is plain. Renders nothing until the Associates tag is set.
  *
  * Both wordings of the A/B test are in the markup and CSS shows the one the visitor was assigned (AmazonAB sets it on
- * <html>), so pages stay static and the text never flickers. "compact" is the short "Amazon" button for list rows.
+ * <html>), so pages stay static and the text never flickers. "compact" is the short "Amazon" button for list rows;
+ * "text" replaces that short label, e.g. "Chiefs jerseys" in an Amazon box.
  */
-export function AmazonButton({ query, ctx, compact = false, label }: { query: string; ctx: TrackContext; compact?: boolean; label: string }) {
+export function AmazonButton({ query, ctx, compact = false, label, text }: { query: string; ctx: TrackContext; compact?: boolean; label: string; text?: string }) {
   const href = amazonSearchUrl(query);
   if (!href) return null;
   return (
@@ -30,7 +31,7 @@ export function AmazonButton({ query, ctx, compact = false, label }: { query: st
       data-page={ctx.page}
     >
       {compact ? (
-        <span aria-hidden="true">Amazon</span>
+        <span aria-hidden="true">{text ?? "Amazon"}</span>
       ) : (
         <span aria-hidden="true">
           <span className="amz-copy-compare">Compare on Amazon</span>
