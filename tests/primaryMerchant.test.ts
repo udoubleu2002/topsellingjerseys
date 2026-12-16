@@ -11,7 +11,10 @@ const TRACK = "https://fanatics.example/c/1/2/3?u={url}";
 describe("Fanatics as the primary shop", () => {
   const p = getPlayer("aaron-judge")!;
   const team = getTeam(p.teamId);
-  const lidsJersey = getProducts(p.id).find((x) => x.productType === "jersey" && x.merchantId === "lids")!;
+  // The daily feed sync lists Fanatics first, so a player's live jerseys may all be Fanatics listings. These tests are about
+  // how a Lids listing is offered, so they use one of the player's jerseys as a Lids listing rather than depend on the feed.
+  const jersey = getProducts(p.id).find((x) => x.productType === "jersey")!;
+  const lidsJersey = { ...jersey, merchantId: "lids" };
 
   it("stays on Lids, exactly as before, until Fanatics tracking is set", () => {
     clear();
