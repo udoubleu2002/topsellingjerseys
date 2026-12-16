@@ -2,17 +2,17 @@
   "note": "Jersey photos for the popular lists, from the Lids Impact feeds. Written by npm run products:sync.",
   "products": {
     "international-soccer--lionel-messi": {
-      "title": "Men's adidas Lionel Messi Light Blue Argentina National Team AFA x Messi Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-203967025+u-yb4r5nrdbv9qbtyr9mkc+v-uwxe7wo0ygv26qvbseyy.jpg?_hv=2&w=2000",
+      "title": "Men's adidas Lionel Messi White Argentina National Team 2026 Home Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204545982+u-ngpi5izithxduzcvmpty+v-yytnvkftwagpskaueeii.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203967025&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-argentina-national-team%2Fjerseys%2Flionel-messi-argentina-national-team-adidas-afa-x-messi-authentic-jersey-light-blue%2Fo-2556%2Bt-36165553%2Bd-62445916%2Bf-456012660%2Bz-9-181734644&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204545982&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-argentina-national-team%2Fjerseys%2Flionel-messi-argentina-national-team-adidas-2026-home-replica-jersey-white%2Fo-4712%2Bt-70727742%2Bd-06449338%2Bf-611219921%2Bz-9-395412888&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "international-soccer--christian-pulisic": {
-      "title": "Youth Nike Christian Pulisic Blue USMNT 2026 Away Match Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-203943371+u-yy9swtwwynzmkckktze6+v-ei25oibrf6mds6ci6y70.png?_hv=2&w=2000",
+      "title": "Men's Nike Christian Pulisic White USMNT 2026 Home Stadium Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-203943392+u-eynkcl3yzghk7gpyutek+v-aljzxhr6ss6kqwnxjple.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203943371&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-usmnt%2Fjerseys%2Fchristian-pulisic-usmnt-nike-youth-2026-away-match-authentic-jersey-blue%2Fo-3667%2Bt-36401637%2Bd-9511158%2Bf-837072484%2Bz-8-2166617901&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203943392&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-usmnt%2Fjerseys%2Fchristian-pulisic-usmnt-nike-2026-home-stadium-replica-jersey-white%2Fo-4712%2Bt-92171671%2Bd-84223727%2Bf-612050115%2Bz-9-599493430&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "international-soccer--lamine-yamal": {
@@ -20,6 +20,13 @@
       "image": "https://feeds.frgimages.com/_ss5_p-204632210+u-ql0jma6k3v0fhp23qcgk+v-jkk54psi0jxqpn9stlod.jpg?_hv=2&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204632210&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-spain-national-team%2Fjerseys%2Flamine-yamal-spain-national-team-adidas-2026-fifa-world-cup-champions-replica-jersey-red%2Fo-1434%2Bt-70408005%2Bd-51228283%2Bf-331012738%2Bz-9-1107406258&intsrc=APIG_5267",
+      "lastVerified": "2026-12-16"
+    },
+    "international-soccer--kylian-mbappe": {
+      "title": "Men's Nike Kylian Mbappé Blue France National Team 2026 Home Match Authentic Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-203949082+u-uvbdmcgxlmvsny6r4yaf+v-sghazco9iv6mfp9lhszf.png?_hv=2&w=2000",
+      "merchantId": "lids",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203949082&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-france-national-team%2Fjerseys%2Fkylian-mbapp%C3%A9-france-national-team-nike-2026-home-match-authentic-jersey-blue%2Fo-2523%2Bt-36617143%2Bd-06004805%2Bf-426513086%2Bz-9-2299686857&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "international-soccer--cristiano-ronaldo": {
@@ -30,10 +37,10 @@
       "lastVerified": "2026-12-11"
     },
     "international-soccer--weston-mckennie": {
-      "title": "Women's Nike Weston McKennie Blue USMNT 2026 Away Match Authentic Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-203943363+u-ztoqfobl6tdh9vpfud9h+v-ocbhzrdydfuabgvtrrvv.png?_hv=2&w=2000",
+      "title": "Men's Nike Weston McKennie White USMNT 2026 Home Stadium Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-203943400+u-wgkp3m6ivtxcvguwdloy+v-u0tbdl7aylx5qiof8ygb.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203943363&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-usmnt%2Fjerseys%2Fweston-mckennie-usmnt-nike-womens-2026-away-match-authentic-jersey-blue%2Fo-3612%2Bt-81407215%2Bd-51334805%2Bf-511314897%2Bz-9-2042993334&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203943400&u=https%3A%2F%2Fwww.lids.com%2Fsoccer-national-teams-usmnt%2Fjerseys%2Fweston-mckennie-usmnt-nike-2026-home-stadium-replica-jersey-white%2Fo-2589%2Bt-69518315%2Bd-28881549%2Bf-489424681%2Bz-9-4205307308&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "international-soccer--santiago-gimenez": {
@@ -79,10 +86,10 @@
       "lastVerified": "2026-12-16"
     },
     "premier-league--bukayo-saka": {
-      "title": "Men's adidas Bukayo Saka Yellow Arsenal 2026/27 Third Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204658950+u-9n4nw2cxvinugqhwogqj+v-b1fxrxcaym6a768ftkyi.png?_hv=2&w=2000",
+      "title": "Men's adidas Bukayo Saka Red Arsenal 2026/27 Home Authentic Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204180659+u-kkv4ec69xskrdkouvmwa+v-nkujilxcdgtfsajospon.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204658950&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-arsenal%2Fjerseys%2Fbukayo-saka-arsenal-adidas-2026%2F27-third-replica-jersey-yellow%2Fo-43087117%2Bt-81968925%2Bd-734485%2Bf-912530694%2Bz-9-1287185310&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204180659&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-arsenal%2Fjerseys%2Fbukayo-saka-arsenal-adidas-2026%2F27-home-authentic-jersey-red%2Fo-43197106%2Bt-25296792%2Bd-394486%2Bf-906349993%2Bz-9-69616968&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "premier-league--cole-palmer": {
@@ -93,10 +100,10 @@
       "lastVerified": "2026-12-16"
     },
     "premier-league--bruno-fernandes": {
-      "title": "Men's adidas Bruno Fernandes Red Manchester United 2026/27 Home Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204182247+u-wc4wwfp7pwax9m4azosp+v-l6avfz8wbkicgyeawopf.jpg?_hv=2&w=2000",
+      "title": "Men's adidas Bruno Fernandes Cream Manchester United 2026/27 Third Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204691596+u-4pqaeqk8tvbpj7owiea8+v-vboopaovj8fsp77utri1.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204182247&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-manchester-united%2Fjerseys%2Fbruno-fernandes-manchester-united-adidas-2026%2F27-home-replica-jersey-red%2Fo-43310462%2Bt-36085691%2Bd-73475%2Bf-834679677%2Bz-8-3628639391&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204691596&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-manchester-united%2Fjerseys%2Fbruno-fernandes-manchester-united-adidas-2026%2F27-third-replica-jersey-cream%2Fo-43192639%2Bt-81644557%2Bd-73457%2Bf-580048908%2Bz-8-1478240439&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "premier-league--florian-wirtz": {
@@ -107,17 +114,17 @@
       "lastVerified": "2026-12-16"
     },
     "premier-league--alexander-isak": {
-      "title": "Women's adidas Alexander Isak Red Liverpool 2026/27 Home Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204182198+u-mtfrdlqftpnfi3giglu0+v-broke6kyyrt2janbhcpk.png?_hv=2&w=2000",
+      "title": "Women's adidas Alexander Isak Black Liverpool 2026/27 Third Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204688532+u-uyz9pv7zmym9reji21ao+v-71tmhzipasqq2xwx7lkw.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204182198&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-liverpool%2Fjerseys%2Falexander-isak-liverpool-adidas-womens-2026%2F27-home-replica-jersey-red%2Fo-10864817%2Bt-14314407%2Bd-170053%2Bf-615422299%2Bz-9-69594482&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204688532&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-liverpool%2Fjerseys%2Falexander-isak-liverpool-adidas-womens-2026%2F27-third-replica-jersey-black%2Fo-10089339%2Bt-03974474%2Bd-286655%2Bf-134525793%2Bz-9-1913914400&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "premier-league--declan-rice": {
-      "title": "Men's adidas Declan Rice Yellow Arsenal 2026/27 Third Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204658946+u-wlx0fuksg3mdloykvwho+v-uloaqteil0e0xbhm3xww.png?_hv=2&w=2000",
+      "title": "Women's adidas Declan Rice Yellow Arsenal 2026/27 Third Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204658948+u-esg5qo0bagj5wk5qadqx+v-hf5nhzihp0788vg1hapw.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204658946&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-arsenal%2Fjerseys%2Fdeclan-rice-arsenal-adidas-2026%2F27-third-replica-jersey-yellow%2Fo-21314895%2Bt-69963492%2Bd-066668%2Bf-690587908%2Bz-9-814774651&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204658948&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-arsenal%2Fjerseys%2Fdeclan-rice-arsenal-adidas-womens-2026%2F27-third-replica-jersey-yellow%2Fo-87201540%2Bt-81850147%2Bd-28866%2Bf-682690769%2Bz-8-795419064&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "premier-league--kobbie-mainoo": {
@@ -170,10 +177,10 @@
       "lastVerified": "2026-12-16"
     },
     "premier-league--hugo-ekitike": {
-      "title": "Men's adidas Hugo Ekitike Red Liverpool 2026/27 Home Replica Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-204182220+u-suqdnvlkizsxwscb13qm+v-06jzpnvb2awfnyohrfys.jpg?_hv=2&w=2000",
+      "title": "Women's adidas Hugo Ekitike Black Liverpool 2026/27 Third Replica Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-204688527+u-qneakw6fd9wscwfoymbn+v-5pwykgd8a2ntunn6lf6y.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204182220&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-liverpool%2Fjerseys%2Fhugo-ekitike-liverpool-adidas-2026%2F27-home-replica-jersey-red%2Fo-10646051%2Bt-25206607%2Bd-397751%2Bf-856342591%2Bz-9-2806889095&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=204688527&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-liverpool%2Fjerseys%2Fhugo-ekitike-liverpool-adidas-womens-2026%2F27-third-replica-jersey-black%2Fo-21867139%2Bt-81535518%2Bd-843363%2Bf-932139359%2Bz-9-693266108&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "premier-league--dominik-szoboszlai": {
@@ -205,10 +212,10 @@
       "lastVerified": "2026-12-16"
     },
     "premier-league--matheus-cunha": {
-      "title": "Matheus Cunha Men's adidas  Navy Manchester United 2024/25 Away Authentic Custom Jersey",
-      "image": "https://feeds.frgimages.com/lf?set=key[name],value[CUNHA]&set=key[number],value[10]&call=url[http://dmimages.ff.p10/chains/201569095.txt]&scale=size[900]&sink&w=2000",
+      "title": "Matheus Cunha Men's adidas  Black Manchester United 2025/26 Third Authentic Custom Jersey",
+      "image": "https://feeds.frgimages.com/lf?set=key[name],value[CUNHA]&set=key[number],value[10]&call=url[http://dmimages.ff.p10/chains/203279884.txt]&scale=size[900]&sink&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=201569095357215&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-manchester-united%2Fjerseys%2F-manchester-united-adidas-2024%2F25-away-authentic-custom-jersey-navy%2Fo-21206095%2Bt-25087879%2Bd-845567%2Bf-893536847%2Bz-9-2183697522%3Faid%3D357215&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=203279884357215&u=https%3A%2F%2Fwww.lids.com%2Fpremier-league-manchester-united%2Fjerseys%2F-manchester-united-adidas-2025%2F26-third-authentic-custom-jersey-black%2Fo-43192684%2Bt-03191202%2Bd-392286%2Bf-483389108%2Bz-9-1484895125%3Faid%3D357215&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "college--arch-manning": {
@@ -226,10 +233,10 @@
       "lastVerified": "2026-12-16"
     },
     "college--cj-carr": {
-      "title": "CJ Carr Men's Under Armour Navy Notre Dame Fighting Irish NIL Pick-A-Player Replica Football Jersey",
-      "image": "https://feeds.frgimages.com/lf?set=key[name],value[CARR]&set=key[number],value[13]&call=url[http://dmimages.ff.p10/chains/205069984.txt]&scale=size[900]&sink&w=2000",
+      "title": "Men's Under Armour CJ Carr Navy Notre Dame Fighting Irish Home Replica Football Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-205070522+u-3z7dg9yne7imisbf8iff+v-jjfeawojwg7ewf4jgfgi.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=205069984304658&u=https%3A%2F%2Fwww.lids.com%2Fcollege-notre-dame-fighting-irish%2Fjerseys%2Fnotre-dame-fighting-irish-under-armour-nil-pick-a-player-replica-football-jersey-navy%2Fo-16%2Bt-23986555%2Bd-17558227%2Bf-324610466%2Bz-8-1735361579%3Faid%3D304658&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=205070522&u=https%3A%2F%2Fwww.lids.com%2Fcollege-notre-dame-fighting-irish%2Fjerseys%2Fcj-carr-notre-dame-fighting-irish-under-armour-home-replica-football-jersey-navy%2Fo-38%2Bt-45760911%2Bd-95889316%2Bf-0239771401%2Bz-9-1024451327&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "college--gunner-stockton": {
@@ -282,10 +289,10 @@
       "lastVerified": "2026-12-16"
     },
     "college--trey-dez-green": {
-      "title": "Men's Nike Trey'Dez Green Purple LSU Tigers Game Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-205284922+u-f0txghbj9bjfytouerv7+v-tvgdtysfygdfvsykmxjm.png?_hv=2&w=2000",
+      "title": "Men's Nike Trey'Dez Green White LSU Tigers Game Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-205284920+u-cgfavysvlkszko3kbhqu+v-rxu8zjhtsjay81xsxwep.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=205284922&u=https%3A%2F%2Fwww.lids.com%2Fcollege-lsu-tigers%2Fjerseys%2Ftreydez-green-lsu-tigers-nike-game-jersey-purple%2Fo-16%2Bt-78976660%2Bd-84668261%2Bf-9112140780%2Bz-9-2392582691&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=205284920&u=https%3A%2F%2Fwww.lids.com%2Fcollege-lsu-tigers%2Fjerseys%2Ftreydez-green-lsu-tigers-nike-game-jersey-white%2Fo-94%2Bt-89532259%2Bd-8477264%2Bf-057761118%2Bz-7-3874138377&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "college--duce-robinson": {
@@ -307,7 +314,7 @@
       "image": "https://feeds.frgimages.com/lf?set=key[name],value[STEWART]&set=key[number],value[6]&call=url[http://dmimages.ff.p10/chains/202155510.txt]&scale=size[900]&sink&w=2000",
       "merchantId": "lids",
       "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=202155510304850&u=https%3A%2F%2Fwww.lids.com%2Fcollege-south-carolina-gamecocks%2Fjerseys%2Fsouth-carolina-gamecocks-under-armour-nil-pick-a-player-replica-football-jersey-garnet%2Fo-27%2Bt-35125322%2Bd-62666072%2Bf-0225207176%2Bz-9-1912033535%3Faid%3D304850&intsrc=APIG_5267",
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     "college--drew-mestemaker": {
       "title": "Unisex GameDay Greats Drew Mestemaker Orange Oklahoma State Cowboys Lightweight Football Fashion Jersey",
@@ -352,10 +359,10 @@
       "lastVerified": "2026-12-16"
     },
     "world-baseball-classic--cal-raleigh": {
-      "title": "Men's Nike Cal Raleigh White USA Baseball 2026 World Baseball Classic Home Stadium Jersey",
-      "image": "https://feeds.frgimages.com/_ss5_p-2001907286+u-fadq1iwgqpsxpirl5jal+v-xyzbbnaxv58eascovwhz.png?_hv=2&w=2000",
+      "title": "Men's Nike Cal Raleigh White USA Baseball 2026 World Baseball Classic Home Authentic Jersey",
+      "image": "https://feeds.frgimages.com/_ss5_p-2001907675+u-q7mbx389zwfihchxo68f+v-mu1sykbg4kijwelxxm4u.png?_hv=2&w=2000",
       "merchantId": "lids",
-      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2001907286&u=https%3A%2F%2Fwww.lids.com%2Fworld-baseball-usa-baseball%2Fjerseys%2Fcal-raleigh-usa-baseball-nike-2026-world-baseball-classic-home-stadium-jersey-white%2Fo-1474%2Bt-58289465%2Bd-17995927%2Bf-3753868138%2Bz-9-1888477965&intsrc=APIG_5267",
+      "affiliateUrl": "https://lids.7q8j.net/c/6755530/708515/9679?prodsku=2001907675&u=https%3A%2F%2Fwww.lids.com%2Fworld-baseball-usa-baseball%2Fjerseys%2Fcal-raleigh-usa-baseball-nike-2026-world-baseball-classic-home-authentic-jersey-white%2Fo-1452%2Bt-81392798%2Bd-51776094%2Bf-3584192334%2Bz-9-1834424282&intsrc=APIG_5267",
       "lastVerified": "2026-12-16"
     },
     "world-baseball-classic--gunnar-henderson": {
