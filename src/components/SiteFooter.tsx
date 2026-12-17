@@ -8,14 +8,14 @@ export function SiteFooter() {
     <footer className="footer">
       <div className="wrap foot-in">
         <div>
-          <h2>{site.name}</h2>
+          <p className="foot-h">{site.name}</p>
           <p style={{ maxWidth: "46ch" }}>
             Published jersey sales rankings for the NFL, NBA, WNBA, MLB, NHL and MLS, with player details and links to shop. Every ranking
             comes from an identified report, and each page shows its source and dates.
           </p>
         </div>
         <div>
-          <h2>Rankings</h2>
+          <p className="foot-h">Rankings</p>
           <ul>
             {getLeagues().map((l) => (
               <li key={l.id}><Link href={`/${l.slug}/`}>Top Selling {l.name} Jerseys</Link></li>
@@ -27,7 +27,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h2>Guides</h2>
+          <p className="foot-h">Guides</p>
           <ul>
             <li><Link href="/jersey-gift-guide/">Jersey gift guide</Link></li>
             <li><Link href="/black-friday-jersey-deals/">Holiday jersey deals</Link></li>
@@ -38,7 +38,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h2>About</h2>
+          <p className="foot-h">About</p>
           <ul>
             <li><Link href="/about/">About</Link></li>
             <li><Link href="/methodology/">Ranking methodology</Link></li>

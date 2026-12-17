@@ -87,9 +87,13 @@ export function Analytics({ pageType }: { pageType?: string }) {
   if (!askConsent) return null;
   return (
     <div className="consent" role="dialog" aria-label="Analytics consent">
-      <p>We count visits anonymously, without cookies. With your OK, we also use analytics tools that may set cookies, to learn which rankings and shopping links are useful.</p>
+      {/* Phones get the short wording so the banner stays a slim bottom bar; both say the same thing. Allow and Decline look the same. */}
+      <p>
+        <span className="consent-long">We count visits anonymously, without cookies. With your OK, we also use analytics tools that may set cookies, to learn which rankings and shopping links are useful.</span>
+        <span className="consent-short">We count visits without cookies. Allow analytics cookies too, to help us learn which rankings and shop links are useful?</span>
+      </p>
       <div className="consent-actions">
-        <button className="primary" onClick={() => { setConsent(true); setAskConsent(false); }}>Allow analytics</button>
+        <button onClick={() => { setConsent(true); setAskConsent(false); }}>Allow analytics</button>
         <button onClick={() => { setConsent(false); setAskConsent(false); }}>Decline</button>
       </div>
     </div>
