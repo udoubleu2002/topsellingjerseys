@@ -96,8 +96,8 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
               <p className="shop-note">No verified retailer listing yet.</p>
             ))}
             {lead && offer?.kind === "product" && (chips ? <p className="chips-checked">Prices checked {fmtShortDate(lead.lastVerified)}</p> : <PriceTag product={lead} />)}
-            {offer && <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={ctx("ranking_card_amazon")} />}
             {secondary && <AltShop offer={secondary} product={lead} ctx={ctx("ranking_card_alt")} />}
+            {offer && <AmazonButton link query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={ctx("ranking_card_amazon")} />}
             <TrustNote merchant={offer?.merchantName} />
             <HaveJersey name={player.name} league={ranking.league} />
             <Link className="btn-ghost" href={href}>Player profile</Link>

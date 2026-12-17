@@ -174,7 +174,7 @@ export default async function LeaguePage({ params }: Props) {
                       {leadPrice ? `Shop this jersey · ${leadPrice}` : "Shop this jersey"}
                     </ShopButton>
                   )}
-                  <AmazonButton compact query={`${leader.name} jersey`} label={`Compare ${leader.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: leader.id, rank: 1, placement: "league_hero_amazon", page: pageId }} />
+                  <AmazonButton link query={`${leader.name} jersey`} label={`Compare ${leader.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: leader.id, rank: 1, placement: "league_hero_amazon", page: pageId }} />
                 </div>
               </div>
             )}

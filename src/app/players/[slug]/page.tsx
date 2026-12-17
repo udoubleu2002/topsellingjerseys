@@ -204,8 +204,8 @@ export default async function PlayerPage({ params }: Props) {
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
                     {ctaLabel(primary, jersey)}
                   </ShopButton>
-                  <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_amazon", page }} />
                   {secondary && <AltShop offer={secondary} product={jersey} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_alt", page }} />}
+                  <AmazonButton link query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_amazon", page }} />
                   <TrustNote merchant={primary.merchantName} />
                   <GiftNote merchant={primary.merchantName} />
                   {primary.kind === "search" && <p className="shop-note">Opens {primary.merchantName} with every {player.name} jersey style, size and price.</p>}

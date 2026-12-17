@@ -2,19 +2,19 @@ import { amazonOfferId, amazonSearchUrl } from "@/lib/amazon";
 import type { TrackContext } from "./ShopButton";
 
 /**
- * "Compare on Amazon": a second option beside the main (Fanatics) shop button. It links straight to an Amazon search,
- * never through /out/, so the destination is plain. Renders nothing until the Associates tag is set.
+ * Amazon as a second option beside the main (Fanatics) shop button. It links straight to an Amazon search, never
+ * through /out/, so the destination is plain. Renders nothing until the Associates tag is set.
  *
- * Both wordings of the A/B test are in the markup and CSS shows the one the visitor was assigned (AmazonAB sets it on
- * <html>), so pages stay static and the text never flickers. "compact" is the short "Amazon" button for list rows;
- * "text" replaces that short label, e.g. "Chiefs jerseys" in an Amazon box.
+ * "link" is the quiet "Also on Amazon" text link used under a shop box's main button, so each box has one main button.
+ * "compact" is the short "Amazon" button for tables and lists; "text" replaces that short label, e.g. "Chiefs jerseys"
+ * in an Amazon box. The full button reads "Compare on Amazon" (the wording A/B test is paused; see AmazonAB).
  */
-export function AmazonButton({ query, ctx, compact = false, label, text }: { query: string; ctx: TrackContext; compact?: boolean; label: string; text?: string }) {
+export function AmazonButton({ query, ctx, compact = false, link = false, label, text }: { query: string; ctx: TrackContext; compact?: boolean; link?: boolean; label: string; text?: string }) {
   const href = amazonSearchUrl(query);
   if (!href) return null;
   return (
     <a
-      className={compact ? "amz-btn amz-sm" : "amz-btn amz-slot"}
+      className={link ? "amz-link" : compact ? "amz-btn amz-sm" : "amz-btn amz-slot"}
       href={href}
       target="_blank"
       rel="sponsored nofollow noopener"
@@ -30,14 +30,7 @@ export function AmazonButton({ query, ctx, compact = false, label, text }: { que
       data-placement={ctx.placement}
       data-page={ctx.page}
     >
-      {compact ? (
-        <span aria-hidden="true">{text ?? "Amazon"}</span>
-      ) : (
-        <span aria-hidden="true">
-          <span className="amz-copy-compare">Compare on Amazon</span>
-          <span className="amz-copy-prices">See prices on Amazon</span>
-        </span>
-      )}
+      <span aria-hidden="true">{link ? "Also on Amazon" : compact ? (text ?? "Amazon") : "Compare on Amazon"}</span>
       <span className="amz-arrow" aria-hidden="true">↗</span>
     </a>
   );

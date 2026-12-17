@@ -35,8 +35,3 @@ export function amazonSearchUrl(query: string): string | null {
 export const amazonOfferId = (query: string) =>
   `amazon-${query.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60)}`;
 
-/** The A/B test of the Amazon button: its wording and, in shop boxes, where it sits. */
-export const AMAZON_AB = {
-  copy: { experiment: "amz_copy_v1", variants: ["compare", "prices"] },
-  place: { experiment: "amz_place_v1", variants: ["beside", "below"] },
-} as const;
