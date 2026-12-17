@@ -138,7 +138,8 @@ export default function Home() {
               {leagues.map(({ league, ranking }) => <LeagueBoard key={league.id} league={league} ranking={ranking!} />)}
             </div>
           </div>
-          <SideRail hideStories hideLists />
+          {/* The rail's "Shop the No. 1" card repeats the six No. 1 shop buttons in the hero, so the homepage leaves it out. */}
+          <SideRail hideStories hideLists hideShop />
         </div>
 
         {throwbacks.length > 0 && (
