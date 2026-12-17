@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { getLatestAppearance, getPlayer, getTeam, getProducts, getLeague } from "./data";
+import { pickLeadJersey } from "./productStyle";
 
 const HeroSchema = z.object({
   note: z.string().optional(),
@@ -59,7 +60,8 @@ export function getHero() {
   const appearance = player ? getLatestAppearance(player.id) ?? null : null;
   const jerseys = player ? getProducts(player.id).filter((p) => p.productType === "jersey" && p.image) : [];
   const credited = appearance?.ranking.entries.find((e) => e.playerId === player?.id)?.teamIdAtReport;
-  const product = jerseys.find((p) => p.teamId === credited) ?? jerseys.find((p) => p.teamId === player?.teamId) ?? jerseys[0];
+  // The hero photo shows the same jersey the player's page leads with: adult, on sale first (pickLeadJersey).
+  const product = pickLeadJersey(jerseys, player?.teamId ?? credited) ?? jerseys.find((p) => p.teamId === credited) ?? jerseys[0];
   const team = getTeam(product?.teamId ?? player?.teamId ?? player?.lastTeamId);
   const league = appearance ? getLeague(appearance.ranking.league) : undefined;
   return { ...h, player, product, team, league, appearance };

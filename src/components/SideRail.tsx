@@ -41,7 +41,7 @@ export function RotatingSlot({ at, className, children }: { at: string; classNam
  * Sidebar, alternating content and ads: a pinned Lids banner while one is running, then the top 5 of every league (the most
  * colorful box and a second way into the lists), jersey sales news, our own stories in the middle, and the report dates last.
  */
-export function SideRail({ active, lead, hideStories = false, hideNews = false, cityAds = false, minimal = false, hideLists = false }: { active?: string; lead?: React.ReactNode; hideStories?: boolean; hideNews?: boolean; cityAds?: boolean; minimal?: boolean; hideLists?: boolean }) {
+export function SideRail({ active, lead, hideStories = false, hideNews = false, cityAds = false, minimal = false, hideLists = false, hideShop = false }: { active?: string; lead?: React.ReactNode; hideStories?: boolean; hideNews?: boolean; cityAds?: boolean; minimal?: boolean; hideLists?: boolean; hideShop?: boolean }) {
   // Cities pages run no Lids display banners; their Lids ads are the player banners and jersey tiles.
   const news = getLatestNews(7);
   const stories = getStories(active).slice(0, active ? 3 : 6);
@@ -147,7 +147,7 @@ export function SideRail({ active, lead, hideStories = false, hideNews = false, 
         </section>
       )}
 
-      {!minimal && shop && <RailShop {...shop} />}
+      {!minimal && !hideShop && shop && <RailShop {...shop} />}
 
       {!minimal && <AmazonBox look="rail" queries={leagueAmazonQueries(active)} league={active ?? ""} placement="rail_amazon" page={active ? `league_${active}` : "home"} />}
 

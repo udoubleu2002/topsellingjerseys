@@ -9,6 +9,14 @@ import { getLeagues as getLeaguesList, getCurrentRanking as getCurrentRankingFor
 import { cityOfTeam, cityPath } from "@/lib/cities";
 import { topRisers, newEntries, repeatLeaders, getTrends, pageviewTrending } from "@/lib/trending";
 import { ShopButton } from "./ShopButton";
+import { pickLeadJersey } from "@/lib/productStyle";
+
+const usd = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(n);
+
+/** The checked price on a shop button, only when the button opens that exact listing. */
+export function buttonPrice(offer: { kind: string } | null, product?: Product): string | null {
+  return offer?.kind === "product" && product && product.price !== null && product.currency === "USD" ? usd(product.price) : null;
+}
 import { FreshBadge } from "./Freshness";
 import { HaveJersey } from "./HaveJersey";
 
@@ -235,12 +243,23 @@ export function HeroStory({ leagues }: { leagues: { league: League; ranking: Ran
           {leagues.map(({ league: l, ranking }) => {
             const e = ranking.entries[0];
             const p = getPlayer(e.playerId)!;
+            // Each No. 1 keeps its link to the league page and gains a shop button with the lead jersey's checked price.
+            const lead = pickLeadJersey(getProducts(p.id), p.teamId);
+            const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), lead);
+            const price = buttonPrice(offer, lead);
             return (
-              <Link key={l.id} href={`/${l.slug}/`} className="gd-one" style={{ "--lg": l.accent } as React.CSSProperties}>
-                <JerseyThumb player={p} teamId={e.teamIdAtReport} number={e.numberAtReport} size={46} className="gd-one-i" />
-                <span className="gd-one-lg">{l.name} <b>No. 1</b></span>
-                <span className="gd-one-n">{p.name}</span>
-              </Link>
+              <div key={l.id} className="gd-one-row" style={{ "--lg": l.accent } as React.CSSProperties}>
+                <Link href={`/${l.slug}/`} className="gd-one" style={{ "--lg": l.accent } as React.CSSProperties}>
+                  <JerseyThumb player={p} teamId={e.teamIdAtReport} number={e.numberAtReport} size={46} className="gd-one-i" />
+                  <span className="gd-one-lg">{l.name} <b>No. 1</b></span>
+                  <span className="gd-one-n">{p.name}</span>
+                </Link>
+                {offer && (
+                  <ShopButton offer={offer} variant="price" ctx={{ league: l.id, playerId: p.id, rank: 1, placement: "home_no1", page: "home" }}>
+                    <span className="sr-only">Shop {p.name} jerseys{price ? `, from` : ""} </span>{price ?? "Shop"}
+                  </ShopButton>
+                )}
+              </div>
             );
           })}
         </nav>
@@ -250,7 +269,7 @@ export function HeroStory({ leagues }: { leagues: { league: League; ranking: Ran
               const img = <img {...jerseyImg(product.image.url, 560)} alt={product.image.alt} width={560} height={560} loading="eager" fetchPriority="high" decoding="async" />;
               const offer = playerOffer(player, team, product);
               return offer ? (
-                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${player.name} ${team?.name ?? ""} jerseys at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-at="home_hero_photo">{img}<span className="gd-photo-cta">{offer.kind === "product" ? "Shop this jersey" : `Shop at ${offer.merchantName}`} <span aria-hidden="true">↗</span></span></a>
+                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${player.name} ${team?.name ?? ""} jerseys at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-at="home_hero_photo">{img}<span className="gd-photo-cta">{offer.kind === "product" ? `Shop this jersey${buttonPrice(offer, product) ? ` · ${buttonPrice(offer, product)}` : ""}` : `Shop at ${offer.merchantName}`} <span aria-hidden="true">↗</span></span></a>
               ) : img;
             })()}
             <figcaption>
@@ -430,8 +449,9 @@ export function LeagueBoard({ league, ranking, n = 10 }: { league: League; ranki
         {rows.map((e) => {
           const p = getPlayer(e.playerId)!;
           const { reportTeam, now } = entryTeams(e, p);
-          const product = getProducts(p.id).find((x) => x.productType === "jersey");
+          const product = pickLeadJersey(getProducts(p.id), p.teamId);
           const offer = playerOffer(p, getTeam(p.teamId ?? p.lastTeamId), product);
+          const price = buttonPrice(offer, product);
           return (
             <li key={p.id} className={e.rank <= 3 ? "is-top" : undefined} data-impression="home_list" data-league={league.id} data-player={p.id} data-rank={e.rank}>
               <span className="lb-r">{e.rank}</span>
@@ -441,8 +461,8 @@ export function LeagueBoard({ league, ranking, n = 10 }: { league: League; ranki
                 <span className="lb-t">{reportTeam?.name ?? p.status}{now && <em> · {now}</em>}</span>
               </span>
               {offer && (
-                <ShopButton offer={offer} variant="ghost" ctx={{ league: league.id, playerId: p.id, rank: e.rank, placement: "home_list", page: "home" }}>
-                  <span className="sr-only">Shop {p.name} jerseys</span><span aria-hidden="true">Shop</span>
+                <ShopButton offer={offer} variant={price ? "price" : "ghost"} ctx={{ league: league.id, playerId: p.id, rank: e.rank, placement: "home_list", page: "home" }}>
+                  <span className="sr-only">Shop {p.name} jerseys{price ? ", from" : ""} </span><span aria-hidden={price ? undefined : "true"}>{price ?? "Shop"}</span>
                 </ShopButton>
               )}
             </li>
