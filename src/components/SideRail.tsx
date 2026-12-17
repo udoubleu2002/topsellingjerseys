@@ -107,7 +107,7 @@ export function SideRail({ active, lead, hideStories = false, hideNews = false, 
         </div>
       </section>}
 
-      {!cityAds && (active === "nhl" ? <RotatingSlot at="rail_lids"><LidsAd banner={rectFor(active)} at="rail_lids" /></RotatingSlot> : <AutographBox at="rail_autograph" />)}
+      {!cityAds && (active === "nhl" ? <RotatingSlot at="rail_lids"><LidsAd banner={rectFor()} at="rail_lids" /></RotatingSlot> : <AutographBox at="rail_autograph" />)}
 
       {pv && pvRows.length > 0 && (
         <section className="rail-box">

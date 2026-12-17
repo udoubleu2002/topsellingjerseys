@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { FeaturedPlayer, LeagueBoard, HeroStory, TrendingNow, TopTeams, JerseyThumb } from "@/components/HomeBits";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { JsonLd } from "@/components/JsonLd";
-import { getLeagues, getCurrentRanking, getRankings, reportStatus, getPlayer, getProducts, loadStore, getScheduledPromotions, getMerchant } from "@/lib/data";
+import { getLeagues, getCurrentRanking, getRankings, reportStatus, getPlayer, getProducts, loadStore, getPromotionsInOrder, getMerchant } from "@/lib/data";
 import { getCity, getCities } from "@/lib/cities";
 import { CityCard } from "@/components/CityCards";
 import "./cities.css";
@@ -56,7 +56,9 @@ export default function Home() {
     .sort((a, b) => pctOff(b) - pctOff(a))
     .filter((x) => !seenDeal.has(x.playerId!) && !!seenDeal.add(x.playerId!))
     .slice(0, 3);
-  const codes = getScheduledPromotions(undefined, promoDay(), 0).filter((p) => p.code);
+  // One code at most, the same one the sale bar shows, so the home page never carries two competing offers.
+  const codes = getPromotionsInOrder(undefined, promoDay()).filter((p) => p.code).slice(0, 1);
+  const dealsChecked = deals.map((x) => x.lastVerified).sort().pop();
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -98,9 +100,9 @@ export default function Home() {
               {deals.length > 0 && <span className="pl-thumbs">{deals.map((x) => <img key={x.id} {...jerseyImg(x.image!.url, 96)} alt={x.image!.alt || x.title} width={96} height={96} decoding="async" />)}</span>}
               <span className="pl-deals-tag">Today&apos;s deals</span>
               <Link href="/black-friday-jersey-deals/"><strong>Jersey deals</strong></Link>
-              {codes.map((p) => <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline} at {getMerchant(p.merchantId)?.name}</span>)}
+              {codes.map((p) => { const store = getMerchant(p.merchantId)?.name ?? ""; return <span key={p.id} data-starts={p.startDate} data-ends={p.endDate}>Code <b>{p.code}</b>: {p.headline}{store && !p.headline.includes(store) ? ` at ${store}` : ""} · promotion verified {fmtShortDate(p.lastVerified)}</span>; })}
               <span>{deals.length ? `On sale: ${deals.map((x) => `${getPlayer(x.playerId!)?.name ?? "jersey"} ${pctOff(x)}% off`).join(", ")}` : "Current codes and sales at Fanatics and Lids"}</span>
-              <small>Checked daily</small>
+              {dealsChecked && <small>Prices checked {fmtShortDate(dealsChecked)}</small>}
             </li>
             {/* Second: "College & More" was the most clicked link on the home page in Clarity (Nov.-Dec. 2026). */}
             {lists.length > 0 && (

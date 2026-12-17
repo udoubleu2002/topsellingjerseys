@@ -5,7 +5,6 @@ const PARTNER = "6755530";
 const CAMPAIGN = "9679";
 
 export const LIDS_BANNERS: LidsBanner[] = [
-  { id: "1907269", width: 300, height: 250, alt: "Pre-Order Your Shohei Ohtani LA Dodgers Jersey at Lids.com" },
   { id: "2159657", width: 300, height: 250, alt: "Shop NHL jerseys at Lids.com" },
   { id: "4114443", width: 300, height: 250, alt: "Shop jerseys and fan gear at Lids.com" },
   { id: "4114444", width: 300, height: 250, alt: "Shop Milwaukee Brewers jerseys and gear at Lids.com" },
@@ -23,10 +22,12 @@ export const bannerImage = (b: LidsBanner) => `https://a.impactradius-go.com/dis
 export const bannerPixel = (b: LidsBanner) => `https://imp.pxf.io/i/${PARTNER}/${b.id}/${CAMPAIGN}`;
 export const bannerLink = (b: LidsBanner) => `https://lids.7q8j.net/c/${PARTNER}/${b.id}/${CAMPAIGN}`;
 
-/** The 300x250 for a page: the NHL banner on NHL pages, the Ohtani banner elsewhere. `alt` picks the other one. */
-export function rectFor(league?: string, alt = false): LidsBanner {
-  const nhl = league === "nhl";
-  return lidsBanner(nhl !== alt ? "2159657" : "1907269")!;
+/**
+ * The 300x250 Lids banner: the NHL creative, shown on NHL pages only. Other pages use the autographed-jerseys box; the
+ * old "Pre-Order Your Shohei Ohtani" creative was retired on Dec 17, 2026 because the pre-order was long over.
+ */
+export function rectFor(): LidsBanner {
+  return lidsBanner("2159657")!;
 }
 
 /** A banner pinned to the top of the sidebar through the end of `until` (UTC), or null when nothing is pinned. */

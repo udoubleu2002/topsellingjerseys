@@ -4,7 +4,7 @@ import { outPath } from "@/lib/affiliate";
 export interface TrackContext { league: string; playerId: string; rank?: number; placement: string; page: string }
 
 /** Outbound shopping link. Tracked by the analytics listener through data attributes; no client JS needed here. */
-export function ShopButton({ offer, ctx, children, variant = "primary" }: { offer: Offer; ctx: TrackContext; children: React.ReactNode; variant?: "primary" | "ghost" | "small" | "alt" | "chip" | "price" }) {
+export function ShopButton({ offer, ctx, children, variant = "primary", promo }: { offer: Offer; ctx: TrackContext; children: React.ReactNode; variant?: "primary" | "ghost" | "small" | "alt" | "chip" | "price"; promo?: string }) {
   return (
     <a
       className={variant === "primary" ? "btn-shop" : variant === "small" ? "btn-shop btn-sm" : variant === "alt" ? "alt-shop" : variant === "chip" ? "style-chip" : variant === "price" ? "btn-price" : "btn-ghost"}
@@ -20,6 +20,7 @@ export function ShopButton({ offer, ctx, children, variant = "primary" }: { offe
       data-rank={ctx.rank}
       data-placement={ctx.placement}
       data-page={ctx.page}
+      data-promo={promo}
     >
       <span className="cta-text">{children}</span>
       {(variant === "primary" || variant === "small" || variant === "price") && (

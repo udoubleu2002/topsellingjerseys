@@ -123,6 +123,16 @@ export const PromotionSchema = z.object({
   lastVerified: isoDate,
   /** Show in the red sitewide sale bar. Defaults to sitewide sales with no code; set true for a headline code, false to keep a deal in the deals box only. */
   banner: z.boolean().optional(),
+  /** "sitewide" when the retailer says it applies to everything, "category" when it covers some products only (see appliesTo). */
+  scope: z.enum(["sitewide", "category"]).optional(),
+  /** What the promotion covers, in the retailer's words ("Jerseys for every team"). */
+  appliesTo: z.string().nullable().optional(),
+  /** Limits the retailer states (exclusions, minimum order). Shown with the code; never written from guesswork. */
+  restrictions: z.string().nullable().optional(),
+  /** Set "inactive" to pull a promotion at once without deleting it (a code that stopped working, an offer withdrawn). */
+  status: z.enum(["active", "inactive"]).optional(),
+  /** False when the landing page could not be opened on the last check; the promotion is then hidden. */
+  urlVerified: z.boolean().optional(),
 });
 
 export type League = z.infer<typeof LeagueSchema>;

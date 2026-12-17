@@ -69,6 +69,11 @@ export function checkStore(s: Store, opts: { allowDemo?: boolean; profiledIds?: 
     if (!merchantIds.has(pr.merchantId)) errors.push(`promotion ${pr.id}: unknown merchant`);
     if (pr.startDate > pr.endDate) errors.push(`promotion ${pr.id}: starts after it ends`);
     for (const l of pr.leagues) if (!leagueIds.has(l)) errors.push(`promotion ${pr.id}: unknown league ${l}`);
+    // Hand-entered sale-bar codes must say what the code itself gives: "up to 60% off" next to a 30% code misleads.
+    if (pr.banner && pr.code && /\bup to\b/i.test(pr.headline)) errors.push(`promotion ${pr.id}: sale-bar headline "${pr.headline}" says "up to"; state the discount code ${pr.code} gives and put other offers in details`);
+    if (pr.code && pr.details && !pr.details.includes(pr.code)) warnings.push(`promotion ${pr.id}: details never mention code ${pr.code}; say what it gives`);
+    if (/\bwhile supplies last\b|\bbest code of the season\b|\bselling fast\b/i.test(`${pr.headline} ${pr.details ?? ""}`)) warnings.push(`promotion ${pr.id}: scarcity or superlative wording; keep it only if the retailer's own page says it`);
+    if (pr.status === "inactive") warnings.push(`promotion ${pr.id}: marked inactive; hidden`);
   }
   return { errors, warnings };
 }
