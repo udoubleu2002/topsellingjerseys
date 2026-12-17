@@ -125,12 +125,17 @@ export function styleName(p: Product) {
   return [s.fit, productColor(p.title), s.edition, s.tier].filter(Boolean).join(" ") || "Jersey";
 }
 
+/** Priced jerseys in the player's current team: the styles StyleChips can offer. It shows chips only for two or more. */
+export function chipJerseys(products: Product[], teamId?: string | null): Product[] {
+  return products.filter((p) => p.productType === "jersey" && p.price !== null && p.currency && (!teamId || p.teamId === teamId));
+}
+
 /**
  * The player's jersey styles as buttons in the buy box, the lead jersey first, then by price. Each opens that exact
  * listing, so the price on the chip is the price on the retailer's page. Shown only with two or more priced styles.
  */
-export function StyleChips({ products, lead, teamId, league, playerId, rank, page, max = 4 }: { products: Product[]; lead?: Product; teamId?: string | null; league: string; playerId: string; rank?: number; page: string; max?: number }) {
-  const jerseys = products.filter((p) => p.productType === "jersey" && p.price !== null && p.currency && (!teamId || p.teamId === teamId));
+export function StyleChips({ products, lead, teamId, league, playerId, rank, page, max = 4, placement = "player_style_chip", moreHref = "#shop-h" }: { products: Product[]; lead?: Product; teamId?: string | null; league: string; playerId: string; rank?: number; page: string; max?: number; placement?: string; moreHref?: string }) {
+  const jerseys = chipJerseys(products, teamId);
   if (jerseys.length < 2) return null;
   const rows = [...jerseys]
     .sort((a, b) => (a.id === lead?.id ? -1 : b.id === lead?.id ? 1 : a.price! - b.price!))
@@ -153,14 +158,14 @@ export function StyleChips({ products, lead, teamId, league, playerId, rank, pag
         {rows.slice(0, max).map(({ p, o, name }) => {
           const sale = p.listPrice != null && p.listPrice > p.price!;
           return (
-            <ShopButton key={p.id} offer={o!} variant="chip" ctx={{ league, playerId, rank, placement: p.id === lead?.id ? "player_style_chip_lead" : "player_style_chip", page }}>
+            <ShopButton key={p.id} offer={o!} variant="chip" ctx={{ league, playerId, rank, placement: p.id === lead?.id ? `${placement}_lead` : placement, page }}>
               <b>{name}</b>
               <span className={sale ? "chip-price is-sale" : "chip-price"}>{money(p.price!, p.currency!)}{sale && <s>{money(p.listPrice!, p.currency!)}</s>}</span>
             </ShopButton>
           );
         })}
       </div>
-      {rows.length > max && <a className="style-chips-more" href="#shop-h">See all {rows.length} styles</a>}
+      {rows.length > max && <a className="style-chips-more" href={moreHref}>See all {rows.length} styles</a>}
     </div>
   );
 }

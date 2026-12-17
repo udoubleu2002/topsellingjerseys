@@ -8,6 +8,7 @@ import { ShopButton } from "./ShopButton";
 import { AltShop } from "./ShopBits";
 import { JerseyThumb } from "./HomeBits";
 import { fmtShortDate } from "@/lib/format";
+import { pickLeadJersey } from "@/lib/productStyle";
 import { getLatestNews } from "@/lib/news";
 import { getStories, storyPath } from "@/lib/stories";
 import { LidsAd } from "./LidsAd";
@@ -210,7 +211,8 @@ function RailShop({ league, ranking, page }: { league: League; ranking: Ranking;
   const e = ranking.entries[0];
   const p = getPlayer(e.playerId)!;
   const jerseys = getProducts(p.id).filter((x) => x.productType === "jersey");
-  const product = jerseys.find((x) => x.image && x.teamId === (p.teamId ?? e.teamIdAtReport)) ?? jerseys.find((x) => x.image) ?? jerseys[0];
+  // The same lead jersey as the ranking row and the player page, so the price matches across the page.
+  const product = pickLeadJersey(jerseys, p.teamId ?? e.teamIdAtReport);
   const { primary: offer, secondary } = playerOffers(p, getTeam(p.teamId ?? p.lastTeamId), product);
   if (!offer) return null;
   const team = getTeam(product?.teamId ?? p.teamId ?? p.lastTeamId);

@@ -7,12 +7,14 @@ import { ShopButton } from "./ShopButton";
 import { AmazonButton } from "./AmazonButton";
 import { HaveJersey } from "./HaveJersey";
 import { PriceTag } from "./PriceTag";
-import { ctaLabel, AltShop } from "./ShopBits";
+import { ctaLabel, AltShop, StyleChips, chipJerseys } from "./ShopBits";
+import { buttonPrice } from "./HomeBits";
 import { TrustNote } from "./TrustNote";
 import { TeamLink } from "./TeamLink";
 import { Highlights } from "./PlayerBits";
 import { fmtShortDate } from "@/lib/format";
 import { jerseyImg } from "@/lib/img";
+import { pickLeadJersey } from "@/lib/productStyle";
 
 export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ranking: Ranking; rank: number; playerId: string; leagueName: string; page: string }) {
   const player = getPlayer(playerId)!;
@@ -21,14 +23,23 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
   const entry = ranking.entries.find((e) => e.playerId === playerId)!;
   const { reportTeam, number, now } = entryTeams(entry, player);
   const products = getProducts(player.id).filter((p) => p.productType === "jersey");
-  const { primary: offer, secondary } = playerOffers(player, team, products[0]);
+  // The same lead jersey as the player page: an adult jersey in the current team, on sale first, then the lowest price.
+  const lead = pickLeadJersey(products, player.teamId);
+  const { primary: offer, secondary } = playerOffers(player, team, lead);
+  const price = buttonPrice(offer, lead);
+  const sale = !!price && lead!.listPrice != null && lead!.listPrice > lead!.price!;
+  const was = sale ? buttonPrice(offer, { ...lead!, price: lead!.listPrice! }) : null;
+  const ctx = (placement: string) => ({ league: ranking.league, playerId: player.id, rank, placement, page });
   const move = rankMovement(ranking, player.id);
   const href = `/players/${player.slug}/`;
   const teamLabel = reportTeam?.name ?? player.status;
   const c = reportTeam?.colors ?? { primary: "#e5e7eb", secondary: "#334155", accent: "#94a3b8" };
-  const photo = products[0]?.image ? products[0] : undefined;
-  // Every row shows the jersey photo, preferring the team the report credited; ranks 1 to 5 show it larger.
-  const topPhoto = products.find((p) => p.image && p.teamId === entry.teamIdAtReport) ?? products.find((p) => p.image && p.teamId === player.teamId) ?? products.find((p) => p.image);
+  const photo = lead?.image ? lead : products.find((p) => p.image);
+  // Every row shows the jersey photo, preferring the team the report credited (the lead jersey when it is in that team); ranks 1 to 5 show it larger.
+  const topPhoto = (lead?.image && lead.teamId === entry.teamIdAtReport ? lead : undefined) ?? products.find((p) => p.image && p.teamId === entry.teamIdAtReport) ?? products.find((p) => p.image && p.teamId === player.teamId) ?? products.find((p) => p.image);
+  const chips = offer?.kind === "product" && chipJerseys(products, player.teamId).length >= 2
+    ? <StyleChips products={products} lead={lead} teamId={player.teamId} league={ranking.league} playerId={player.id} rank={rank} page={page} placement="ranking_style_chip" moreHref={`${href}#shop-h`} />
+    : null;
   // A compact row that opens to the full card; the name goes straight to the player page.
   return (
     <li className={`rrow${rank === 1 ? " is-first" : ""}${rank <= 5 ? " is-top5" : ""}`} id={`rank-${rank}`} data-team={entry.teamIdAtReport ?? ""} data-name={player.name.toLowerCase()} data-impression="player_card" data-league={ranking.league} data-player={player.id} data-rank={rank}>
@@ -45,13 +56,19 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
             <span className="lrow-team">{teamLabel} · {player.position}{number ? <span className="lrow-no"> · No. {number}</span> : null}{now && <span className="lrow-now">{now}</span>}</span>
           </span>
           <span className="rrow-end">
-            <HaveJersey name={player.name} league={ranking.league} className="have-sm" />
+            {/* One shop button per row, with the checked price of the exact listing it opens. Amazon and "I have it" are in the opened row. */}
+            {price && (
+              <span className={`rrow-price${sale ? " is-sale" : ""}`}>
+                {sale && <span className="rrow-sale">Sale</span>}
+                <b>{price}</b>
+                {sale && <s><span className="sr-only">was </span>{was}</s>}
+              </span>
+            )}
             {offer && (
-              <ShopButton offer={offer} variant="small" ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_row", page }}>
+              <ShopButton offer={offer} variant="small" ctx={ctx("ranking_row")}>
                 <span className="sr-only">Shop {player.name} Jerseys</span><span aria-hidden="true">Shop</span>
               </ShopButton>
             )}
-            {offer && <AmazonButton compact query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_row_amazon", page }} />}
             <span className="rchev" aria-hidden="true" />
             <span className="sr-only">Show details</span>
           </span>
@@ -70,20 +87,21 @@ export function RankingCard({ ranking, rank, playerId, leagueName, page }: { ran
             <Highlights player={player} />
           </div>
           <div className="shop-col">
-            {offer ? (
-              <ShopButton offer={offer} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card", page }}>
-                {ctaLabel(offer, products[0])}
+            {/* With two or more styles, the style prices replace a second copy of the row's button. */}
+            {chips ?? (offer ? (
+              <ShopButton offer={offer} ctx={ctx("ranking_card")}>
+                {ctaLabel(offer, lead)}
               </ShopButton>
             ) : (
               <p className="shop-note">No verified retailer listing yet.</p>
-            )}
-            {products[0] && offer?.kind === "product" && <PriceTag product={products[0]} />}
-            {offer && <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_amazon", page }} />}
-            {secondary && <AltShop offer={secondary} product={products[0]} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_alt", page }} />}
+            ))}
+            {lead && offer?.kind === "product" && (chips ? <p className="chips-checked">Prices checked {fmtShortDate(lead.lastVerified)}</p> : <PriceTag product={lead} />)}
+            {offer && <AmazonButton query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={ctx("ranking_card_amazon")} />}
+            {secondary && <AltShop offer={secondary} product={lead} ctx={ctx("ranking_card_alt")} />}
             <TrustNote merchant={offer?.merchantName} />
             <HaveJersey name={player.name} league={ranking.league} />
             <Link className="btn-ghost" href={href}>Player profile</Link>
-            {team && player.teamId && <TeamLink team={team} ctx={{ league: ranking.league, playerId: player.id, rank, placement: "ranking_card_team", page }} />}
+            {team && player.teamId && <TeamLink team={team} ctx={ctx("ranking_card_team")} />}
           </div>
         </article>
       </details>
