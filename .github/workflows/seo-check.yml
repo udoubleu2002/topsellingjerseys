@@ -1,0 +1,74 @@
+# Builds the pull request and the branch it targets, crawls both sites (sitemap plus every internal link) and compares
+# them with scripts/seo-snapshot.mjs. The check fails when a page stops returning 200, or its title, canonical, robots
+# directive, H1, structured data or sitemap entry changes, or robots.txt changes. Changed meta descriptions, H2s and
+# removed internal links are listed in the job summary for review but do not fail it.
+#
+# This is a separate workflow from "PR checks" on purpose: the daily-stories auto-merge waits only for "PR checks",
+# so this adds no time to it, and pull requests that only add stories (data/stories/*.json) skip it.
+name: SEO check
+on:
+  pull_request:
+    paths-ignore:
+      - "data/stories/**"
+permissions:
+  contents: read
+concurrency:
+  group: seo-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+        with:
+          path: head
+      - name: Check out the base branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: |
+            head/package-lock.json
+            base/package-lock.json
+      - name: Build the pull request
+        working-directory: head
+        run: npm ci && npm run build
+      - name: Build the base branch
+        working-directory: base
+        run: npm ci && npm run build
+      - name: Start both sites
+        run: |
+          (cd base && nohup npx next start -p 3101 > ../base-server.log 2>&1 &)
+          (cd head && nohup npx next start -p 3102 > ../head-server.log 2>&1 &)
+          for port in 3101 3102; do
+            for i in $(seq 1 90); do curl -sf -o /dev/null "http://localhost:$port/" && break; sleep 1; done
+            curl -sf -o /dev/null "http://localhost:$port/" || { echo "Server on port $port did not start"; cat base-server.log head-server.log; exit 1; }
+          done
+      - name: Crawl both sites
+        # Both crawls use the pull request's copy of the script, so the two snapshots are parsed the same way.
+        run: |
+          node head/scripts/seo-snapshot.mjs crawl http://localhost:3101 base.json
+          node head/scripts/seo-snapshot.mjs crawl http://localhost:3102 head.json
+      - name: Compare SEO elements
+        run: |
+          set +e
+          node head/scripts/seo-snapshot.mjs diff base.json head.json > seo-diff.txt
+          status=$?
+          set -e
+          cat seo-diff.txt
+          {
+            echo "## SEO check: this pull request vs ${{ github.event.pull_request.base.ref }}"
+            echo
+            if [ "$status" -eq 0 ]; then echo "No regressions. Other changes, if any, are listed for review."; else echo "**Regressions found.** Each one below changes what search engines see."; fi
+            echo
+            echo '```'
+            head -n 400 seo-diff.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $status

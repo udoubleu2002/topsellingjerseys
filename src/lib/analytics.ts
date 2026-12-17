@@ -28,12 +28,16 @@ export function setConsent(granted: boolean) {
   else queue.length = 0;
 }
 
+const CLARITY_EVENTS = new Set(["shop_box_view", "affiliate_click", "amazon_click"]);
+
 const allowed = () => !consentRequired() || hasConsent() === true;
 
 function send(item: { event: string; props: Props; ts: number }) {
   // gtag.js reports events sent through gtag("event"); a GTM container would read the dataLayer push instead.
   if (window.gtag) window.gtag("event", item.event, item.props);
   else (window.dataLayer = window.dataLayer || []).push({ event: item.event, ...item.props });
+  // Clarity gets only the shopping steps, as API events, so a Clarity funnel can run from landing page to shop click.
+  if (CLARITY_EVENTS.has(item.event)) window.clarity?.("event", item.event);
   const endpoint = process.env.NEXT_PUBLIC_ANALYTICS_ENDPOINT;
   if (endpoint) {
     const body = JSON.stringify(item);
