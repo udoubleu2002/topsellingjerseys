@@ -79,7 +79,7 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
 }
 
 /**
- * The second-choice retailer under a primary shop button: "Also at Lids: $124.99" for the listing pictured beside it,
+ * The second-choice retailer under a primary shop button: "Compare at Lids: $124.99" for the listing pictured beside it,
  * so the price shown always names the store that charges it.
  */
 export function AltShop({ offer, product, ctx }: { offer: Offer; product?: Product; ctx: TrackContext }) {
@@ -87,7 +87,7 @@ export function AltShop({ offer, product, ctx }: { offer: Offer; product?: Produ
   const was = price && product?.listPrice != null && product.price !== null && product.listPrice > product.price ? money(product.listPrice, product.currency!) : null;
   return (
     <ShopButton offer={offer} variant="alt" ctx={ctx}>
-      Also at {offer.merchantName}{price ? <>: <b>{price}</b>{was && <s>{was}</s>}</> : ""} <span aria-hidden="true">↗</span>
+      Compare at {offer.merchantName}{price ? <>: <b>{price}</b>{was && <s>{was}</s>}</> : ""} <span aria-hidden="true">↗</span>
     </ShopButton>
   );
 }
@@ -106,11 +106,11 @@ export function ctaLabel(offer: Offer, product?: Product, opts: { short?: boolea
     // A verified markdown goes on the button itself: "$89.99 (was $129.99) at Lids". The short form (the phone's sticky
     // bar, where space is tight) leaves the old price to the buy box above.
     const was = !opts.short && product.listPrice != null && product.listPrice > product.price ? ` (was ${usd(product.listPrice)})` : "";
-    return `${usd(product.price)}${was} at ${offer.merchantName}`;
+    return `Shop at ${offer.merchantName} · ${usd(product.price)}${was}`;
   }
-  // Search and team links already say what they open ("Shop Knicks jerseys at Lids"); lead with "See" instead.
+  // Search and team links say what they open: "Shop Knicks jerseys at Lids".
   const what = offer.label.replace(/^(Shop|Search) /, "").replace(new RegExp(` at ${offer.merchantName}$`), "");
-  return `See ${what} at ${offer.merchantName}`;
+  return `Shop ${what} at ${offer.merchantName}`;
 }
 
 export function priceRange(products: Product[]) {

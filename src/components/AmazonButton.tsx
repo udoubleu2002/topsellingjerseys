@@ -5,9 +5,9 @@ import type { TrackContext } from "./ShopButton";
  * Amazon as a second option beside the main (Fanatics) shop button. It links straight to an Amazon search, never
  * through /out/, so the destination is plain. Renders nothing until the Associates tag is set.
  *
- * "link" is the quiet "Also on Amazon" text link used under a shop box's main button, so each box has one main button.
+ * "link" is the quiet "View on Amazon" text link used under a shop box's main button, so each box has one main button.
  * "compact" is the short "Amazon" button for tables and lists; "text" replaces that short label, e.g. "Chiefs jerseys"
- * in an Amazon box. The full button reads "Compare on Amazon" (the wording A/B test is paused; see AmazonAB).
+ * in an Amazon box. The full button also reads "View on Amazon" (the wording A/B test is paused; see AmazonAB).
  */
 export function AmazonButton({ query, ctx, compact = false, link = false, label, text }: { query: string; ctx: TrackContext; compact?: boolean; link?: boolean; label: string; text?: string }) {
   const href = amazonSearchUrl(query);
@@ -30,7 +30,7 @@ export function AmazonButton({ query, ctx, compact = false, link = false, label,
       data-placement={ctx.placement}
       data-page={ctx.page}
     >
-      <span aria-hidden="true">{link ? "Also on Amazon" : compact ? (text ?? "Amazon") : "Compare on Amazon"}</span>
+      <span aria-hidden="true">{link || !compact ? "View on Amazon" : (text ?? "Amazon")}</span>
       <span className="amz-arrow" aria-hidden="true">↗</span>
     </a>
   );

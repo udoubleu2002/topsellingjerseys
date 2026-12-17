@@ -94,7 +94,7 @@ export default async function PopularListPage({ params }: Props) {
                         Shop at {offer.merchantName}
                       </a>
                     )}
-                    <AmazonButton compact query={`${e.name} jersey`} label={`Compare ${e.name} jerseys on Amazon`} ctx={{ league: list.id, playerId: e.id, placement: "popular_row_amazon", page: `popular_${list.id}` }} />
+                    <AmazonButton compact query={`${e.name} jersey`} label={`View ${e.name} jerseys on Amazon`} ctx={{ league: list.id, playerId: e.id, placement: "popular_row_amazon", page: `popular_${list.id}` }} />
                   </span>
                 </li>
               );

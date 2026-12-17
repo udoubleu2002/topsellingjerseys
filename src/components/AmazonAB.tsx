@@ -15,7 +15,7 @@ function beacon(a: HTMLElement) {
 
 /**
  * Counts Amazon clicks on the editor desk. The Amazon wording and placement A/B test (amz_copy_v1, amz_place_v1) is
- * paused: at a few sessions a day it could not reach a result, so every visitor sees "Compare on Amazon" beside the
+ * paused: at a few sessions a day it could not reach a result, so every visitor sees "View on Amazon" beside the
  * main button, and no exposure events are sent. The test's code is in git history (commit 92450e8) to restart it
  * once traffic can support it.
  */

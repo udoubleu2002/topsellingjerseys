@@ -118,7 +118,7 @@ export function GuideView({ g }: { g: Guide }) {
             )}
             {amazonEnabled() && (
               <>
-                <AmazonButton query={amzQuery} label={`Compare ${amzQuery} on Amazon`} ctx={{ league: "", playerId: entry?.id ?? "", placement: g.section === "college" ? "college_amazon" : "guide_amazon", page: `${g.section === "college" ? "college" : "guide"}_${g.slug}` }} />
+                <AmazonButton query={amzQuery} label={`View ${amzQuery} on Amazon`} ctx={{ league: "", playerId: entry?.id ?? "", placement: g.section === "college" ? "college_amazon" : "guide_amazon", page: `${g.section === "college" ? "college" : "guide"}_${g.slug}` }} />
                 <p className="disclosure">{AMAZON_DISCLOSURE}</p>
               </>
             )}

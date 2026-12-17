@@ -102,12 +102,12 @@ export default async function ArticlePage({ params }: Props) {
               {offer ? (
                 <>
                   <ShopButton offer={offer} ctx={{ league: league.id, playerId: a.slug, placement: "article_shop", page }}>{a.shopLabel.replace(/\bat Lids\b/, `at ${offer.merchantName}`)}</ShopButton>
-                  <AmazonButton query={`${a.player} jersey`} label={`Compare ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
+                  <AmazonButton query={`${a.player} jersey`} label={`View ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {a.player} jerseys, with every style, size and price they carry.</p>
                 </>
               ) : (
-                <AmazonButton query={`${a.player} jersey`} label={`Compare ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
+                <AmazonButton query={`${a.player} jersey`} label={`View ${a.player} jerseys on Amazon`} ctx={{ league: league.id, playerId: a.slug, placement: "article_amazon", page }} />
               )}
               <p className="disclosure">
                 This page contains affiliate links. We may earn a commission if you make a purchase through our links, at no additional cost to you.{" "}

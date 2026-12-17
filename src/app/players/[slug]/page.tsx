@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { JerseyThumb } from "@/components/HomeBits";
 import { cityOfTeam, cityPath } from "@/lib/cities";
-import { ctaLabel, AltShop, StyleChips } from "@/components/ShopBits";
+import { ctaLabel, AltShop } from "@/components/ShopBits";
 import { getStories, storyPath } from "@/lib/stories";
 import { autoLink, mentionedPlayers, teamHref } from "@/lib/internalLinks";
 import { inline } from "@/lib/articles";
@@ -72,10 +72,15 @@ export default async function PlayerPage({ params }: Props) {
   const latest = getLatestAppearance(player.id);
   const products = getProducts(player.id);
   const isYouth = (p: Product) => productStyle(p).fit === "Youth";
+  const isWomen = (p: Product) => productStyle(p).fit === "Women's";
   const youthProducts = products.filter((p) => p.productType === "jersey" && isYouth(p));
-  // With only youth listings, show them in the main grid rather than an empty one.
-  const adultProducts = youthProducts.length === products.length ? products : products.filter((p) => !isYouth(p));
-  const youthBlock = adultProducts === products ? [] : youthProducts;
+  const womenProducts = products.filter((p) => p.productType === "jersey" && isWomen(p));
+  // Men's and unisex styles are the main comparison; women's and youth get their own lists below it. A player with only
+  // women's or only youth listings shows them as the main list rather than an empty one.
+  const menProducts = products.filter((p) => !isYouth(p) && !isWomen(p));
+  const mainList = menProducts.length ? menProducts : womenProducts.length ? womenProducts : youthProducts;
+  const womenBlock = mainList === womenProducts ? [] : womenProducts;
+  const youthBlock = mainList === youthProducts ? [] : youthProducts;
   // Lead with an adult jersey for the player's current team, on sale first (photo, price, buy button and sticky bar all
   // show the same listing). Youth and women's listings lead only when the player has no men's or unisex jersey.
   const jersey = pickLeadJersey(products, player.teamId);
@@ -144,6 +149,18 @@ export default async function PlayerPage({ params }: Props) {
   const money = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(n);
   // The lead jersey first, then the cheapest; listings without a checked price go last.
   const byLeadThenPrice = (list: Product[]) => [...list].sort((a, b) => (a.id === jersey?.id ? -1 : b.id === jersey?.id ? 1 : (a.price ?? Infinity) - (b.price ?? Infinity)));
+  // The buy box already shows the lead jersey's photo, price and button, so the lists below leave it out.
+  // The feed sometimes lists the same jersey twice under two ids (same title, same price); each shows once.
+  const notLead = (list: Product[]) => {
+    const same = (a: Product, b: Product) => a.title === b.title && a.price === b.price;
+    const rest = primary?.kind === "product" && jersey ? list.filter((p) => !same(p, jersey)) : list;
+    return rest.filter((p, i) => rest.findIndex((q) => same(p, q)) === i);
+  };
+  const mainShown = byLeadThenPrice(notLead(mainList));
+  const womenShown = byLeadThenPrice(notLead(womenBlock));
+  const youthShown = byLeadThenPrice(notLead(youthBlock));
+  const otherCount = mainShown.length + womenShown.length + youthShown.length;
+  const otherKinds = [womenShown.length ? "women's" : "", youthShown.length ? "youth" : ""].filter(Boolean).join(" and ");
   const renderProduct = (p: Product) => {
     const o = productOffer(p);
     const pTeam = getTeam(p.teamId);
@@ -198,24 +215,20 @@ export default async function PlayerPage({ params }: Props) {
               <h2 id="buy-h">Shop {player.name} Jerseys</h2>
               {jersey && primary?.kind === "product" && <p className="buy-prod">{jersey.title}</p>}
               {jersey && primary?.kind === "product" && <PriceTag product={jersey} />}
-              {primary?.kind === "product" && <StyleChips products={products} lead={jersey} teamId={player.teamId} league={league.id} playerId={player.id} rank={latest?.rank} page={page} />}
               {primary ? (
                 <>
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
                     {ctaLabel(primary, jersey)}
                   </ShopButton>
                   {secondary && <AltShop offer={secondary} product={jersey} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_alt", page }} />}
-                  <AmazonButton link query={`${player.name} jersey`} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_amazon", page }} />
+                  <AmazonButton link query={`${player.name} jersey`} label={`View ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_amazon", page }} />
                   <TrustNote merchant={primary.merchantName} />
-                  <GiftNote merchant={primary.merchantName} />
                   {primary.kind === "search" && <p className="shop-note">Opens {primary.merchantName} with every {player.name} jersey style, size and price.</p>}
                 </>
               ) : (
                 <p className="shop-note">No retailer link is available yet.</p>
               )}
-              <HaveJersey name={player.name} league={league.id} />
-              {team && player.teamId && <TeamLink team={team} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_team", page }} />}
-              <PriceAlert playerId={player.id} playerName={player.name} />
+              {otherCount > 0 && <a className="buy-more" href="#shop-h">Compare {otherCount} more {otherCount === 1 ? "style" : "styles"}{otherKinds ? `, including ${otherKinds}` : ""} <span aria-hidden="true">↓</span></a>}
               <AffiliateNote />
             </aside>
             <div className="phero-extra">
@@ -255,11 +268,13 @@ export default async function PlayerPage({ params }: Props) {
               {products.length > 0 && (
                 <p className="shop-note shop-sep">These are listings the retailer carries right now. They are separate from {player.name}&apos;s sales ranking, which comes only from the published sales reports.</p>
               )}
-              {products.length > 1 && <h3 className="compare-h">Compare {player.name} jersey styles</h3>}
+              {products.length > 1 && mainShown.length > 0 && <h3 className="compare-h">Compare {player.name} jersey styles</h3>}
               {products.length > 0 ? (
-                <div className="products">
-                  {byLeadThenPrice(adultProducts).map(renderProduct)}
-                </div>
+                mainShown.length > 0 ? (
+                  <div className="products">{mainShown.map(renderProduct)}</div>
+                ) : products.length === 1 && jersey ? (
+                  <p className="shop-note">The {jersey.title} above is the only {player.name} jersey listing we have checked at {getMerchant(jersey.merchantId)?.name ?? "the retailer"}.</p>
+                ) : null
               ) : (
                 <div className="empty">
                   <p>We have not verified individual product listings for {player.name} yet, so we do not show prices or stock.</p>
@@ -268,16 +283,29 @@ export default async function PlayerPage({ params }: Props) {
                       {search.label}
                     </ShopButton>
                   )}
-                  <AmazonButton query={`${player.name} ${team?.name ?? ""} jersey`.replace(/\s+/g, " ")} label={`Compare ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_empty_amazon", page }} />
+                  <AmazonButton query={`${player.name} ${team?.name ?? ""} jersey`.replace(/\s+/g, " ")} label={`View ${player.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_empty_amazon", page }} />
                 </div>
               )}
-              {youthBlock.length > 0 && (
+              {womenShown.length > 0 && (
+                <div className="youth-block">
+                  <h3 id="women-h">{player.name} women&apos;s jersey</h3>
+                  <p className="shop-note">Women&apos;s cut of {player.name}&apos;s jersey, in women&apos;s sizes. Check the retailer&apos;s size chart before you buy.</p>
+                  <div className="products">{womenShown.map(renderProduct)}</div>
+                </div>
+              )}
+              {youthShown.length > 0 && (
                 <div className="youth-block">
                   <h3 id="youth-h">{player.name} youth jersey</h3>
                   <p className="shop-note">Kids&apos; sizes of {player.name}&apos;s jersey. Youth jerseys use youth sizes (S to XL), not ages, so check the retailer&apos;s size chart.</p>
-                  <div className="products">{youthBlock.map(renderProduct)}</div>
+                  <div className="products">{youthShown.map(renderProduct)}</div>
                 </div>
               )}
+              <div className="shop-extras">
+                {primary && <GiftNote merchant={primary.merchantName} />}
+                {team && player.teamId && <TeamLink team={team} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero_team", page }} />}
+                <PriceAlert playerId={player.id} playerName={player.name} />
+                <HaveJersey name={player.name} league={league.id} />
+              </div>
               {venue && <p className="venue-note">{venue.before}<a href={venue.url}>{venue.linkText}</a>{venue.after}</p>}
               {lost && <p className="venue-note">Into throwbacks? See the stadiums {lost.name} has lost over the years at <a href={lost.url}>LostStadiums</a>.</p>}
               <AffiliateNote />
