@@ -11,8 +11,8 @@ export function PriceTag({ product }: { product: Product }) {
     <p className="price">
       {onSale && <span className="sale-badge">Sale</span>}
       <strong>{money(product.price, product.currency)}</strong>
-      {onSale && <s>{money(product.listPrice!, product.currency)}</s>}
-      <small>Checked {fmtShortDate(product.lastVerified)}</small>
+      {onSale && <s title="Retailer's list price"><span className="sr-only">list price </span>{money(product.listPrice!, product.currency)}</s>}
+      <small>Price checked {fmtShortDate(product.lastVerified)}</small>
     </p>
   );
 }

@@ -27,7 +27,7 @@ export default function PopularJerseysPage() {
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "College & More", href: "/popular-jerseys/" }]} />
         <header className="gd-band">
           <div className="wrap">
-            <p className="gd-kicker">Updated weekly</p>
+            <p className="gd-kicker">Editor&apos;s picks · reordered weekly by reader purchases</p>
             <h1 className="gd-band-h">Soccer, college, WBC &amp; throwback jerseys</h1>
             <p className="gd-band-dek">Each list started with current stars picked by our editors, and every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
           </div>

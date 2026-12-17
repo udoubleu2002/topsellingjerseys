@@ -3,7 +3,7 @@ import { legendJerseyName, legendPagePath } from "@/lib/throwbacks";
 import type { League, Product, Ranking } from "@/lib/schema";
 import { loadStore, getLeagues, getTeamDirectory, getPlayer, getProducts, getTeam, entryTeams, getMerchant } from "@/lib/data";
 import { teamOffer, partnerLink, partnerOffer, type Legend, outPath, productOffer, type Offer, playerOffers } from "@/lib/affiliate";
-import { productStyle, styleTags, productColor } from "@/lib/productStyle";
+import { productStyle, styleTags, productColor, pickLeadJersey } from "@/lib/productStyle";
 import { jerseyImg } from "@/lib/img";
 import { getLegendProduct } from "@/lib/popularLists";
 import { ShopButton, type TrackContext } from "./ShopButton";
@@ -46,7 +46,8 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
   const p = getPlayer(e.playerId)!;
   const { reportTeam } = entryTeams(e, p);
   const jerseys = getProducts(p.id).filter((x) => x.productType === "jersey");
-  const product: Product | undefined = jerseys.find((x) => x.image && x.teamId === (p.teamId ?? e.teamIdAtReport)) ?? jerseys.find((x) => x.image) ?? jerseys[0];
+  // The same lead jersey the home, league and player pages use, so one player never shows two "main" jerseys and prices.
+  const product: Product | undefined = pickLeadJersey(jerseys, p.teamId ?? e.teamIdAtReport) ?? jerseys[0];
   const { primary: offer, secondary } = playerOffers(p, getTeam(p.teamId ?? p.lastTeamId), product);
   const own = offer?.kind === "product";
   if (!offer) return null;
@@ -66,7 +67,7 @@ export function ShopCard({ league, ranking, rank, page, placement }: { league: L
         <span className="shopcard-team">{team?.name ?? p.status}</span>
         {tags.length > 0 && <span className="shopcard-tags">{tags.map((t) => <span key={t}>{t}</span>)}</span>}
         {own && product && <PriceTag product={product} />}
-        {own && (() => { const r = priceRange(jerseys); return r && r.count > 1 ? <span className="shopcard-range">{r.count} styles{r.priced > 1 && r.min !== r.max ? ` · ${money(r.min, "USD")}–${money(r.max, "USD")}` : ""}</span> : null; })()}
+        {own && (() => { const r = priceRange(jerseys); if (!r || r.count < 2) return null; const by = audiencePrices(jerseys); return <span className="shopcard-range">{r.count} styles{by.length > 1 || (by[0] && r.min !== r.max) ? ` · ${by.map((a) => `${a.label} from ${money(a.min, "USD")}`).join(" · ")}` : ""}</span>; })()}
         <span className="shopcard-ret">{own ? `Sold by ${merchant?.name ?? offer.merchantName}` : `Search results at ${merchant?.name ?? offer.merchantName}`}</span>
       </span>
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank, placement, page }}>
@@ -117,6 +118,19 @@ export function priceRange(products: Product[]) {
   if (!priced.length) return null;
   const prices = priced.map((p) => p.price!);
   return { count: products.filter((p) => p.productType === "jersey").length, priced: priced.length, min: Math.min(...prices), max: Math.max(...prices), checked: priced.map((p) => p.lastVerified).sort().at(-1)! };
+}
+
+/**
+ * Lowest checked price per audience, so a range never mixes a youth price with men's ("Men's from $112.49 · Youth from
+ * $109.99"). Listings whose title names no audience count as men's and unisex, the cut most adult shoppers mean.
+ */
+export function audiencePrices(products: Product[]): { label: string; min: number; count: number }[] {
+  const priced = products.filter((p) => p.productType === "jersey" && p.price !== null && p.currency === "USD");
+  const groups: [string, (f: string | null) => boolean][] = [["Men's", (f) => f === null || f === "Men's" || f === "Unisex"], ["Women's", (f) => f === "Women's"], ["Youth", (f) => f === "Youth"]];
+  return groups.flatMap(([label, test]) => {
+    const ps = priced.filter((p) => test(productStyle(p).fit));
+    return ps.length ? [{ label, min: Math.min(...ps.map((p) => p.price!)), count: ps.length }] : [];
+  });
 }
 
 /** Short style name read from the retailer's title: "Men's Royal Game", "Youth Red Alternate". Nothing is guessed. */

@@ -19,6 +19,7 @@ import type { Product } from "@/lib/schema";
 import { jerseyImg } from "@/lib/img";
 import { DealsBar } from "@/components/Deals";
 import { BlackFridayStrip } from "@/components/BlackFridayStrip";
+import { saleTopSellers } from "@/lib/blackFriday";
 import { SideRail } from "@/components/SideRail";
 import { site, abs } from "@/lib/config";
 import { organization, organizationId } from "@/lib/organization";
@@ -51,8 +52,9 @@ export default function Home() {
   });
   const pctOff = (x: Product) => Math.round(100 - (100 * x.price!) / x.listPrice!);
   const seenDeal = new Set<string>();
-  const deals = loadStore().products
-    .filter((x) => !x.flagged && x.productType === "jersey" && x.image && x.playerId && x.currency === "USD" && x.price && x.listPrice && x.price < x.listPrice && !/custom/i.test(x.title))
+  // The same picks as the deals page: markdowns on players from the latest sales lists, men's jerseys first.
+  const deals = leagues.flatMap(({ league }) => saleTopSellers(league, 2).map((x) => x.product))
+    .filter((x) => !x.flagged && x.currency === "USD" && !/custom/i.test(x.title))
     .sort((a, b) => pctOff(b) - pctOff(a))
     .filter((x) => !seenDeal.has(x.playerId!) && !!seenDeal.add(x.playerId!))
     .slice(0, 3);
@@ -85,7 +87,7 @@ export default function Home() {
             <span><b>{leagues.length}</b> leagues</span>
             <span><b>{ranked}</b> ranked players</span>
             <span><b>{reports.length}</b> published reports</span>
-            <span>Lists verified <b>{fmtShortDate(verified)}</b></span>
+            <span>Rankings verified <b>{fmtShortDate(verified)}</b></span>
             {newest && newestLeague && <span className="gd-trust-new">Newest: <Link href={`/${newestLeague.slug}/`}>{newest.title}</Link>, {fmtShortDate(newest.publishedDate)}</span>}
           </div>
         </div>
@@ -110,7 +112,7 @@ export default function Home() {
                 {listThumbs.length > 0 && <span className="pl-thumbs">{listThumbs.map((x) => <img key={x.id} {...jerseyImg(x.image, 96)} alt={x.title} title={`${x.name}, ${x.list}`} width={96} height={96} decoding="async" />)}</span>}
                 <Link href="/popular-jerseys/"><strong>College, soccer &amp; WBC</strong></Link>
                 <span>{listThumbs.length ? `Top picks: ${listThumbs.map((x) => `${x.name} (${x.list})`).join(", ")}` : lists.map((l) => l.name).join(", ")}</span>
-                <small>Updated weekly</small>
+                {(() => { const d = lists.map((l) => l.checkedDate).filter(Boolean).sort().pop(); return <small>Editor's picks, reordered weekly by reader purchases{d ? ` · checked ${fmtShortDate(d)}` : ""}</small>; })()}
               </li>
             )}
             <li style={{ "--lg": "#1f4fa3" } as React.CSSProperties}>

@@ -41,16 +41,16 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const sport = sportFor(slug);
   if (sport) {
     const lead = leagueLegends(sport.league).slice(0, 3).map(legendJerseyName).join(", ");
-    return pageMeta({ title: sport.title, description: `${sport.about}, most searched first: ${lead}. In stock at Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
+    return pageMeta({ title: sport.title, description: `${sport.about}, most searched first: ${lead}. Sold at Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
   }
   const dec = decadeBySlug(slug);
   if (dec) {
-    return pageMeta({ title: dec.title, description: `Vintage ${dec.label.replace(" jerseys", "")} jerseys of the legends, most searched first: ${topLine(decadeLegends(dec.start))}. Throwbacks in stock at Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
+    return pageMeta({ title: dec.title, description: `Vintage ${dec.label.replace(" jerseys", "")} jerseys of the legends, most searched first: ${topLine(decadeLegends(dec.start))}. Throwbacks sold at Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
   }
   const team = teamPageBySlug(slug);
   if (team) {
     const lead = team.legends.slice(0, 3).map((l) => l.name).join(", ");
-    return pageMeta({ title: `Vintage ${team.name} Jerseys: Throwbacks of ${lead}`, description: `Vintage ${team.name} jerseys and retro ${team.nick} throwbacks in stock now: ${team.legends.map((l) => `${l.name} No. ${l.number}`).join(", ")}. At Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
+    return pageMeta({ title: `Vintage ${team.name} Jerseys: Throwbacks of ${lead}`, description: `Vintage ${team.name} jerseys and retro ${team.nick} throwbacks for sale: ${team.legends.map((l) => `${l.name} No. ${l.number}`).join(", ")}. At Fanatics and Lids.`, path: `${THROWBACK_BASE}${slug}/` });
   }
   const l = legendBySlug(slug);
   if (!l) return {};
@@ -109,7 +109,7 @@ function DecadePage({ decade: d }: { decade: Decade }) {
           </div>
         </header>
         <section className="wrap section">
-          <QuickAnswer>The most searched {d.start}s throwback jerseys are {topLine(ls)}{searchesLine(ls)}. Below are {ls.length} legends who played at least three seasons of the {d.start}s, each with a licensed throwback in stock today at Fanatics or Lids.</QuickAnswer>
+          <QuickAnswer>The most searched {d.start}s throwback jerseys are {topLine(ls)}{searchesLine(ls)}. Below are {ls.length} legends who played at least three seasons of the {d.start}s, each with a licensed throwback listed at Fanatics or Lids.</QuickAnswer>
           {sports.map((s) => (
             <div key={s.league} id={`dec-${s.league}`} style={{ marginTop: 26 }}>
               <h2>{d.start}s {s.heading.replace("Vintage ", "")}</h2>
@@ -146,11 +146,11 @@ function TeamPageView({ team }: { team: Team }) {
           <div className="wrap">
             <p className="gd-kicker">Throwbacks · {team.name}</p>
             <h1 className="gd-band-h">{heading}</h1>
-            <p className="gd-band-dek">Retro {team.nick} throwback jerseys of the legends, most searched first. {team.legends.length} legends, each with a jersey in stock today.</p>
+            <p className="gd-band-dek">Retro {team.nick} throwback jerseys of the legends, most searched first. {team.legends.length} legends, each with a licensed throwback listed at Fanatics or Lids.</p>
           </div>
         </header>
         <section className="wrap section">
-          <QuickAnswer>The most searched vintage {team.name} jerseys are {topLine(team.legends)}{searchesLine(team.legends)}. Each one below is a licensed throwback in stock today at Fanatics or Lids.</QuickAnswer>
+          <QuickAnswer>The most searched vintage {team.name} jerseys are {topLine(team.legends)}{searchesLine(team.legends)}. Each one below is a licensed throwback listed at Fanatics or Lids.</QuickAnswer>
           <ol className="shopcards">
             {team.legends.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="shop_legend" />)}
           </ol>
@@ -180,11 +180,11 @@ function LeaguePage({ league, heading, h1, dek }: { league: string; heading: str
           <div className="wrap">
             <p className="gd-kicker">Throwbacks · {getLeagues().find((x) => x.id === league)?.name ?? league.toUpperCase()}</p>
             <h1 className="gd-band-h">{h1}</h1>
-            <p className="gd-band-dek">{dek} {ls.length} legends, most searched first, each with a jersey in stock today.</p>
+            <p className="gd-band-dek">{dek} {ls.length} legends, most searched first, each with a licensed throwback listed at Fanatics or Lids.</p>
           </div>
         </header>
         <section className="wrap section">
-          <QuickAnswer>The most searched {heading.toLowerCase().replace("vintage ", "vintage ").replace(/(nfl|nba|mlb|nhl)/, (m) => m.toUpperCase())} are {topLine(ls)}{searchesLine(ls)}. All {ls.length} legends below have a licensed throwback in stock today at Fanatics or Lids.</QuickAnswer>
+          <QuickAnswer>The most searched {heading.toLowerCase().replace("vintage ", "vintage ").replace(/(nfl|nba|mlb|nhl)/, (m) => m.toUpperCase())} are {topLine(ls)}{searchesLine(ls)}. All {ls.length} legends below have a licensed throwback listed at Fanatics or Lids.</QuickAnswer>
           <ol className="shopcards">
             {ls.map((l) => <LegendCard key={l.slug} legend={l} page={page} placement="shop_legend" />)}
           </ol>
@@ -240,7 +240,7 @@ function LegendPage({ legend: l }: { legend: Legend }) {
               {photo && <img {...jerseyImg(photo.image, 340)} alt={photo.title} width={340} height={340} fetchPriority="high" decoding="async" />}
             </div>
             <div>
-              {photo && <p style={{ marginTop: 0 }}><b>In stock now:</b> {photo.title}</p>}
+              {photo && <p style={{ marginTop: 0 }}><b>Listed at {photo.merchantId === "lids" ? "Lids" : "Fanatics"}:</b> {photo.title}</p>}
               <dl className="legend-facts" style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: "6px 16px", margin: "12px 0 18px" }}>
                 <dt>Team</dt><dd style={{ margin: 0 }}>{l.team}</dd>
                 <dt>Number</dt><dd style={{ margin: 0 }}>{l.number}</dd>

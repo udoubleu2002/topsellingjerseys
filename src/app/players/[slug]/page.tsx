@@ -98,7 +98,7 @@ export default async function PlayerPage({ params }: Props) {
   const intro = playerIntro(seo);
   const faq = [
     ...playerFaq(seo),
-    ...(youthProducts.length ? [{ q: `Does ${player.name} have a youth jersey?`, a: `Yes. ${youthProducts[0].title} is listed at ${getMerchant(youthProducts[0].merchantId)?.name ?? "the retailer"}${youthProducts[0].price !== null ? ` for ${new Intl.NumberFormat("en-US", { style: "currency", currency: youthProducts[0].currency ?? "USD" }).format(youthProducts[0].price)}` : ""} (checked ${fmtShortDate(youthProducts[0].lastVerified)}). The shopping section above links to it with sizes and stock.` }] : []),
+    ...(youthProducts.length ? [{ q: `Does ${player.name} have a youth jersey?`, a: `Yes. ${youthProducts[0].title} is listed at ${getMerchant(youthProducts[0].merchantId)?.name ?? "the retailer"}${youthProducts[0].price !== null ? ` for ${new Intl.NumberFormat("en-US", { style: "currency", currency: youthProducts[0].currency ?? "USD" }).format(youthProducts[0].price)}` : ""} (price checked ${fmtShortDate(youthProducts[0].lastVerified)}). The shopping section above links to it, where you can check sizes and current availability.` }] : []),
   ];
   const url = abs(`/players/${player.slug}/`);
   const ld = {
@@ -156,7 +156,7 @@ export default async function PlayerPage({ params }: Props) {
           {pTeam && p.teamId !== player.teamId && <span className="jersey-team-note">Jersey shows the {pTeam.name}{player.teamId ? `; ${player.name} now plays for the ${team?.name ?? "another team"}` : player.status === "Retired" ? `; ${player.name} has retired` : `; ${player.name} is a ${player.status.toLowerCase()}`}.</span>}
           <PriceTag product={p} />
           <span className="shop-note">
-            {p.availability === "in-stock" ? "In stock" : p.availability === "out-of-stock" ? "Out of stock" : p.availability === "preorder" ? "Preorder" : "Availability not confirmed"}
+            {p.availability === "preorder" ? "Preorder" : `Check sizes and availability at ${getMerchant(p.merchantId)?.name ?? "the retailer"}`}
           </span>
           {o && <ShopButton offer={o} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_products", page }}>Shop at {o.merchantName}</ShopButton>}
         </div>
