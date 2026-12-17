@@ -1,3 +1,4 @@
+import { offerTrackAttrs } from "./ShopButton";
 import Link from "next/link";
 import type { League } from "@/lib/schema";
 import { getAnyTeam, getTeam } from "@/lib/data";
@@ -47,6 +48,7 @@ function OutLink({ offer, at, page, league, playerId, className, children, label
       data-player={playerId}
       data-placement={at}
       data-page={page}
+      {...offerTrackAttrs(offer)}
     >
       {children}
     </a>

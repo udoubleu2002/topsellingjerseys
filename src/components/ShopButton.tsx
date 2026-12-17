@@ -1,5 +1,24 @@
 import type { Offer } from "@/lib/affiliate";
 import { outPath } from "@/lib/affiliate";
+import { productStyle } from "@/lib/productStyle";
+
+/**
+ * What the click was for, as data attributes the analytics listener sends with every retailer click: the team on the
+ * jersey, the listing's name, its cut (Men's, Women's, Youth), its style (edition and tier), the price shown on the page,
+ * and what kind of link it is (a jersey listing, a retailer search, a team store, a promotion). See docs/analytics.md.
+ */
+export function offerTrackAttrs(offer: Offer) {
+  const p = offer.product;
+  const s = p ? productStyle(p) : null;
+  return {
+    "data-team": p?.teamId ?? undefined,
+    "data-product-name": p ? p.title.slice(0, 100) : undefined,
+    "data-fit": s?.fit ?? undefined,
+    "data-style": s ? [s.edition, s.tier].filter(Boolean).join(" ") || undefined : undefined,
+    "data-price": p?.price ?? undefined,
+    "data-category": p ? p.productType : offer.kind,
+  };
+}
 
 export interface TrackContext { league: string; playerId: string; rank?: number; placement: string; page: string }
 
@@ -21,6 +40,7 @@ export function ShopButton({ offer, ctx, children, variant = "primary", promo }:
       data-placement={ctx.placement}
       data-page={ctx.page}
       data-promo={promo}
+      {...offerTrackAttrs(offer)}
     >
       <span className="cta-text">{children}</span>
       {(variant === "primary" || variant === "small" || variant === "price") && (

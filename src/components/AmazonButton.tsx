@@ -24,6 +24,7 @@ export function AmazonButton({ query, ctx, compact = false, link = false, label,
       data-offer={amazonOfferId(query)}
       data-offer-kind="search"
       data-merchant="amazon"
+      data-category="search"
       data-league={ctx.league}
       data-player={ctx.playerId}
       data-rank={ctx.rank}

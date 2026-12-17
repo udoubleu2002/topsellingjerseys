@@ -191,7 +191,7 @@ export default async function PlayerPage({ params }: Props) {
           <div className={`wrap phero-in${jersey?.image ? "" : " no-img"}`} style={{ marginTop: 14 }}>
             {jersey?.image && <ProductImage player={player} team={team} product={jersey} priority />}
             <div className="phero-info">
-              {latest && <p className="eyebrow">No. {latest.rank} on the Top Selling {league.name} Jerseys list</p>}
+              {latest && <p className="eyebrow">{latest.ranking.unofficial ? `No. ${latest.rank} in the ${league.name} Store's Top Sellers order (unofficial)` : `No. ${latest.rank} on the Top Selling ${league.name} Jerseys list`}</p>}
               <h1 className="p-h1" style={{ marginTop: 8 }}>{player.name} <span className="h1-tag">Jersey</span></h1>
               {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "") !== player.name && <p className="p-alt">Also spelled {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "")}</p>}
               <p className="p-meta" style={{ marginTop: 8 }}>
