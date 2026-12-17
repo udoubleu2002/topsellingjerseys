@@ -96,6 +96,8 @@ if (!(await page.textContent(".results"))?.includes("Shohei Ohtani")) fail("sear
 await page.setViewportSize({ width: 390, height: 844 });
 await page.goto(BASE + "/", { waitUntil: "networkidle" });
 await page.click(".mobile-menu summary");
+// Each league is a group in the phone menu (Menu > NBA > All top selling NBA jerseys), so open the NBA group first.
+await page.click('.mobile-panel .mm-league:has(a[href="/top-selling-nba-jerseys/"]) > summary');
 await page.click('.mobile-panel a[href="/top-selling-nba-jerseys/"]');
 await page.waitForURL("**/top-selling-nba-jerseys/");
 

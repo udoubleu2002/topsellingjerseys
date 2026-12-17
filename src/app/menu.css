@@ -6,7 +6,8 @@
 .tm-quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--navy-line); }
 .tm-quick a { align-items: flex-start; background: rgba(255, 255, 255, .03); }
 .tm-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px 18px; padding: 8px 6px 4px; }
-.tm-cols h2 { margin: 6px 0 6px; font: 800 12px/1 var(--f-num); letter-spacing: .14em; text-transform: uppercase; color: #8fa0b8; }
+/* Menu and footer column labels are plain text, not headings, so each page's outline starts with its own H1. */
+.tm-cols .tm-h { margin: 6px 0 6px; font: 800 12px/1 var(--f-num); letter-spacing: .14em; text-transform: uppercase; color: #8fa0b8; }
 .tm-cols ul { list-style: none; margin: 0; padding: 0; }
 .tm-cols li { display: flex; align-items: center; gap: 6px; }
 .top-menu-panel .tm-cols a { flex: 1; padding: 7px 8px; margin-left: -8px; gap: 8px; font: 600 14px/1.25 var(--f-body); color: #e7edf5; }

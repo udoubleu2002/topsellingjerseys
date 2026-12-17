@@ -11,7 +11,7 @@ import { menuCities, menuExplore, menuGuides, menuLeagues, menuShop, type MenuLi
 function MenuColumn({ id, title, links, active }: { id: string; title: string; links: MenuLink[]; active?: string }) {
   return (
     <section aria-labelledby={`tm-h-${id}`}>
-      <h2 id={`tm-h-${id}`}>{title}</h2>
+      <p className="tm-h" id={`tm-h-${id}`}>{title}</p>
       <ul>
         {links.map((x) => (
           <li key={x.href}><Link href={x.href} aria-current={x.active && x.active === active ? "page" : undefined}>{x.label}</Link></li>
@@ -81,7 +81,7 @@ export function SiteHeader({ active }: { active?: string }) {
             </div>
             <div className="tm-cols">
               <section aria-labelledby="tm-h-leagues">
-                <h2 id="tm-h-leagues">Leagues</h2>
+                <p className="tm-h" id="tm-h-leagues">Leagues</p>
                 <ul>
                   {menuLeagues().map(({ league: l, href, report }) => (
                     <li key={l.id} style={{ "--lg": l.accent } as React.CSSProperties}>
