@@ -77,7 +77,7 @@ export function LeaderCard({ league, ranking, priority }: { league: League; rank
         <p className="leader-team">{reportTeam?.name ?? p.status}{now && <span className="leader-now">{now}</span>}</p>
         <p className="leader-date">
           <FreshBadge ranking={ranking} />
-          <span>Published {fmtShortDate(ranking.publishedDate)}</span>
+          <span>{ranking.unofficial ? "Store order checked" : "Published"} {fmtShortDate(ranking.publishedDate)}</span>
         </p>
         <span className="leader-more">Full top {ranking.entries.length} →</span>
       </div>
@@ -148,8 +148,8 @@ export function LeagueTopFive({ league, ranking }: { league: League; ranking: Ra
           <p className="lt5-meta">
             <FreshBadge ranking={ranking} />
             <span>{ranking.publisher}</span>
-            <span><a href={ranking.sourceUrl} target="_blank" rel="noopener">Published {fmtShortDate(ranking.publishedDate)}</a></span>
-            <span>Sales: {ranking.periodStart && ranking.periodEnd ? `${fmtShortDate(ranking.periodStart)} – ${fmtShortDate(ranking.periodEnd)}` : ranking.periodLabel}</span>
+            <span><a href={ranking.sourceUrl} target="_blank" rel="noopener">{ranking.unofficial ? "Checked" : "Published"} {fmtShortDate(ranking.publishedDate)}</a></span>
+            <span>{ranking.unofficial ? "Order" : "Sales"}: {ranking.periodStart && ranking.periodEnd ? `${fmtShortDate(ranking.periodStart)} – ${fmtShortDate(ranking.periodEnd)}` : ranking.periodLabel}</span>
           </p>
         </div>
         <Link className="lt5-more" href={`/${league.slug}/`}>Full {league.name} ranking →</Link>
@@ -204,7 +204,7 @@ export function PlayerRankCard({ league, ranking, rank }: { league: League; rank
         <h3 className="rkc-name"><Link href={`/players/${p.slug}/`}>{p.name}</Link></h3>
         <p className="rkc-team">{reportTeam?.name ?? p.status} · {league.name}{p.position ? ` · ${p.position}` : ""}</p>
         {now && <p className="rkc-now">{now}</p>}
-        <p className="rkc-ctx">No. {rank} of {ranking.entries.length} · {fmtShortDate(ranking.publishedDate)} list</p>
+        <p className="rkc-ctx">No. {rank} of {ranking.entries.length} · {ranking.unofficial ? `unofficial store order, ${fmtShortDate(ranking.publishedDate)}` : `${fmtShortDate(ranking.publishedDate)} list`}</p>
       </div>
       <div className="rkc-acts">
         {offer && (
