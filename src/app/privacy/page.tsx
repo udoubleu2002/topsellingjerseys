@@ -24,12 +24,8 @@ export default function Privacy() {
       <p>Shopping links take you to retailers, mainly Fanatics and Lids, whose own privacy policies apply. We use Impact&apos;s affiliate tracking tag, which may set cookies so a retailer can credit a purchase to this site. The retailers and their affiliate networks, such as Impact and Sovrn Commerce, may record that you arrived from this site.</p>
       <h2>Advertising</h2>
       <p>
-        We show ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to
-        this site and other sites. Google&apos;s advertising cookies let it and its partners serve ads to you based on those visits. You can
-        turn off personalized ads in <a href="https://adssettings.google.com/" rel="noopener">Google&apos;s Ads Settings</a>, and opt out of some
-        other vendors&apos; personalized ads at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Learn more in{" "}
-        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites that use its services</a>.
-        Until you allow it, we ask Google not to use advertising cookies, so the ads you see are not personalized.
+        We do not run Google AdSense or any other ad network, so no ad network sets cookies or tracks you here. The only banners on the
+        site are Lids banners: affiliate shopping links, labeled as ads, that work like the retailer links described above.
       </p>
 
       <h2>Children</h2>

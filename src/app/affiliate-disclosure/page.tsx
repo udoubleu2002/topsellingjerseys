@@ -20,7 +20,7 @@ export default function Disclosure() {
       </ul>
       <p>We are paid through these retailers&apos; affiliate programs and networks, including Impact. We are not otherwise affiliated with, endorsed by or sponsored by Fanatics, Lids or any league or team.</p>
       <h2>Advertising</h2>
-      <p>The site also shows ads, including ads from Google AdSense and Lids banner ads, which are labeled as advertisements.</p>
+      <p>The only ads on the site are Lids banner ads, which are labeled as advertisements. We do not run Google AdSense or any other ad network.</p>
       <h2>What this means</h2>
       <ul>
         <li>Shopping links are marked as sponsored to search engines and open the retailer&apos;s site in a new tab.</li>
