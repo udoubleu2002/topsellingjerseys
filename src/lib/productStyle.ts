@@ -4,7 +4,8 @@ import type { Product } from "./schema";
 export type ProductStyle = { fit: string | null; tier: string | null; edition: string | null };
 
 const TIERS: [RegExp, string][] = [
-  [/\bAuthentic\b|\bElite\b|\bVapor\b/i, "Authentic"],
+  // Nike's NFL "Vapor F.U.S.E. Limited" and "Vapor Untouchable Limited" are Limited jerseys, so "Vapor" alone means the on-field (Elite) cut only when the title does not say Limited.
+  [/\bAuthentic\b|\bElite\b|\bVapor\b(?!.*\bLimited\b)/i, "Authentic"],
   [/\bLimited\b/i, "Limited"],
   [/\bSwingman\b/i, "Swingman"],
   [/\bGame\b/i, "Game"],

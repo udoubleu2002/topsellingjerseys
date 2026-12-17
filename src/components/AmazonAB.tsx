@@ -1,8 +1,5 @@
 "use client";
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
-import { assignVariant, track } from "@/lib/analytics";
-import { AMAZON_AB } from "@/lib/amazon";
 
 const pageType = () => document.querySelector("main")?.getAttribute("data-page-type") ?? "other";
 
@@ -17,31 +14,19 @@ function beacon(a: HTMLElement) {
 }
 
 /**
- * The Amazon button A/B test. Each visitor keeps one wording ("compare" or "prices") and one placement in shop boxes
- * ("beside" the main button or "below" the other links) for every visit. The choice goes on <html> for the CSS and on
- * each button as data-variant, so click events carry it. Each page with Amazon buttons sends one
- * amazon_ab_exposure event, so the click rate of each version is clicks divided by exposures.
+ * Counts Amazon clicks on the editor desk. The Amazon wording and placement A/B test (amz_copy_v1, amz_place_v1) is
+ * paused: at a few sessions a day it could not reach a result, so every visitor sees "Compare on Amazon" beside the
+ * main button, and no exposure events are sent. The test's code is in git history (commit 92450e8) to restart it
+ * once traffic can support it.
  */
 export function AmazonAB() {
-  const pathname = usePathname();
   useEffect(() => {
-    const links = document.querySelectorAll<HTMLElement>("a[data-amz]");
-    if (!links.length) return;
-    const copy = assignVariant(AMAZON_AB.copy.experiment, [...AMAZON_AB.copy.variants]);
-    const place = assignVariant(AMAZON_AB.place.experiment, [...AMAZON_AB.place.variants]);
-    const root = document.documentElement;
-    root.dataset.amzCopy = copy;
-    root.dataset.amzPlace = place;
-    const variant = `${copy}_${place}`;
-    links.forEach((a) => { a.dataset.variant = variant; });
-    track("amazon_ab_exposure", { variant, amz_copy: copy, amz_place: place, page_type: pageType(), buttons: links.length, path: pathname });
-
     const onClick = (ev: MouseEvent) => {
       const a = (ev.target as HTMLElement).closest<HTMLElement>("a[data-amz]");
       if (a) beacon(a);
     };
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
-  }, [pathname]);
+  }, []);
   return null;
 }

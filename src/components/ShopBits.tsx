@@ -166,7 +166,31 @@ export function StyleChips({ products, lead, teamId, league, playerId, rank, pag
         })}
       </div>
       {rows.length > max && <a className="style-chips-more" href={moreHref}>See all {rows.length} styles</a>}
+      <TierGuide league={league} products={rows.slice(0, max).map((r) => r.p)} />
     </div>
+  );
+}
+
+/** What the NFL tiers mean, from the fit guide's own table (data/guides.json, do-nfl-jerseys-run-big). */
+const NFL_TIERS: [string, string][] = [
+  ["Game", "loose, relaxed fit, printed numbers"],
+  ["Limited", "standard fit, stitched twill numbers"],
+  ["Authentic", "the Elite cut: standard fit, sewn twill, on-field details"],
+];
+
+/**
+ * "Which style?" under the chips, only when the chips show two or more NFL tiers (Game and Limited, say), so a
+ * shopper sees why the prices differ. Other leagues have no tier text on the site yet, so they get nothing.
+ */
+function TierGuide({ league, products }: { league: string; products: Product[] }) {
+  if (league !== "nfl") return null;
+  const tiers = new Set(products.map((p) => productStyle(p).tier));
+  const shown = NFL_TIERS.filter(([t]) => tiers.has(t));
+  if (shown.length < 2) return null;
+  return (
+    <p className="style-chips-guide">
+      <b>Which style?</b> {shown.map(([t, d]) => `${t}: ${d}`).join(". ")}. <Link href="/guides/do-nfl-jerseys-run-big/">How Nike jerseys fit</Link>
+    </p>
   );
 }
 
