@@ -248,7 +248,7 @@ function LegendPage({ legend: l }: { legend: Legend }) {
                 <dt>League</dt><dd style={{ margin: 0 }}>{league?.name ?? l.league.toUpperCase()}</dd>
               </dl>
               {offer && <div style={{ maxWidth: 340 }}><ShopButton offer={offer} ctx={ctx}>{`Shop ${l.name} ${nick} jerseys at ${offer.merchantName}`}</ShopButton></div>}
-              <div style={{ maxWidth: 340, marginTop: 8 }}><AmazonButton query={`${l.name} ${nick} throwback jersey`} label={`Compare ${l.name} throwback jerseys on Amazon`} ctx={{ ...ctx, placement: "legend_page_amazon" }} /></div>
+              <div style={{ maxWidth: 340, marginTop: 8 }}><AmazonButton query={`${l.name} ${nick} throwback jersey`} label={`View ${l.name} throwback jerseys on Amazon`} ctx={{ ...ctx, placement: "legend_page_amazon" }} /></div>
               {second && <div style={{ marginTop: 8 }}><AltShop offer={second} ctx={ctx} /></div>}
               {THROWBACK_LINES[l.league] && <p style={{ marginTop: 18, maxWidth: 620 }}>{THROWBACK_LINES[l.league]}</p>}
             </div>

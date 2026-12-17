@@ -124,7 +124,7 @@ export function CityList({ rows, page, at, showLeague, start = 1 }: { rows: City
                   <span className="cta-text">Shop</span>
                 </OutLink>
               )}
-              {offer && <AmazonButton compact query={`${r.player.name} jersey`} label={`Compare ${r.player.name} jerseys on Amazon`} ctx={{ league: r.ranking.league, playerId: r.player.id, rank: r.rank, placement: `${at}_amazon`, page }} />}
+              {offer && <AmazonButton compact query={`${r.player.name} jersey`} label={`View ${r.player.name} jerseys on Amazon`} ctx={{ league: r.ranking.league, playerId: r.player.id, rank: r.rank, placement: `${at}_amazon`, page }} />}
             </span>
           </li>
         );

@@ -14,8 +14,8 @@ export default function Disclosure() {
       <h2>Our retail partners</h2>
       <ul>
         <li><strong>Fanatics</strong> is our main retail partner. Most shop buttons open Fanatics, the official online store of the major leagues.</li>
-        <li><strong>Lids</strong> is our second retail partner. Many jerseys show an &ldquo;Also at Lids&rdquo; link beside the Fanatics button, and the jersey photos and prices we show come from Lids listings, so a price always names Lids as the store that charges it. Lids banner ads, Lids deal codes and our holiday jersey deals page are Lids offers.</li>
-        {amazonEnabled() && <li><strong>Amazon</strong>: many jerseys also show a &ldquo;Compare on Amazon&rdquo; link that opens an Amazon search for that player. {AMAZON_DISCLOSURE} We do not show Amazon prices; Amazon shows the current price on its own site.</li>}
+        <li><strong>Lids</strong> is our second retail partner. Many jerseys show a &ldquo;Compare at Lids&rdquo; link beside the Fanatics button, and the jersey photos and prices we show come from Lids listings, so a price always names Lids as the store that charges it. Lids banner ads, Lids deal codes and our holiday jersey deals page are Lids offers.</li>
+        {amazonEnabled() && <li><strong>Amazon</strong>: many jerseys also show a &ldquo;View on Amazon&rdquo; link that opens an Amazon search for that player. {AMAZON_DISCLOSURE} We do not show Amazon prices; Amazon shows the current price on its own site.</li>}
         <li>A few links, such as our vintage jerseys link, go through other affiliate networks, including Sovrn Commerce.</li>
       </ul>
       <p>We are paid through these retailers&apos; affiliate programs and networks, including Impact. We are not otherwise affiliated with, endorsed by or sponsored by Fanatics, Lids or any league or team.</p>

@@ -143,12 +143,12 @@ export default async function StoryPage({ params }: Props) {
               {offer ? (
                 <>
                   <ShopButton offer={offer} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_shop", page }} variant={jersey ? "ghost" : "primary"}>{s.shopLabel.replace(/\bat (Lids|Fanatics)\b/, `at ${offer.merchantName}`)}</ShopButton>
-                  <AmazonButton query={`${subjectPlayer?.name ?? s.subject} jersey`} label={`Compare ${s.subject} jerseys on Amazon`} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_amazon", page }} />
+                  <AmazonButton query={`${subjectPlayer?.name ?? s.subject} jersey`} label={`View ${s.subject} jerseys on Amazon`} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_amazon", page }} />
                   <TrustNote merchant={offer.merchantName} />
                   <p className="shop-note">Opens {offer.merchantName} search results for {s.subject} jerseys, with every style, size and price they carry.</p>
                 </>
               ) : (
-                <AmazonButton query={`${subjectPlayer?.name ?? s.subject} jersey`} label={`Compare ${s.subject} jerseys on Amazon`} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_amazon", page }} />
+                <AmazonButton query={`${subjectPlayer?.name ?? s.subject} jersey`} label={`View ${s.subject} jerseys on Amazon`} ctx={{ league: league.id, playerId: s.playerId ?? s.slug, placement: "story_amazon", page }} />
               )}
               <p className="disclosure">
                 This page contains affiliate links. We may earn a commission if you make a purchase through our links, at no additional cost to you.{" "}
