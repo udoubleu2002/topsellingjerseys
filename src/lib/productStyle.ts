@@ -29,3 +29,23 @@ const COLORS = /\b(Midnight Green|Kelly Green|Powder Blue|Light Blue|Columbia Bl
 export function productColor(title: string): string | null {
   return title.match(COLORS)?.[1] ?? null;
 }
+
+/**
+ * The jersey a player's page leads with (photo, price, main button and sticky bar). Adult sizes come first, because
+ * most shoppers buy for an adult and a youth price would understate what they pay: men's and unisex, then women's,
+ * then youth. Within that, a listing with a verified markdown wins, then the lowest checked price. Listings for the
+ * player's current team, with a photo and a price, are preferred; the rest are used only when none qualify.
+ */
+export function pickLeadJersey<P extends Pick<Product, "title" | "edition" | "productType" | "teamId" | "price" | "listPrice" | "image">>(products: P[], teamId?: string | null): P | undefined {
+  const jerseys = products.filter((p) => p.productType === "jersey");
+  const current = jerseys.filter((p) => p.teamId === teamId);
+  const pool = current.length ? current : jerseys;
+  const fitRank = (p: P) => { const f = productStyle(p).fit; return f === "Youth" ? 2 : f === "Women's" ? 1 : 0; };
+  const onSale = (p: P) => (p.price !== null && p.listPrice != null && p.listPrice > p.price ? 0 : 1);
+  const ranked = [...pool].sort((a, b) =>
+    (a.image && a.price !== null ? 0 : 1) - (b.image && b.price !== null ? 0 : 1)
+    || fitRank(a) - fitRank(b)
+    || onSale(a) - onSale(b)
+    || (a.price ?? Infinity) - (b.price ?? Infinity));
+  return ranked[0];
+}

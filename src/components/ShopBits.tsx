@@ -99,11 +99,12 @@ const money = (n: number, c: string) => new Intl.NumberFormat("en-US", { style: 
  * The price is the one for the exact listing the button opens, so it matches the page the shopper lands on.
  * Without a checked price it names the store instead.
  */
-export function ctaLabel(offer: Offer, product?: Product) {
+export function ctaLabel(offer: Offer, product?: Product, opts: { short?: boolean } = {}) {
   if (offer.kind === "product" && product && product.price !== null && product.currency === "USD") {
     const usd = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(n);
-    // A verified markdown goes on the button itself: "$89.99 (was $129.99) at Lids".
-    const was = product.listPrice != null && product.listPrice > product.price ? ` (was ${usd(product.listPrice)})` : "";
+    // A verified markdown goes on the button itself: "$89.99 (was $129.99) at Lids". The short form (the phone's sticky
+    // bar, where space is tight) leaves the old price to the buy box above.
+    const was = !opts.short && product.listPrice != null && product.listPrice > product.price ? ` (was ${usd(product.listPrice)})` : "";
     return `${usd(product.price)}${was} at ${offer.merchantName}`;
   }
   // Search and team links already say what they open ("Shop Knicks jerseys at Lids"); lead with "See" instead.
@@ -118,34 +119,48 @@ export function priceRange(products: Product[]) {
   return { count: products.filter((p) => p.productType === "jersey").length, priced: priced.length, min: Math.min(...prices), max: Math.max(...prices), checked: priced.map((p) => p.lastVerified).sort().at(-1)! };
 }
 
+/** Short style name read from the retailer's title: "Men's Royal Game", "Youth Red Alternate". Nothing is guessed. */
+export function styleName(p: Product) {
+  const s = productStyle(p);
+  return [s.fit, productColor(p.title), s.edition, s.tier].filter(Boolean).join(" ") || "Jersey";
+}
+
 /**
- * Side-by-side comparison of a player's jersey styles at the retailer: style (read from the listing title), team on the
- * jersey, checked price and a tracked link. Cheapest first; listings without a checked price go last and show no price.
+ * The player's jersey styles as buttons in the buy box, the lead jersey first, then by price. Each opens that exact
+ * listing, so the price on the chip is the price on the retailer's page. Shown only with two or more priced styles.
  */
-export function StyleCompare({ products, playerName, league, playerId, rank, page }: { products: Product[]; playerName: string; league: string; playerId: string; rank?: number; page: string }) {
-  const jerseys = products.filter((p) => p.productType === "jersey");
+export function StyleChips({ products, lead, teamId, league, playerId, rank, page, max = 4 }: { products: Product[]; lead?: Product; teamId?: string | null; league: string; playerId: string; rank?: number; page: string; max?: number }) {
+  const jerseys = products.filter((p) => p.productType === "jersey" && p.price !== null && p.currency && (!teamId || p.teamId === teamId));
   if (jerseys.length < 2) return null;
-  const rows = jerseys
-    .map((p) => ({ p, s: productStyle(p), o: productOffer(p), team: getTeam(p.teamId) }))
-    .filter((r) => r.o)
-    .sort((a, b) => (a.p.price ?? Infinity) - (b.p.price ?? Infinity));
+  const rows = [...jerseys]
+    .sort((a, b) => (a.id === lead?.id ? -1 : b.id === lead?.id ? 1 : a.price! - b.price!))
+    .map((p) => ({ p, o: productOffer(p), name: styleName(p) }))
+    .filter((r) => r.o);
+  // Two listings can read the same ("Men's Royal Game"); add the words only one of them has ("Team", "Player").
+  const base = new Map(rows.map((r) => [r, r.name]));
+  for (const r of rows) {
+    const twins = rows.filter((x) => base.get(x) === base.get(r));
+    if (twins.length < 2) continue;
+    const words = (t: string) => new Set(t.toLowerCase().split(/[^a-z']+/).filter(Boolean));
+    const others = twins.filter((x) => x !== r).map((x) => words(x.p.title));
+    const own = r.p.title.split(/\s+/).filter((w) => /^[A-Za-z]/.test(w) && others.every((o) => !o.has(w.toLowerCase())) && !/jersey|nike|men's|women's|youth/i.test(w));
+    if (own.length) r.name = `${r.name} (${own.slice(0, 2).join(" ")})`;
+  }
   return (
-    <div className="compare">
-      <table className="compare-t">
-        <caption>Compare {playerName} jersey styles</caption>
-        <thead><tr><th scope="col">Style</th><th scope="col">Jersey team</th><th scope="col">Price</th><th scope="col"><span className="sr-only">Shop</span></th></tr></thead>
-        <tbody>
-          {rows.map(({ p, s, o, team }) => (
-            <tr key={p.id}>
-              <th scope="row">{[productColor(p.title), s.edition, s.tier, s.fit].filter(Boolean).join(" · ") || "Jersey"}</th>
-              <td>{team?.name ?? ""}</td>
-              <td>{p.price !== null && p.currency ? <b>{money(p.price, p.currency)}</b> : <span className="muted">See retailer</span>}</td>
-              <td><ShopButton offer={o!} variant="small" ctx={{ league, playerId, rank, placement: "player_compare", page }}>{o!.merchantName}</ShopButton></td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <p className="shop-note">Prices as checked on the date shown on each listing below; the retailer&apos;s price at checkout wins. Styles come from the retailer&apos;s own product titles.</p>
+    <div className="style-chips">
+      <p className="style-chips-h">Choose a style · {rows.length} at {rows[0].o!.merchantName}</p>
+      <div className="style-chips-list">
+        {rows.slice(0, max).map(({ p, o, name }) => {
+          const sale = p.listPrice != null && p.listPrice > p.price!;
+          return (
+            <ShopButton key={p.id} offer={o!} variant="chip" ctx={{ league, playerId, rank, placement: p.id === lead?.id ? "player_style_chip_lead" : "player_style_chip", page }}>
+              <b>{name}</b>
+              <span className={sale ? "chip-price is-sale" : "chip-price"}>{money(p.price!, p.currency!)}{sale && <s>{money(p.listPrice!, p.currency!)}</s>}</span>
+            </ShopButton>
+          );
+        })}
+      </div>
+      {rows.length > max && <a className="style-chips-more" href="#shop-h">See all {rows.length} styles</a>}
     </div>
   );
 }

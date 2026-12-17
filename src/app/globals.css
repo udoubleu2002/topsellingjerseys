@@ -2703,3 +2703,40 @@ html[data-amz-place="below"] .buybox > .disclosure { order: 60; }
   .sbox:hover .sbox-sig { animation: sbox-sign 1.4s ease-out; }
 }
 @keyframes sbox-sign { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+
+/* Player buy box: the lead listing's name, then its styles as buttons with prices (StyleChips). */
+.buy-prod { margin: 0; font-weight: 700; font-size: 15px; line-height: 1.3; }
+.style-chips { display: grid; gap: 8px; }
+.style-chips-h { margin: 0; font-size: 13px; font-weight: 700; color: var(--muted); }
+.style-chips-list { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.style-chip { display: block; padding: 8px 10px; min-height: 44px; border: 1px solid var(--line-2); border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 13px; line-height: 1.25; background: var(--surface-2); }
+.style-chip:hover { border-color: var(--gold); }
+.style-chip:first-child { border: 2px solid var(--gold); }
+.style-chip .cta-text { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.style-chip .chip-price { white-space: nowrap; text-align: right; }
+.style-chip b { font-weight: 700; }
+.chip-price { font-family: var(--f-num); font-weight: 700; font-size: 15px; }
+.chip-price.is-sale { color: #ff6b6b; }
+.chip-price s { margin-left: 6px; color: var(--muted); font-family: var(--f-body); font-weight: 400; font-size: 12px; }
+.style-chips-more { font-size: 13px; font-weight: 700; }
+.compare-h { margin: 4px 0 0; font: 700 18px/1.2 var(--f-head); text-transform: uppercase; letter-spacing: .03em; }
+.product-style { font-size: 15px; }
+.product-title { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.nb-price { color: var(--gold); font-family: var(--f-num); }
+
+/* Player pages on phones: the price and buy button come right after the name; the intro and facts follow the buy box.
+   CSS order only, so the HTML (and what search engines read) keeps today's order. */
+@media (max-width: 640px) {
+  [data-page-type="player"] .phero-in { display: flex; flex-direction: column; }
+  [data-page-type="player"] .phero-info { display: contents; }
+  [data-page-type="player"] .phero-in > .pframe, [data-page-type="player"] .phero-in .pframe.photo { order: 0; align-self: center; max-width: 130px; }
+  [data-page-type="player"] .phero-info > .eyebrow, [data-page-type="player"] .phero-info > .p-h1,
+  [data-page-type="player"] .phero-info > .p-alt, [data-page-type="player"] .phero-info > .p-meta { order: 1; }
+  [data-page-type="player"] .phero-in > .buybox { order: 2; }
+  [data-page-type="player"] .phero-info > .p-intro, [data-page-type="player"] .phero-info > .p-overview { order: 3; }
+  [data-page-type="player"] .phero-info > .facts { order: 4; }
+  [data-page-type="player"] .phero-in > .phero-extra { order: 5; }
+  [data-page-type="player"] .products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  [data-page-type="player"] .product-body { padding: 10px; font-size: 13px; }
+  [data-page-type="player"] .product .btn-shop { min-height: 40px; font-size: 13px; padding: 8px; }
+}

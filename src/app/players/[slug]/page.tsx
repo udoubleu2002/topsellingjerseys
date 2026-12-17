@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { JerseyThumb } from "@/components/HomeBits";
 import { cityOfTeam, cityPath } from "@/lib/cities";
-import { StyleCompare, priceRange, ctaLabel, AltShop } from "@/components/ShopBits";
+import { ctaLabel, AltShop, StyleChips } from "@/components/ShopBits";
 import { getStories, storyPath } from "@/lib/stories";
 import { autoLink, mentionedPlayers, teamHref } from "@/lib/internalLinks";
 import { inline } from "@/lib/articles";
@@ -17,7 +17,7 @@ import { ShopButton } from "@/components/ShopButton";
 import { AmazonButton } from "@/components/AmazonButton";
 import { AffiliateNote } from "@/components/RankingHeader";
 import { PriceTag } from "@/components/PriceTag";
-import { productStyle, styleTags } from "@/lib/productStyle";
+import { productStyle, productColor, pickLeadJersey } from "@/lib/productStyle";
 import { venueLine, lostStadiums } from "@/lib/stadiumLinks";
 import { TrustNote } from "@/components/TrustNote";
 import { GiftNote } from "@/components/GiftNote";
@@ -76,12 +76,9 @@ export default async function PlayerPage({ params }: Props) {
   // With only youth listings, show them in the main grid rather than an empty one.
   const adultProducts = youthProducts.length === products.length ? products : products.filter((p) => !isYouth(p));
   const youthBlock = adultProducts === products ? [] : youthProducts;
-  // Lead with the lowest-priced jersey for the player's current team (photo, price and buy button all show the same
-  // listing), so the button's price is the "from" price shoppers see in the style comparison.
-  const jerseys = products.filter((p) => p.productType === "jersey");
-  const current = jerseys.filter((p) => p.teamId === player.teamId);
-  const pool = current.length ? current : jerseys;
-  const jersey = [...pool].filter((p) => p.price !== null && p.image).sort((a, b) => a.price! - b.price!)[0] ?? pool[0];
+  // Lead with an adult jersey for the player's current team, on sale first (photo, price, buy button and sticky bar all
+  // show the same listing). Youth and women's listings lead only when the player has no men's or unisex jersey.
+  const jersey = pickLeadJersey(products, player.teamId);
   const { primary, secondary } = playerOffers(player, team, jersey);
   const search = searchOffer(player, team);
   const page = `player_${player.id}`;
@@ -144,30 +141,24 @@ export default async function PlayerPage({ params }: Props) {
   const venue = venueLine(player);
   const throwbackTeam = player.teamId ?? player.lastTeamId;
   const lost = products.some((p) => productStyle(p).edition === "Throwback") && throwbackTeam ? lostStadiums(cityOfTeam(throwbackTeam)?.slug) : null;
-  const range = priceRange(products);
   const money = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(n);
+  // The lead jersey first, then the cheapest; listings without a checked price go last.
+  const byLeadThenPrice = (list: Product[]) => [...list].sort((a, b) => (a.id === jersey?.id ? -1 : b.id === jersey?.id ? 1 : (a.price ?? Infinity) - (b.price ?? Infinity)));
   const renderProduct = (p: Product) => {
     const o = productOffer(p);
-    const tags = styleTags(productStyle(p));
     const pTeam = getTeam(p.teamId);
     return (
       <article className="product" key={p.id}>
         <ProductImage player={player} team={team} product={p} />
         <div className="product-body">
-          <strong>{p.title}</strong>
-          {(tags.length > 0 || pTeam) && (
-            <span className="style-tags">
-              {pTeam && <span className="style-tag">{pTeam.name}</span>}
-              {tags.map((t) => <span key={t} className="style-tag">{t}</span>)}
-            </span>
-          )}
+          <strong className="product-style">{[productColor(p.title), productStyle(p).edition, productStyle(p).tier, productStyle(p).fit].filter(Boolean).join(" · ") || "Jersey"}</strong>
+          <span className="product-title">{p.title}</span>
           {pTeam && p.teamId !== player.teamId && <span className="jersey-team-note">Jersey shows the {pTeam.name}{player.teamId ? `; ${player.name} now plays for the ${team?.name ?? "another team"}` : player.status === "Retired" ? `; ${player.name} has retired` : `; ${player.name} is a ${player.status.toLowerCase()}`}.</span>}
-          {p.price !== null && p.currency && <span>{new Intl.NumberFormat("en-US", { style: "currency", currency: p.currency }).format(p.price)}</span>}
+          <PriceTag product={p} />
           <span className="shop-note">
             {p.availability === "in-stock" ? "In stock" : p.availability === "out-of-stock" ? "Out of stock" : p.availability === "preorder" ? "Preorder" : "Availability not confirmed"}
-            {" · "}checked {fmtShortDate(p.lastVerified)}
           </span>
-          {o && <ShopButton offer={o} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_products", page }}>View at {o.merchantName}</ShopButton>}
+          {o && <ShopButton offer={o} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_products", page }}>Shop at {o.merchantName}</ShopButton>}
         </div>
       </article>
     );
@@ -182,7 +173,7 @@ export default async function PlayerPage({ params }: Props) {
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: `Top Selling ${league.name} Jerseys`, href: `/${league.slug}/` }, { name: player.name, href: `/players/${player.slug}/` }]} />
           <div className={`wrap phero-in${jersey?.image ? "" : " no-img"}`} style={{ marginTop: 14 }}>
             {jersey?.image && <ProductImage player={player} team={team} product={jersey} priority />}
-            <div>
+            <div className="phero-info">
               {latest && <p className="eyebrow">No. {latest.rank} on the Top Selling {league.name} Jerseys list</p>}
               <h1 className="p-h1" style={{ marginTop: 8 }}>{player.name} <span className="h1-tag">Jersey</span></h1>
               {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "") !== player.name && <p className="p-alt">Also spelled {player.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "")}</p>}
@@ -205,10 +196,9 @@ export default async function PlayerPage({ params }: Props) {
             </div>
             <aside className="buybox" aria-labelledby="buy-h">
               <h2 id="buy-h">Shop {player.name} Jerseys</h2>
+              {jersey && primary?.kind === "product" && <p className="buy-prod">{jersey.title}</p>}
               {jersey && primary?.kind === "product" && <PriceTag product={jersey} />}
-              {range && range.count > 1 && (
-                <p className="buy-range">{range.count} jersey styles{range.priced > 1 && range.min !== range.max ? `, ${money(range.min)} to ${money(range.max)}` : ""} · <a href="#shop-h">compare</a></p>
-              )}
+              {primary?.kind === "product" && <StyleChips products={products} lead={jersey} teamId={player.teamId} league={league.id} playerId={player.id} rank={latest?.rank} page={page} />}
               {primary ? (
                 <>
                   <ShopButton offer={primary} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "player_hero", page }}>
@@ -265,10 +255,10 @@ export default async function PlayerPage({ params }: Props) {
               {products.length > 0 && (
                 <p className="shop-note shop-sep">These are listings the retailer carries right now. They are separate from {player.name}&apos;s sales ranking, which comes only from the published sales reports.</p>
               )}
-              <StyleCompare products={products} playerName={player.name} league={league.id} playerId={player.id} rank={latest?.rank} page={page} />
+              {products.length > 1 && <h3 className="compare-h">Compare {player.name} jersey styles</h3>}
               {products.length > 0 ? (
                 <div className="products">
-                  {adultProducts.map(renderProduct)}
+                  {byLeadThenPrice(adultProducts).map(renderProduct)}
                 </div>
               ) : (
                 <div className="empty">
@@ -357,7 +347,7 @@ export default async function PlayerPage({ params }: Props) {
                 <h2 id="nb-h">Near {player.name} on the {league.name} list</h2>
                 <ul className="linklist">
                   {neighbors.map(({ p, rank }) => (
-                    <li key={p.id}><Link className="has-thumb" href={`/players/${p.slug}/`}><JerseyThumb player={p} teamId={p.teamId} size={34} /><span>{p.name}</span><span className="r">No. {rank}</span></Link></li>
+                    <li key={p.id}><Link className="has-thumb" href={`/players/${p.slug}/`}><JerseyThumb player={p} teamId={p.teamId} size={34} /><span>{p.name}</span><span className="r">No. {rank}{(() => { const lj = pickLeadJersey(getProducts(p.id), p.teamId); return lj?.price != null && lj.currency === "USD" ? <> · <b className="nb-price">{money(lj.price)}</b></> : null; })()}</span></Link></li>
                   ))}
                 </ul>
               </section>
@@ -400,7 +390,7 @@ export default async function PlayerPage({ params }: Props) {
           </aside>
         </div>
         <JsonLd data={ld} />
-        {primary && <StickyShop offer={primary} label={ctaLabel(primary, jersey)} name={player.name} sub={`${latest ? `No. ${latest.rank} ` : ""}${league.name} · ${team?.name ?? player.status}`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "sticky_mobile", page }} />}
+        {primary && <StickyShop offer={primary} label={ctaLabel(primary, jersey, { short: true })} name={player.name} sub={`${latest ? `No. ${latest.rank} ` : ""}${league.name} · ${team?.name ?? player.status}`} ctx={{ league: league.id, playerId: player.id, rank: latest?.rank, placement: "sticky_mobile", page }} />}
       </main>
     </>
   );
