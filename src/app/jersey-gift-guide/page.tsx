@@ -165,7 +165,7 @@ export default function GiftGuidePage() {
               <h2 id="gg-throwback" className="sec-h">Throwback jersey gifts: the legends fans search for most</h2>
               <Link className="sec-more" href={THROWBACK_BASE}>All throwback jerseys →</Link>
             </div>
-            <p style={{ margin: "0 0 14px" }}>A retired legend&apos;s jersey never gets traded or goes out of date, which makes it a safe gift for a longtime fan. These are the most searched throwbacks that are in stock now.</p>
+            <p style={{ margin: "0 0 14px" }}>A retired legend&apos;s jersey never gets traded or goes out of date, which makes it a safe gift for a longtime fan. These are the most searched throwbacks, each with a licensed jersey listed at Fanatics or Lids.</p>
             <ol className="shopcards">
               {throwbacks.map((l) => <LegendCard key={l.slug} legend={l} page="gift_guide" placement="gift_legend" />)}
             </ol>

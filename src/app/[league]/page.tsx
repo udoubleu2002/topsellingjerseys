@@ -156,7 +156,7 @@ export default async function LeaguePage({ params }: Props) {
                     <span>{ranking.publisher}</span>
                     <span>Published {fmtShortDate(ranking.publishedDate)}</span>
                     <span>Sales {period(ranking.periodStart, ranking.periodEnd, ranking.periodLabel)}</span>
-                    <span>Checked {fmtShortDate(ranking.lastVerified)}</span>
+                    <span>Ranking verified {fmtShortDate(ranking.lastVerified)}</span>
                   </p>
                 </>
               )}

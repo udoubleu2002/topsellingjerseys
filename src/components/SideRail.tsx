@@ -225,7 +225,7 @@ function RailShop({ league, ranking, page }: { league: League; ranking: Ranking;
         <div>
           <Link className="rail-shop-name" href={`/players/${p.slug}/`}>{p.name}</Link>
           <span className="rail-team">{team?.name}</span>
-          {price && offer.kind === "product" && <span className="rail-shop-price">{price} <small>checked {fmtShortDate(product!.lastVerified)}</small></span>}
+          {price && offer.kind === "product" && <span className="rail-shop-price">{price} <small>price checked {fmtShortDate(product!.lastVerified)}</small></span>}
         </div>
       </div>
       <ShopButton offer={offer} variant="small" ctx={{ league: league.id, playerId: p.id, rank: 1, placement: "rail_shop", page }}>

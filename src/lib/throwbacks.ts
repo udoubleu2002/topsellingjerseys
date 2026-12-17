@@ -107,7 +107,7 @@ export type TeamPage = { teamId: string; name: string; nick: string; league: str
 let teamPages: TeamPage[] | undefined;
 /**
  * Team pages: one for each team in the keyword research ("vintage Dallas Cowboys jerseys") with two or more
- * legends in stock, most searched first.
+ * legends with a listed throwback, most searched first.
  */
 export function getTeamPages(): TeamPage[] {
   return (teamPages ??= teamIds()
@@ -138,13 +138,13 @@ export const DECADES: Decade[] = [
     start: 1990, slug: "90s-jerseys", label: "90s jerseys",
     title: "90s Jerseys: Vintage 1990s NFL, NBA, MLB & NHL Throwbacks",
     h1: "90s jerseys: throwbacks of the 1990s legends",
-    dek: "The decade of Jordan's Bulls, the Cowboys dynasty, Griffey's swing and baggy Champion jerseys. Every 1990s legend with a throwback in stock today, most searched first.",
+    dek: "The decade of Jordan's Bulls, the Cowboys dynasty, Griffey's swing and baggy Champion jerseys. Every 1990s legend with a licensed throwback listed at Fanatics or Lids, most searched first.",
   },
   {
     start: 1980, slug: "80s-jerseys", label: "80s jerseys",
     title: "80s Jerseys: Vintage 1980s NFL, NBA, MLB & NHL Throwbacks",
     h1: "80s jerseys: throwbacks of the 1980s legends",
-    dek: "Magic and Bird, Montana and Payton, Gretzky's Oilers and Bo Jackson's Raiders. Every 1980s legend with a throwback in stock today, most searched first.",
+    dek: "Magic and Bird, Montana and Payton, Gretzky's Oilers and Bo Jackson's Raiders. Every 1980s legend with a licensed throwback listed at Fanatics or Lids, most searched first.",
   },
 ];
 const yearSpan = (years: string) => { const m = years.match(/\d{4}/g); return m ? [Number(m[0]), Number(m[m.length - 1])] : null; };

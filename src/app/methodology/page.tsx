@@ -55,7 +55,7 @@ export default function Methodology() {
       <h2>Three different teams</h2>
       <p>We keep three things apart: the <strong>team in the report</strong> (the team the sales were credited to), the player&apos;s <strong>current verified team</strong> (shown on the player page), and the <strong>team on the jersey being sold</strong> (taken from the retailer&apos;s listing, which can be an earlier team after a trade). Retired players and free agents are labeled as such.</p>
       <h2>Shopping links</h2>
-      <p>Shopping links never influence ranking order. Prices and stock are shown only for listings we have verified, with the date we checked. See the <Link href="/affiliate-disclosure/">affiliate disclosure</Link>.</p>
+      <p>Shopping links never influence ranking order. Prices are shown only for listings we have checked, with the date we checked them. We do not claim a jersey is in stock, because a retailer&apos;s feed does not say which sizes are left; each listing links to the retailer to check sizes and availability. See the <Link href="/affiliate-disclosure/">affiliate disclosure</Link>.</p>
     </InfoPage>
   );
 }

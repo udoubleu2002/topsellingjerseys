@@ -10,6 +10,7 @@ import { cityOfTeam, cityPath } from "@/lib/cities";
 import { topRisers, newEntries, repeatLeaders, getTrends, pageviewTrending } from "@/lib/trending";
 import { ShopButton } from "./ShopButton";
 import { pickLeadJersey } from "@/lib/productStyle";
+import { styleName } from "./ShopBits";
 import { FreshBadge } from "./Freshness";
 import { HaveJersey } from "./HaveJersey";
 
@@ -256,7 +257,7 @@ export function HeroStory({ leagues }: { leagues: { league: League; ranking: Ran
                 </Link>
                 {offer && (
                   <ShopButton offer={offer} variant="price" ctx={{ league: l.id, playerId: p.id, rank: 1, placement: "home_no1", page: "home" }}>
-                    <span className="sr-only">Shop {p.name} jerseys{price ? `, from` : ""} </span>{price ?? "Shop"}
+                    <span className="sr-only">Shop {p.name} {lead && price ? `${styleName(lead)} jersey,` : "jerseys"} </span>{price ?? "Shop"}
                   </ShopButton>
                 )}
               </div>
@@ -269,7 +270,7 @@ export function HeroStory({ leagues }: { leagues: { league: League; ranking: Ran
               const img = <img {...jerseyImg(product.image.url, 560)} alt={product.image.alt} width={560} height={560} loading="eager" fetchPriority="high" decoding="async" />;
               const offer = playerOffer(player, team, product);
               return offer ? (
-                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${player.name} ${team?.name ?? ""} jerseys at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-at="home_hero_photo">{img}<span className="gd-photo-cta">{offer.kind === "product" ? `Shop this jersey${buttonPrice(offer, product) ? ` · ${buttonPrice(offer, product)}` : ""}` : `Shop at ${offer.merchantName}`} <span aria-hidden="true">↗</span></span></a>
+                <a className="gd-photo-link" href={`${outPath(offer.id)}?at=home_hero_photo`} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${player.name} ${team?.name ?? ""} jerseys at ${offer.merchantName}`} data-track="affiliate_click" data-offer={offer.id} data-offer-kind={offer.kind} data-merchant={offer.merchantId} data-player={player.id} data-placement="home_hero_photo" data-page="home">{img}<span className="gd-photo-cta">{offer.kind === "product" ? `Shop this jersey${buttonPrice(offer, product) ? ` · ${buttonPrice(offer, product)}` : ""}` : `Shop at ${offer.merchantName}`} <span aria-hidden="true">↗</span></span></a>
               ) : img;
             })()}
             <figcaption>
@@ -462,7 +463,7 @@ export function LeagueBoard({ league, ranking, n = 10 }: { league: League; ranki
               </span>
               {offer && (
                 <ShopButton offer={offer} variant={price ? "price" : "ghost"} ctx={{ league: league.id, playerId: p.id, rank: e.rank, placement: "home_list", page: "home" }}>
-                  <span className="sr-only">Shop {p.name} jerseys{price ? ", from" : ""} </span><span aria-hidden={price ? undefined : "true"}>{price ?? "Shop"}</span>
+                  <span className="sr-only">Shop {p.name} {product && price ? `${styleName(product)} jersey,` : "jerseys"} </span><span aria-hidden={price ? undefined : "true"}>{price ?? "Shop"}</span>
                 </ShopButton>
               )}
             </li>

@@ -31,7 +31,7 @@ export default function ShopPage() {
           <div className="wrap">
             <p className="gd-kicker">Where to buy</p>
             <h1 className="gd-band-h">Shop the top selling jerseys</h1>
-            <p className="gd-band-dek">The best sellers from each league&apos;s latest published list, with the retailer&apos;s own product photos. Prices show only when we have checked them, and nothing here claims a jersey is in stock.</p>
+            <p className="gd-band-dek">The best sellers from each league&apos;s latest published list, with the retailer&apos;s own product photos. Prices show only when we have checked them. We never claim a jersey is in stock: check sizes and availability at the retailer.</p>
             <nav className="gd-chips" aria-label="Jump to a league">
               {leagues.map(({ league }) => <a key={league.id} href={`#shop-${league.id}`} style={{ "--lg": league.accent } as React.CSSProperties}>{league.name}</a>)}
               <a href="#by-team">By team</a>
