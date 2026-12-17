@@ -2732,9 +2732,13 @@ a.shopcard-art { cursor: pointer; transition: transform .15s ease; } a.shopcard-
   [data-page-type="player"] .phero-info > .p-intro, [data-page-type="player"] .phero-info > .p-overview { order: 3; }
   [data-page-type="player"] .phero-info > .facts { order: 4; }
   [data-page-type="player"] .phero-in > .phero-extra { order: 5; }
-  [data-page-type="player"] .products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  [data-page-type="player"] .product-body { padding: 10px; font-size: 13px; }
-  [data-page-type="player"] .product .btn-shop { min-height: 40px; font-size: 13px; padding: 8px; }
+  /* One jersey per row on phones: photo on the left, the style, price and shop button with the full width on the right. */
+  [data-page-type="player"] .products { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  [data-page-type="player"] .product:has(.pframe.photo) { grid-template-columns: 120px minmax(0, 1fr); }
+  [data-page-type="player"] .product-body { padding: 10px 12px; font-size: 13px; min-width: 0; }
+  [data-page-type="player"] .product-style { font-size: 16px; line-height: 1.2; overflow-wrap: anywhere; }
+  [data-page-type="player"] .product-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  [data-page-type="player"] .product .btn-shop { min-height: 42px; font-size: 14px; padding: 8px 12px; width: 100%; justify-content: center; white-space: nowrap; }
 }
 
 /* Price buttons: the checked price of the exact listing the button opens ("$112.49 ↗"). */
