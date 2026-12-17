@@ -381,7 +381,7 @@ export default async function PlayerPage({ params }: Props) {
               </section>
             )}
             <PopularJerseys league={league.id} exclude={[player.id]} page={page} boxClass="side-box" />
-            {league.id === "nhl" ? <RotatingSlot at="player_side_lids"><LidsAd banner={rectFor(league.id)} at="player_side_lids" /></RotatingSlot> : <AutographBox at="player_side_autograph" />}
+            {league.id === "nhl" ? <RotatingSlot at="player_side_lids"><LidsAd banner={rectFor()} at="player_side_lids" /></RotatingSlot> : <AutographBox at="player_side_autograph" />}
             <section className="side-box">
               <h2>Full ranking</h2>
               <Link className="btn-ghost" href={`/${league.slug}/#rank-${latest?.rank ?? 1}`}>Top Selling {league.name} Jerseys</Link>

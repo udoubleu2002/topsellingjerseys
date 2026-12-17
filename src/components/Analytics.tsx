@@ -66,7 +66,7 @@ export function Analytics({ pageType }: { pageType?: string }) {
       const a = (ev.target as HTMLElement).closest<HTMLElement>("[data-track]");
       if (!a) return;
       const d = a.dataset;
-      track(d.track!, { report: d.report, offer: d.offer, offer_kind: d.offerKind, merchant: d.merchant, league: d.league, player: d.player, rank: d.rank, placement: d.placement, page: d.page, page_type: main?.getAttribute("data-page-type") ?? pageType ?? "other", variant: d.variant, path: pathname });
+      track(d.track!, { report: d.report, offer: d.offer, offer_kind: d.offerKind, merchant: d.merchant, league: d.league, player: d.player, rank: d.rank, placement: d.placement, page: d.page, page_type: main?.getAttribute("data-page-type") ?? pageType ?? "other", variant: d.variant, promo_id: d.promo, path: pathname });
     };
     document.addEventListener("click", onClick);
 

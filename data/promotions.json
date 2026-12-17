@@ -2,8 +2,8 @@
   {
     "id": "fanatics-holiday-2026-12-17",
     "merchantId": "fanatics",
-    "headline": "Flash sale: up to 60% off at Fanatics, last day to ship for Christmas",
-    "details": "Use code JOY for 30% off, with flash deals up to 60% off. Today is the Fanatics holiday shipping cutoff, so order today for Christmas delivery.",
+    "headline": "30% off at Fanatics",
+    "details": "Code JOY takes 30% off. Separate flash deals, which need no code, go up to 60% off. Check delivery dates at checkout.",
     "code": "JOY",
     "url": "https://www.fanatics.com/jerseys-sale-items/d-19330178+os-90+z-994110-2852366771",
     "startDate": "2026-12-17",
@@ -11,13 +11,17 @@
     "leagues": [],
     "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
     "lastVerified": "2026-12-15",
-    "banner": true
+    "banner": true,
+    "scope": "sitewide",
+    "appliesTo": "Fanatics orders",
+    "restrictions": "Fanatics sets the exclusions; check the code's terms at checkout.",
+    "status": "active"
   },
   {
     "id": "fanatics-holiday-2026-12-18",
     "merchantId": "fanatics",
-    "headline": "30% off jerseys at Fanatics today",
-    "details": "Use code CAROL for 30% off jerseys for every team. Today only. The holiday shipping cutoff has passed, so check delivery dates at checkout.",
+    "headline": "30% off jerseys at Fanatics",
+    "details": "Code CAROL takes 30% off jerseys for every team. Today only. Check delivery dates at checkout.",
     "code": "CAROL",
     "url": "https://www.fanatics.com/jerseys/d-31779089+z-9154823-2286919689",
     "startDate": "2026-12-18",
@@ -25,13 +29,17 @@
     "leagues": [],
     "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
     "lastVerified": "2026-12-15",
-    "banner": true
+    "banner": true,
+    "scope": "category",
+    "appliesTo": "Jerseys for every team",
+    "restrictions": "Fanatics sets the exclusions; check the code's terms at checkout.",
+    "status": "active"
   },
   {
     "id": "fanatics-holiday-2026-12-19",
     "merchantId": "fanatics",
-    "headline": "35% off at Fanatics, the best code of the season, up to 60% off",
-    "details": "Use code ELF for 35% off, with deals up to 60% off on jerseys for every team. Ends Monday 12/21. The holiday shipping cutoff has passed, so check delivery dates at checkout.",
+    "headline": "35% off at Fanatics",
+    "details": "Code ELF takes 35% off. Separate deals on jerseys for every team, which need no code, go up to 60% off. Ends Monday 12/21. Check delivery dates at checkout.",
     "code": "ELF",
     "url": "https://www.fanatics.com/jerseys-sale-items/d-19330178+os-90+z-994110-2852366771",
     "startDate": "2026-12-19",
@@ -39,13 +47,17 @@
     "leagues": [],
     "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
     "lastVerified": "2026-12-15",
-    "banner": true
+    "banner": true,
+    "scope": "sitewide",
+    "appliesTo": "Fanatics orders",
+    "restrictions": "Fanatics sets the exclusions; check the code's terms at checkout.",
+    "status": "active"
   },
   {
     "id": "fanatics-doorbusters-2026-12-15",
     "merchantId": "fanatics",
-    "headline": "Fanatics Holiday Doorbusters",
-    "details": "Limited holiday doorbuster deals on jerseys and gifts, while supplies last.",
+    "headline": "Fanatics holiday doorbusters",
+    "details": "Holiday doorbuster prices on jerseys and gifts. No code needed.",
     "code": null,
     "url": "https://www.fanatics.com/c-20868",
     "startDate": "2026-12-15",
@@ -53,6 +65,10 @@
     "leagues": [],
     "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
     "lastVerified": "2026-12-15",
-    "banner": false
+    "banner": false,
+    "scope": "category",
+    "appliesTo": "Selected jerseys and gifts",
+    "restrictions": null,
+    "status": "active"
   }
 ]

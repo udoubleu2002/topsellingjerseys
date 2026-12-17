@@ -196,20 +196,34 @@ export function teamLabel(p: Player): string {
 }
 
 /** Promotions running on the given date (defaults to today in US Eastern time, when retailer codes switch), optionally for one league. */
+/** A promotion verified longer ago than this is not shown, even inside its dates. */
+export const PROMO_MAX_AGE_DAYS = 14;
+
+/** Whether a promotion may be shown at all on `on`: active, landing page checked, and verified recently enough. */
+export function promotionShowable(p: Promotion, on = promoDay()) {
+  return p.status !== "inactive" && p.urlVerified !== false && addDays(p.lastVerified, PROMO_MAX_AGE_DAYS) >= on;
+}
+
 export function getActivePromotions(leagueId?: string, on = promoDay()) {
-  return loadStore().promotions.filter((p) => p.startDate <= on && p.endDate >= on && (!leagueId || p.leagues.length === 0 || p.leagues.includes(leagueId)));
+  return loadStore().promotions.filter((p) => p.startDate <= on && p.endDate >= on && promotionShowable(p, on) && (!leagueId || p.leagues.length === 0 || p.leagues.includes(leagueId)));
 }
 
 /**
- * Promotions running now or starting within `aheadDays`, so a static page built today already carries the next days'
- * codes; the browser shows each only on its own dates (see syncDealsInPage).
+ * The one promotion for the sitewide sale bar on `on`: a promotion marked for the bar (or a sitewide sale with no code),
+ * a code first, then the one that started most recently. Only one ever shows, so the top of the site carries one message.
  */
-export function getScheduledPromotions(leagueId?: string, on = promoDay(), aheadDays = 7) {
-  const until = addDays(on, aheadDays);
-  return loadStore().promotions
-    .filter((p) => p.endDate >= on && p.startDate <= until && (!leagueId || p.leagues.length === 0 || p.leagues.includes(leagueId)))
-    .sort((a, b) => a.startDate.localeCompare(b.startDate));
+export function getPrimaryPromotion(on = promoDay()): Promotion | null {
+  const bar = getActivePromotions(undefined, on).filter((p) => p.banner ?? (!p.code && p.leagues.length === 0));
+  return [...bar].sort((a, b) => Number(!!b.code) - Number(!!a.code) || b.startDate.localeCompare(a.startDate))[0] ?? null;
 }
+
+/** Today's promotions, the sale-bar promotion first, then other codes, then offers that need no code. */
+export function getPromotionsInOrder(leagueId?: string, on = promoDay()): Promotion[] {
+  const primary = getPrimaryPromotion(on);
+  return [...getActivePromotions(leagueId, on)].sort((a, b) =>
+    Number(b.id === primary?.id) - Number(a.id === primary?.id) || Number(!!b.code) - Number(!!a.code) || a.endDate.localeCompare(b.endDate));
+}
+
 
 export type MovementRow = { playerId: string; rank: number; previousRank: number | null; delta: number | null; teamIdAtReport: string | null };
 

@@ -5,6 +5,9 @@ name: Daily Lids deals
 on:
   schedule:
     - cron: "15 11 * * *" # 6:15am US Eastern (standard time)
+    # Just after midnight US Eastern, when promo codes switch days: the commit (prices are re-checked under the new date)
+    # redeploys the site, so the sale bar shows the new day's code within minutes. Pages carry only today's code.
+    - cron: "10 5 * * *" # 12:10am US Eastern (standard time)
   workflow_dispatch:
     inputs:
       deals_only:
