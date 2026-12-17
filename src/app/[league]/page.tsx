@@ -14,7 +14,8 @@ import { TeamRosters } from "@/components/TeamRosters";
 import { Movement } from "@/components/Movement";
 import { JsonLd } from "@/components/JsonLd";
 import { getLeagues, getLeagueBySlug, getCurrentRanking, getRankings, getPlayer, getTeam, getAnyTeam, getProducts, entryTeams } from "@/lib/data";
-import { JerseyArt, rankedJersey } from "@/components/HomeBits";
+import { JerseyArt, rankedJersey, buttonPrice } from "@/components/HomeBits";
+import { pickLeadJersey } from "@/lib/productStyle";
 import { ShopButton } from "@/components/ShopButton";
 import { AmazonButton } from "@/components/AmazonButton";
 import { RankFilter } from "@/components/RankFilter";
@@ -80,9 +81,11 @@ export default async function LeaguePage({ params }: Props) {
   const leadTeam = lead?.reportTeam;
   const leadNumber = lead?.number;
   const leadNow = lead?.now;
-  const leadProduct = leader ? rankedJersey(leader, ranking!.entries[0].teamIdAtReport) : undefined;
-  const leadJersey = leader ? getProducts(leader.id).find((x) => x.productType === "jersey") : undefined;
+  // The same lead jersey as the player page and the ranking rows; the photo shows it when it is in the team the report credited.
+  const leadJersey = leader ? pickLeadJersey(getProducts(leader.id), leader.teamId) : undefined;
+  const leadProduct = leader ? (leadJersey?.image && leadJersey.teamId === ranking!.entries[0].teamIdAtReport ? leadJersey : rankedJersey(leader, ranking!.entries[0].teamIdAtReport)) : undefined;
   const leadOffer = leader ? (playerOffer(leader, getTeam(leader.teamId ?? leader.lastTeamId), leadJersey)) : null;
+  const leadPrice = buttonPrice(leadOffer, leadJersey);
   const filterTeams = ranking
     ? [...new Map(ranking.entries.map((e) => [e.teamIdAtReport, getTeam(e.teamIdAtReport)?.name])).entries()]
         .filter((x): x is [string, string] => !!x[0] && !!x[1])
@@ -168,7 +171,7 @@ export default async function LeaguePage({ params }: Props) {
                   <p className="lg-lead-team">{leadTeam?.name ?? leader.status}{leadNow && <span> · {leadNow}</span>}</p>
                   {leadOffer && (
                     <ShopButton offer={leadOffer} variant="small" ctx={{ league: league.id, playerId: leader.id, rank: 1, placement: "league_hero", page: pageId }}>
-                      Shop this jersey
+                      {leadPrice ? `Shop this jersey · ${leadPrice}` : "Shop this jersey"}
                     </ShopButton>
                   )}
                   <AmazonButton compact query={`${leader.name} jersey`} label={`Compare ${leader.name} jerseys on Amazon`} ctx={{ league: league.id, playerId: leader.id, rank: 1, placement: "league_hero_amazon", page: pageId }} />

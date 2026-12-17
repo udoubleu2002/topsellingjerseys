@@ -2759,3 +2759,30 @@ html[data-amz-place="below"] .buybox > .disclosure { order: 60; }
   .gd-one-row > .gd-one::after { content: none; }
   .gd-one-row > .btn-price { margin: 0 12px 0 0; min-height: 40px; padding: 0 12px; font-size: 15px; }
 }
+
+/* League rows: the checked price of the lead jersey beside the one Shop button, with a sale badge and the regular price
+   when it is lower. The opened row lists the styles (StyleChips) with "Prices checked" under them. */
+.rrow-price { display: inline-grid; justify-items: end; gap: 2px; line-height: 1; text-align: right; }
+.rrow-price b { font: 700 18px/1 var(--f-num); color: var(--ink); letter-spacing: .01em; }
+.rrow-price s { font: 400 12px/1 var(--f-body); color: var(--muted); }
+.rrow-sale { padding: 3px 5px 2px; border-radius: 3px; background: #e5484d; color: #fff; font: 800 10px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; }
+.chips-checked { margin: 0; font-size: 12px; color: var(--muted); }
+.rexp .style-chips { margin-bottom: 2px; }
+@media (max-width: 640px) {
+  /* The name gets the whole line beside the photo, so it is not cut off ("Saquon Barkl…"); team, price and Shop share
+     the line under it, and the open arrow stays at the end. */
+  .rdet > summary.lrow { grid-template-areas: "rank tile name name name chev" "rank tile team price shop chev"; column-gap: 8px; row-gap: 4px; }
+  .rrow.is-top5 .rdet > summary.lrow { grid-template-columns: 28px 52px minmax(0, 1fr) auto auto 10px; }
+  .rrow:not(.is-top5) .rdet > summary.lrow { grid-template-columns: 24px 40px minmax(0, 1fr) auto auto 10px; }
+  .rdet > summary.lrow .rank-move { white-space: nowrap; }
+  .rdet > summary.lrow .lrow-who > span:first-child, .rdet > summary.lrow .lrow-name { white-space: normal; overflow: visible; text-overflow: clip; }
+  .rdet > summary.lrow .lrow-who > span:first-child { align-self: end; }
+  .rdet > summary.lrow .lrow-name { line-height: 1.1; }
+  .rdet > summary.lrow .lrow-team { align-self: center; white-space: normal; overflow: visible; text-overflow: clip; font-size: 12px; }
+  .rdet > summary.lrow .rrow-price { grid-area: price; align-self: center; }
+  .rdet > summary.lrow .rrow-price b { font-size: 15.5px; }
+  .rdet > summary.lrow .btn-shop { grid-area: shop; align-self: center; margin: 0; min-height: 40px; height: 40px; padding: 0 9px; gap: 4px; font-size: 13px; letter-spacing: .04em; }
+  .rdet > summary.lrow .rchev { grid-area: chev; justify-self: center; align-self: center; margin: 0; }
+  /* An opened row starts with the style prices and links; the photo and highlights follow. */
+  .rexp .shop-col { order: -1; margin-top: 4px; }
+}

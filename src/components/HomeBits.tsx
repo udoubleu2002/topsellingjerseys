@@ -10,6 +10,8 @@ import { cityOfTeam, cityPath } from "@/lib/cities";
 import { topRisers, newEntries, repeatLeaders, getTrends, pageviewTrending } from "@/lib/trending";
 import { ShopButton } from "./ShopButton";
 import { pickLeadJersey } from "@/lib/productStyle";
+import { FreshBadge } from "./Freshness";
+import { HaveJersey } from "./HaveJersey";
 
 const usd = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(n);
 
@@ -17,8 +19,6 @@ const usd = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", c
 export function buttonPrice(offer: { kind: string } | null, product?: Product): string | null {
   return offer?.kind === "product" && product && product.price !== null && product.currency === "USD" ? usd(product.price) : null;
 }
-import { FreshBadge } from "./Freshness";
-import { HaveJersey } from "./HaveJersey";
 
 /** A jersey photo for the player, preferring one in the team the report credited (so the image matches the ranking). */
 export function rankedJersey(player: Player, teamId: string | null | undefined): Product | undefined {
