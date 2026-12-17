@@ -194,7 +194,7 @@ export default async function PlayerPage({ params }: Props) {
                 <div><dt>Status</dt><dd>{player.status}</dd></div>
               </dl>
             </div>
-            <aside className="buybox" aria-labelledby="buy-h">
+            <aside className="buybox" aria-labelledby="buy-h" data-impression="shop_box" data-league={league.id} data-player={player.id} data-rank={latest?.rank} data-offer={primary?.id}>
               <h2 id="buy-h">Shop {player.name} Jerseys</h2>
               {jersey && primary?.kind === "product" && <p className="buy-prod">{jersey.title}</p>}
               {jersey && primary?.kind === "product" && <PriceTag product={jersey} />}
