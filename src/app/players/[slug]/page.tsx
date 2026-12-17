@@ -150,7 +150,12 @@ export default async function PlayerPage({ params }: Props) {
   // The lead jersey first, then the cheapest; listings without a checked price go last.
   const byLeadThenPrice = (list: Product[]) => [...list].sort((a, b) => (a.id === jersey?.id ? -1 : b.id === jersey?.id ? 1 : (a.price ?? Infinity) - (b.price ?? Infinity)));
   // The buy box already shows the lead jersey's photo, price and button, so the lists below leave it out.
-  const notLead = (list: Product[]) => (primary?.kind === "product" && jersey ? list.filter((p) => p.id !== jersey.id) : list);
+  // The feed sometimes lists the same jersey twice under two ids (same title, same price); each shows once.
+  const notLead = (list: Product[]) => {
+    const same = (a: Product, b: Product) => a.title === b.title && a.price === b.price;
+    const rest = primary?.kind === "product" && jersey ? list.filter((p) => !same(p, jersey)) : list;
+    return rest.filter((p, i) => rest.findIndex((q) => same(p, q)) === i);
+  };
   const mainShown = byLeadThenPrice(notLead(mainList));
   const womenShown = byLeadThenPrice(notLead(womenBlock));
   const youthShown = byLeadThenPrice(notLead(youthBlock));
