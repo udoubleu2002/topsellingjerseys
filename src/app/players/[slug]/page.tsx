@@ -231,38 +231,11 @@ export default async function PlayerPage({ params }: Props) {
               {otherCount > 0 && <a className="buy-more" href="#shop-h">Compare {otherCount} more {otherCount === 1 ? "style" : "styles"}{otherKinds ? `, including ${otherKinds}` : ""} <span aria-hidden="true">↓</span></a>}
               <AffiliateNote />
             </aside>
-            <div className="phero-extra">
-              <section aria-labelledby="hl-h">
-                <h2 id="hl-h" className="phero-h">Highlights</h2>
-                <ul className="highlights">
-                  {player.highlights.map((h, i) => (
-                    <li key={i}>
-                      {h.text}
-                      {h.source && <> <a className="shop-note" href={h.source} target="_blank" rel="noopener nofollow">Source</a></>}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            </div>
           </div>
         </section>
 
         <div className="wrap cols">
           <div>
-            {profile && (
-              <section className="block profile" aria-labelledby="ab-h">
-                <h2 id="ab-h">About {player.name}</h2>
-                <div className="prose">
-                  {autoLink(profile.intro, { exclude: [`/players/${player.slug}/`], max: 4 }).map((p, i) => <p key={i}>{inline(p).map((part, j) => (part.href ? <Link key={j} href={part.href}>{part.text}</Link> : <span key={j}>{part.text}</span>))}</p>)}
-                  <h3>Why the {player.name} jersey stands out</h3>
-                  <ul className="jersey-points">
-                    {profile.jerseyPoints.map((j) => <li key={j.label}><strong>{j.label}.</strong> {j.text}</li>)}
-                  </ul>
-                  <p>{profile.closing}</p>
-                </div>
-              </section>
-            )}
-
             <section className="block" aria-labelledby="shop-h">
               <h2 id="shop-h">{player.name} jerseys for sale</h2>
               {products.length > 0 && (
@@ -310,6 +283,32 @@ export default async function PlayerPage({ params }: Props) {
               {lost && <p className="venue-note">Into throwbacks? See the stadiums {lost.name} has lost over the years at <a href={lost.url}>LostStadiums</a>.</p>}
               <AffiliateNote />
             </section>
+
+            <section className="block" aria-labelledby="hl-h">
+              <h2 id="hl-h">Highlights</h2>
+              <ul className="highlights">
+                {player.highlights.map((h, i) => (
+                  <li key={i}>
+                    {h.text}
+                    {h.source && <> <a className="shop-note" href={h.source} target="_blank" rel="noopener nofollow">Source</a></>}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            {profile && (
+              <section className="block profile" aria-labelledby="ab-h">
+                <h2 id="ab-h">About {player.name}</h2>
+                <div className="prose">
+                  {autoLink(profile.intro, { exclude: [`/players/${player.slug}/`], max: 4 }).map((p, i) => <p key={i}>{inline(p).map((part, j) => (part.href ? <Link key={j} href={part.href}>{part.text}</Link> : <span key={j}>{part.text}</span>))}</p>)}
+                  <h3>Why the {player.name} jersey stands out</h3>
+                  <ul className="jersey-points">
+                    {profile.jerseyPoints.map((j) => <li key={j.label}><strong>{j.label}.</strong> {j.text}</li>)}
+                  </ul>
+                  <p>{profile.closing}</p>
+                </div>
+              </section>
+            )}
 
             {appearances.length > 0 && <section className="block" aria-labelledby="rh-h">
               <h2 id="rh-h">Ranking history</h2>
