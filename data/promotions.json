@@ -1,23 +1,5 @@
 [
   {
-    "id": "fanatics-holiday-2026-12-17",
-    "merchantId": "fanatics",
-    "headline": "30% off at Fanatics",
-    "details": "Code JOY takes 30% off. Separate flash deals, which need no code, go up to 60% off. Check delivery dates at checkout.",
-    "code": "JOY",
-    "url": "https://www.fanatics.com/jerseys-sale-items/d-19330178+os-90+z-994110-2852366771",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "leagues": [],
-    "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
-    "lastVerified": "2026-12-15",
-    "banner": true,
-    "scope": "sitewide",
-    "appliesTo": "Fanatics orders",
-    "restrictions": "Fanatics sets the exclusions; check the code's terms at checkout.",
-    "status": "active"
-  },
-  {
     "id": "fanatics-holiday-2026-12-18",
     "merchantId": "fanatics",
     "headline": "30% off jerseys at Fanatics",
