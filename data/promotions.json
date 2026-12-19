@@ -1,23 +1,5 @@
 [
   {
-    "id": "fanatics-holiday-2026-12-18",
-    "merchantId": "fanatics",
-    "headline": "30% off jerseys at Fanatics",
-    "details": "Code CAROL takes 30% off jerseys for every team. Today only. Check delivery dates at checkout.",
-    "code": "CAROL",
-    "url": "https://www.fanatics.com/jerseys/d-31779089+z-9154823-2286919689",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "leagues": [],
-    "source": "Fanatics Affiliate Team email, holiday home stretch promos, Dec 15, 2026",
-    "lastVerified": "2026-12-15",
-    "banner": true,
-    "scope": "category",
-    "appliesTo": "Jerseys for every team",
-    "restrictions": "Fanatics sets the exclusions; check the code's terms at checkout.",
-    "status": "active"
-  },
-  {
     "id": "fanatics-holiday-2026-12-19",
     "merchantId": "fanatics",
     "headline": "35% off at Fanatics",
