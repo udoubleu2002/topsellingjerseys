@@ -16,8 +16,12 @@ describe("Fanatics holiday week (12/15 to 12/21)", () => {
     for (const [day, code] of schedule) if (day >= today) expect(bannerCode(day), day).toBe(code);
   });
   it("runs one code a day, plus doorbusters in the deals box only", () => {
-    expect(fanatics("2026-12-17").filter((p) => p.code)).toHaveLength(1);
-    expect(fanatics("2026-12-17").find((p) => p.id.startsWith("fanatics-doorbusters"))?.banner).toBe(false);
+    // Check a day the morning refresh hasn't dropped yet (see above); nothing is left to check once the week is over.
+    const today = new Date().toISOString().slice(0, 10);
+    const day = today <= "2026-12-17" ? "2026-12-17" : today <= "2026-12-21" ? today : null;
+    if (!day) return;
+    expect(fanatics(day).filter((p) => p.code)).toHaveLength(1);
+    expect(fanatics(day).find((p) => p.id.startsWith("fanatics-doorbusters"))?.banner).toBe(false);
   });
   it("ends after Monday 12/21", () => {
     expect(fanatics("2026-12-22")).toHaveLength(0);
