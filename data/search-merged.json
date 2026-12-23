@@ -1,0 +1,154 @@
+{
+  "note": "Throwback pages merged into a stronger page on Dec 23, 2026 (search audit, part B): none had Google or Bing searches, visits or seller clicks, and each shared 40% or more of its distinctive text with another page. Each one 301-redirects to its target and is no longer built or linked; its legends are already listed on the target page.",
+  "approved": "2026-12-23",
+  "redirects": [
+    {
+      "from": "/popular-jerseys/throwback-jerseys/90s-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/80s-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-green-bay-packers-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-new-york-yankees-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-mlb-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-dallas-cowboys-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-oakland-raiders-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-miami-dolphins-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-pittsburgh-steelers-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-chicago-bulls-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-los-angeles-lakers-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-san-francisco-49ers-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-edmonton-oilers-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nhl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/vintage-seattle-mariners-jerseys/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-mlb-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/michael-jordan-bulls-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/randy-moss-vikings-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/walter-payton-bears-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/jerry-rice-49ers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/emmitt-smith-cowboys-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/joe-montana-49ers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/troy-aikman-cowboys-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/warren-moon-oilers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/steve-young-49ers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/earl-campbell-oilers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/jerome-bettis-steelers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/junior-seau-chargers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/terry-bradshaw-steelers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/cris-carter-vikings-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/franco-harris-steelers-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/scottie-pippen-bulls-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/dennis-rodman-bulls-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/ryne-sandberg-cubs-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-mlb-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/steve-yzerman-red-wings-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nhl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/tracy-mcgrady-magic-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nba-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/tony-dorsett-cowboys-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/roger-staubach-cowboys-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nfl-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/hank-aaron-braves-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-mlb-jerseys/"
+    },
+    {
+      "from": "/popular-jerseys/throwback-jerseys/gordie-howe-red-wings-jersey/",
+      "to": "/popular-jerseys/throwback-jerseys/vintage-nhl-jerseys/"
+    }
+  ]
+}

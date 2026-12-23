@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "./config";
+import { isHiddenFromSearch } from "./searchHidden";
 
 /**
  * Page titles lead with the page's keyword. The brand goes at the end, "... | Top Selling Jerseys", only when the whole
@@ -31,7 +32,7 @@ export function pageMeta({ title, description, path, noindex = false, type = "we
     title: { absolute: t },
     description: d,
     alternates: { canonical: path },
-    robots: noindex ? { index: false, follow: true } : undefined,
+    robots: noindex || isHiddenFromSearch(path) ? { index: false, follow: true } : undefined,
     openGraph: { title: st, description: sd, url: path, siteName: site.name, type, locale: "en_US", images: [{ url: image, width: 1200, height: 630, alt: st }] },
     twitter: { card: "summary_large_image", title: st, description: sd, images: [image] },
   };

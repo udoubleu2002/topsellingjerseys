@@ -4,6 +4,7 @@ import { getLegends, type Legend } from "@/lib/affiliate";
 import { hasLegendJersey } from "@/lib/popularLists";
 import { getTeam } from "@/lib/data";
 import { abs } from "@/lib/config";
+import { isMerged } from "@/lib/searchHidden";
 
 type Demand = { players: Record<string, number>; teams: Record<string, number> };
 const teamIds = () => Object.keys(demand().teams);
@@ -90,9 +91,11 @@ export const legendPageSlug = (l: Legend) => slugify(legendJerseyName(l));
 export function getLegendPages(): Legend[] {
   return byDemand(getLegends().filter((l) => legendSearches(l) > 0 && hasLegendJersey(l.slug)));
 }
+/** Legends whose own page is still built: getLegendPages() minus pages merged into a league page (data/search-merged.json). */
+export const ownPageLegends = () => getLegendPages().filter((l) => !isMerged(`${THROWBACK_BASE}${legendPageSlug(l)}/`));
 let pageSlugs: Map<string, Legend> | undefined;
 export function legendBySlug(slug: string): Legend | undefined {
-  pageSlugs ??= new Map(getLegendPages().map((l) => [legendPageSlug(l), l]));
+  pageSlugs ??= new Map(ownPageLegends().map((l) => [legendPageSlug(l), l]));
   return pageSlugs.get(slug);
 }
 /** The legend's own page, when it has one. */
@@ -116,7 +119,7 @@ export function getTeamPages(): TeamPage[] {
       const name = TEAM_KEYWORD[teamId] ?? getTeam(teamId)?.name ?? legends[0]?.team ?? teamId;
       return { teamId, name, nick: teamNickname(name), league: legends[0]?.league ?? "", slug: `vintage-${slugify(name)}-jerseys`, legends };
     })
-    .filter((t) => t.legends.length >= 2)
+    .filter((t) => t.legends.length >= 2 && !isMerged(`${THROWBACK_BASE}${t.slug}/`))
     .sort((a, b) => teamSearches(b.teamId) - teamSearches(a.teamId) || b.legends.length - a.legends.length));
 }
 export const teamPageBySlug = (slug: string) => getTeamPages().find((t) => t.slug === slug);
@@ -133,7 +136,7 @@ export const THROWBACK_LINES: Record<string, string> = {
 // ---- Decade pages: "90s jerseys" and "80s jerseys" ----------------------------------------------------------------
 
 export type Decade = { start: number; slug: string; label: string; title: string; h1: string; dek: string };
-export const DECADES: Decade[] = [
+const ALL_DECADES: Decade[] = [
   {
     start: 1990, slug: "90s-jerseys", label: "90s jerseys",
     title: "90s Jerseys: Vintage 1990s NFL, NBA, MLB & NHL Throwbacks",
@@ -155,6 +158,8 @@ export function decadeLegends(start: number): Legend[] {
     return !!s && hasLegendJersey(l.slug) && Math.min(s[1], start + 9) - Math.max(s[0], start) >= 2;
   }));
 }
+/** Decade pages still built (the 80s and 90s pages were merged into the throwback index on Dec 23, 2026). */
+export const DECADES: Decade[] = ALL_DECADES.filter((d) => !isMerged(`${THROWBACK_BASE}${d.slug}/`));
 export const decadeBySlug = (slug: string) => DECADES.find((d) => d.slug === slug);
 export const decadePath = (d: Decade) => `${THROWBACK_BASE}${d.slug}/`;
 

@@ -12,6 +12,9 @@ const oldArticles = asList(readJson("./data/articles/nfl.json"), "articles").map
   return { slug: a.slug, to: playerSlugs.has(slug) ? `/players/${slug}/` : "/players/" };
 });
 
+// Dec 23, 2026 search audit (part B): thin throwback pages merged into a stronger page.
+const mergedPages = readJson("./data/search-merged.json").redirects;
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: true,
@@ -55,6 +58,7 @@ const nextConfig = {
       // Merged into /best-selling-jerseys/ on Nov. 21, 2026 so one page targets "best selling jerseys".
       { source: "/best-selling-jersey", destination: "/best-selling-jerseys/", permanent: true },
       { source: "/best-selling-sports-jerseys", destination: "/best-selling-jerseys/", permanent: true },
+      ...mergedPages.map((r) => ({ source: r.from.replace(/\/$/, ""), destination: r.to, permanent: true })),
       ...oldArticles.map((a) => ({ source: `/jerseys/${a.slug}`, destination: a.to, permanent: true })),
     ];
   },

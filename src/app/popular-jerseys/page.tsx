@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { PopularListsNote } from "@/components/HubNotes";
+
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getLivePopularLists, popularListPath, getPopularProduct, getLegendProduct, hasLegendJersey } from "@/lib/popularLists";
@@ -32,6 +34,7 @@ export default function PopularJerseysPage() {
             <p className="gd-band-dek">Each list started with current stars picked by our editors, and every week we move players up or down by how many of their jerseys readers buy through our Fanatics links. They&apos;re not numbered.</p>
           </div>
         </header>
+        <PopularListsNote />
         <section className="wrap section">
           <ul className="pl-index">
             {lists.map((l) => (

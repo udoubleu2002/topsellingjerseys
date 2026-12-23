@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { isImproved } from "@/lib/searchHidden";
+import { StoryJerseyNote } from "@/components/StoryJerseyNote";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ShopButton } from "@/components/ShopButton";
@@ -135,6 +137,7 @@ export default async function StoryPage({ params }: Props) {
           <div className="article-cols">
             <div className="prose article-body">
               {body.map((p, i) => (isHeading(p) ? <h2 key={i}>{plain(p)}</h2> : <Paragraph key={i} text={p} />))}
+              {isImproved(storyPath(s)) && <StoryJerseyNote player={subjectPlayer} league={s.league} teamId={s.teamId ?? undefined} teamName={team?.name} storyDate={s.publishedDate} />}
             </div>
 
             <aside className="buybox article-shop" aria-labelledby="shop-h">

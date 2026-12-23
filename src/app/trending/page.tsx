@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { TrendingNote } from "@/components/HubNotes";
+
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Movement } from "@/components/Movement";
@@ -33,6 +35,7 @@ export default function TrendingPage() {
             <p className="gd-band-dek">{pv ? "The players fans are looking up most this week, updated every week. Below that, real rank changes between published sales lists." : "Rank changes between two lists from the same publisher, using the same method, so the comparison is fair. We don't estimate movement for leagues that have only one comparable list."}</p>
           </div>
         </header>
+        <TrendingNote />
         {pv && (
           <section className="wrap section" aria-labelledby="pv-h">
             <div className="sec-head"><h2 id="pv-h" className="sec-h">This week&apos;s top 5</h2></div>

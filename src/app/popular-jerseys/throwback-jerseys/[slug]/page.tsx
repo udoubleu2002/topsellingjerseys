@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { ThrowbackOrderNote } from "@/components/HubNotes";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LegendCard, AltShop } from "@/components/ShopBits";
@@ -16,7 +17,7 @@ import { getLeagues } from "@/lib/data";
 import { getCity } from "@/lib/cities";
 import { jerseyImg } from "@/lib/img";
 import {
-  THROWBACK_BASE, THROWBACK_LINES, THROWBACK_SPORTS, byDemand, getLegendPages, leagueLegends, leaguePagePath, leaguePageSlug,
+  THROWBACK_BASE, THROWBACK_LINES, THROWBACK_SPORTS, byDemand, ownPageLegends, leagueLegends, leaguePagePath, leaguePageSlug,
   legendBySlug, legendJerseyName, legendPageSlug, teamNickname, getTeamPages, teamPageBySlug, teamPagePath, type TeamPage as Team,
   DECADES, decadeBySlug, decadeLegends, decadePath, topLine, legendItemList, legendSearches, type Decade,
 } from "@/lib/throwbacks";
@@ -31,7 +32,7 @@ export function generateStaticParams() {
     ...THROWBACK_SPORTS.filter((s) => leagueLegends(s.league).length > 0).map((s) => ({ slug: leaguePageSlug(s.league) })),
     ...getTeamPages().map((t) => ({ slug: t.slug })),
     ...DECADES.filter((d) => decadeLegends(d.start).length > 0).map((d) => ({ slug: d.slug })),
-    ...getLegendPages().map((l) => ({ slug: legendPageSlug(l) })),
+    ...ownPageLegends().map((l) => ({ slug: legendPageSlug(l) })),
   ];
 }
 export const dynamicParams = false;
@@ -183,6 +184,7 @@ function LeaguePage({ league, heading, h1, dek }: { league: string; heading: str
             <p className="gd-band-dek">{dek} {ls.length} legends, most searched first, each with a licensed throwback listed at Fanatics or Lids.</p>
           </div>
         </header>
+        <ThrowbackOrderNote league={league} />
         <section className="wrap section">
           <QuickAnswer>The most searched {heading.toLowerCase().replace("vintage ", "vintage ").replace(/(nfl|nba|mlb|nhl)/, (m) => m.toUpperCase())} are {topLine(ls)}{searchesLine(ls)}. All {ls.length} legends below have a licensed throwback listed at Fanatics or Lids.</QuickAnswer>
           <ol className="shopcards">
@@ -216,7 +218,7 @@ function LegendPage({ legend: l }: { legend: Legend }) {
   const all = getLegends().filter((x) => hasLegendJersey(x.slug));
   const otherStints = all.filter((x) => x.name === l.name && x.slug !== l.slug);
   const teammates = byDemand(all.filter((x) => x.teamId === l.teamId && x.name !== l.name)).slice(0, 4);
-  const more = getLegendPages().filter((x) => x.league === l.league && x.slug !== l.slug && !teammates.includes(x)).slice(0, 4);
+  const more = ownPageLegends().filter((x) => x.league === l.league && x.slug !== l.slug && !teammates.includes(x)).slice(0, 4);
   return (
     <>
       <SiteHeader active="popular" />

@@ -9,6 +9,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { isSearchIndexable } from "@/lib/indexing";
 import { pageMeta } from "@/lib/seo";
+import { isImproved } from "@/lib/searchHidden";
+import { JerseyGuide } from "@/components/JerseyGuide";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Product } from "@/lib/schema";
@@ -284,6 +286,7 @@ export default async function PlayerPage({ params }: Props) {
               <AffiliateNote />
             </section>
 
+            {isImproved(`/players/${player.slug}/`) && <JerseyGuide player={player} teamName={player.teamId ? team?.name : undefined} products={products} />}
             <section className="block" aria-labelledby="hl-h">
               <h2 id="hl-h">Highlights</h2>
               <ul className="highlights">
