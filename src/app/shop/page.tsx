@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { ShopNote } from "@/components/HubNotes";
+
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { AffiliateNote } from "@/components/RankingHeader";
@@ -41,6 +43,7 @@ export default function ShopPage() {
             </nav>
           </div>
         </header>
+        <ShopNote />
         <DealsBar page="shop" />
         <div className="wrap" style={{ marginTop: 18 }}><AffiliateNote /></div>
         {leagues.map(({ league, ranking }) => (

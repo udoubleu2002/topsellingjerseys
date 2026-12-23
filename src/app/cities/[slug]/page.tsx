@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { isImproved } from "@/lib/searchHidden";
+import { CityRankSummary } from "@/components/CityRankSummary";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SideRail } from "@/components/SideRail";
@@ -112,6 +114,8 @@ export default async function CityPage({ params }: Props) {
                 </>
               )}
             </section>
+
+            {isImproved(cityPath(city)) && <CityRankSummary city={city} />}
 
             {leagues.map((l, i) => {
               const lTeams = teams.filter((t) => t.league === l.id);

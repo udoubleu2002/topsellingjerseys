@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { GiftBudgetNote } from "@/components/HubNotes";
+
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { AffiliateNote } from "@/components/RankingHeader";
@@ -132,6 +134,7 @@ export default function GiftGuidePage() {
             </nav>
           </div>
         </header>
+        <GiftBudgetNote />
         <DealsBar page="gift_guide" />
         <div className="wrap" style={{ marginTop: 18 }}><AffiliateNote /></div>
 

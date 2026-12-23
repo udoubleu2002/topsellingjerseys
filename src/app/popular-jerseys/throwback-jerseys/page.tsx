@@ -3,6 +3,8 @@ import "@/app/cities.css";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { ThrowbackOrderNote } from "@/components/HubNotes";
+
 import { SiteHeader } from "@/components/SiteHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { VintageSection, hasVintage } from "@/components/VintageSection";
@@ -37,6 +39,7 @@ export default function ThrowbackPage() {
             </nav>
           </div>
         </header>
+        <ThrowbackOrderNote />
         {top.length > 0 && (
           <div className="wrap" style={{ marginTop: 22 }}>
             <p className="quick-answer" style={{ maxWidth: 760, fontSize: "1.05rem" }}>
