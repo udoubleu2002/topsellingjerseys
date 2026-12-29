@@ -456,30 +456,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200563676",
-    "playerId": "amon-ra-st-brown",
-    "teamId": "detroit-lions",
-    "league": "nfl",
-    "title": "Men's Nike Amon-Ra St. Brown  Blue Detroit Lions Alternate Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200563676+u-6utnwauqid0lu7omnzqy+v-l95n2zl4ratj0w2u7qrp.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Amon-Ra St. Brown  Blue Detroit Lions Alternate Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/amon-ra-st-brown-detroit-lions-nike-alternate-game-jersey-blue/o-2494+t-58268064+d-42882378+f-495749058+z-9-2282386168",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200563676&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Famon-ra-st-brown-detroit-lions-nike-alternate-game-jersey-blue%2Fo-2494%2Bt-58268064%2Bd-42882378%2Bf-495749058%2Bz-9-2282386168&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-200422488",
     "playerId": "amon-ra-st-brown",
     "teamId": "detroit-lions",
@@ -499,6 +475,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/amon-ra-st-brown-detroit-lions-nike-team-game-jersey-blue/o-3572+t-36607942+d-08008990+f-573096486+z-9-2876237247",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200422488&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Famon-ra-st-brown-detroit-lions-nike-team-game-jersey-blue%2Fo-3572%2Bt-36607942%2Bd-08008990%2Bf-573096486%2Bz-9-2876237247&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-200563676",
+    "playerId": "amon-ra-st-brown",
+    "teamId": "detroit-lions",
+    "league": "nfl",
+    "title": "Men's Nike Amon-Ra St. Brown  Blue Detroit Lions Alternate Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-200563676+u-6utnwauqid0lu7omnzqy+v-l95n2zl4ratj0w2u7qrp.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Amon-Ra St. Brown  Blue Detroit Lions Alternate Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Alternate",
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/amon-ra-st-brown-detroit-lions-nike-alternate-game-jersey-blue/o-2494+t-58268064+d-42882378+f-495749058+z-9-2282386168",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200563676&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Famon-ra-st-brown-detroit-lions-nike-alternate-game-jersey-blue%2Fo-2494%2Bt-58268064%2Bd-42882378%2Bf-495749058%2Bz-9-2282386168&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -696,25 +696,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200899241",
+    "id": "impact-lids-202200611",
     "playerId": "auston-matthews",
     "teamId": "toronto-maple-leafs",
     "league": "nhl",
-    "title": "Men's Fanatics Auston Matthews Blue Toronto Maple Leafs Home Premium Jersey",
+    "title": "Men's Fanatics Auston Matthews White Toronto Maple Leafs Away Premium Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200899241+u-xgdru7zfeaqcpjkkczpt+v-1majdrquwoiphcmrxuxi.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-202200611+u-so1xqme9fibu4wgya6ed+v-tjlpyh6dgwo3lrtq4ci1.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Auston Matthews Blue Toronto Maple Leafs Home Premium Jersey"
+      "alt": "Men's Fanatics Auston Matthews White Toronto Maple Leafs Away Premium Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Home",
+    "edition": "Away",
     "price": 249.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/toronto-maple-leafs/jerseys/auston-matthews-toronto-maple-leafs-fanatics-home-premium-jersey-blue/o-3584+t-92712028+d-19887845+f-589511328+z-9-3947328928",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200899241&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Ftoronto-maple-leafs%2Fjerseys%2Fauston-matthews-toronto-maple-leafs-fanatics-home-premium-jersey-blue%2Fo-3584%2Bt-92712028%2Bd-19887845%2Bf-589511328%2Bz-9-3947328928&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/toronto-maple-leafs/jerseys/auston-matthews-toronto-maple-leafs-fanatics-away-premium-jersey-white/o-2451+t-92044273+d-20335601+f-451247846+z-9-2785766821",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202200611&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Ftoronto-maple-leafs%2Fjerseys%2Fauston-matthews-toronto-maple-leafs-fanatics-away-premium-jersey-white%2Fo-2451%2Bt-92044273%2Bd-20335601%2Bf-451247846%2Bz-9-2785766821&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -840,15 +840,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201684732",
+    "id": "impact-lids-201684734",
     "playerId": "bo-nix",
     "teamId": "denver-broncos",
     "league": "nfl",
-    "title": "Women's Nike Bo Nix  Orange Denver Broncos Game Jersey",
+    "title": "Women's Nike Bo Nix  White Denver Broncos Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201684732+u-uswnn4z0hugf0c1trnmo+v-zmdutd5klhagkvubhtxa.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-201684734+u-chm8x386i3iqarisy5t3+v-hg0hm5lzriklktruerc6.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Bo Nix  Orange Denver Broncos Game Jersey"
+      "alt": "Women's Nike Bo Nix  White Denver Broncos Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -857,8 +857,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/denver-broncos/jerseys/bo-nix-denver-broncos-nike-womens-game-jersey-orange/o-9172+t-03265718+d-1922900+f-903195921+z-8-3309003621",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201684732&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdenver-broncos%2Fjerseys%2Fbo-nix-denver-broncos-nike-womens-game-jersey-orange%2Fo-9172%2Bt-03265718%2Bd-1922900%2Bf-903195921%2Bz-8-3309003621&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/denver-broncos/jerseys/bo-nix-denver-broncos-nike-womens-game-jersey-white/o-1361+t-81591318+d-86006790+f-369195530+z-9-1303004929",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201684734&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdenver-broncos%2Fjerseys%2Fbo-nix-denver-broncos-nike-womens-game-jersey-white%2Fo-1361%2Bt-81591318%2Bd-86006790%2Bf-369195530%2Bz-9-1303004929&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -912,13 +912,13 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200340927",
+    "id": "impact-lids-5279840",
     "playerId": "brock-purdy",
     "teamId": "san-francisco-49ers",
     "league": "nfl",
     "title": "Youth Nike Brock Purdy Scarlet San Francisco 49ers Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200340927+u-ly7hzimsxcuh1qrnjhxq+v-iidcu63lvq1qetioqddj.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_pi5279000_ff_5279840-cd86b492783e14563ab3_full.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
       "alt": "Youth Nike Brock Purdy Scarlet San Francisco 49ers Game Jersey"
     },
@@ -929,8 +929,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/san-francisco-49ers/jerseys/brock-purdy-san-francisco-49ers-nike-youth-game-jersey-scarlet/o-3505+t-92719318+d-7588454+f-297257760+z-8-4155169401",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200340927&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fsan-francisco-49ers%2Fjerseys%2Fbrock-purdy-san-francisco-49ers-nike-youth-game-jersey-scarlet%2Fo-3505%2Bt-92719318%2Bd-7588454%2Bf-297257760%2Bz-8-4155169401&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/san-francisco-49ers/jerseys/brock-purdy-san-francisco-49ers-nike-youth-game-jersey-scarlet/o-2461+t-81376007+d-19114556+f-7852441+z-9-4155169401",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=5279840&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fsan-francisco-49ers%2Fjerseys%2Fbrock-purdy-san-francisco-49ers-nike-youth-game-jersey-scarlet%2Fo-2461%2Bt-81376007%2Bd-19114556%2Bf-7852441%2Bz-9-4155169401&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -1704,15 +1704,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-4457542",
+    "id": "impact-lids-3911864",
     "playerId": "ceedee-lamb",
     "teamId": "dallas-cowboys",
     "league": "nfl",
-    "title": "Women's Nike CeeDee Lamb White Dallas Cowboys Game Jersey",
+    "title": "Women's Nike CeeDee Lamb Navy Dallas Cowboys Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-4457542+u-zfpz2stzeiotwmqtc4pi+v-bnzuypbuld0xrbedtd3a.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_pi3911000_ff_3911864-34664b3cc947f12d63bb_full.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike CeeDee Lamb White Dallas Cowboys Game Jersey"
+      "alt": "Women's Nike CeeDee Lamb Navy Dallas Cowboys Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -1721,8 +1721,8 @@
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/ceedee-lamb-dallas-cowboys-nike-womens-game-jersey-white/o-1350+t-92719162+d-19558912+f-5944403+z-9-1669556851",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=4457542&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fceedee-lamb-dallas-cowboys-nike-womens-game-jersey-white%2Fo-1350%2Bt-92719162%2Bd-19558912%2Bf-5944403%2Bz-9-1669556851&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/ceedee-lamb-dallas-cowboys-nike-womens-game-jersey-navy/o-1316+t-58048095+d-20774578+f-4061656+z-9-3923231326",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3911864&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fceedee-lamb-dallas-cowboys-nike-womens-game-jersey-navy%2Fo-1316%2Bt-58048095%2Bd-20774578%2Bf-4061656%2Bz-9-3923231326&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -2544,25 +2544,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202458103",
+    "id": "impact-lids-202458099",
     "playerId": "david-pastrnak",
     "teamId": "boston-bruins",
     "league": "nhl",
-    "title": "Men's Fanatics David Pastrnak White Boston Bruins Away Premium Player Jersey",
+    "title": "Men's Fanatics David Pastrnak Black Boston Bruins Home Premium Player Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202458103+u-lo3bkenyvtpircfebpie+v-cliqtnby25i1c9dambxw.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-202458099+u-fllh7m5tjifyforetk1m+v-n7au8gayawfd8c0ajady.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics David Pastrnak White Boston Bruins Away Premium Player Jersey"
+      "alt": "Men's Fanatics David Pastrnak Black Boston Bruins Home Premium Player Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Away",
+    "edition": "Home",
     "price": 249.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/boston-bruins/jerseys/david-pastrnak-boston-bruins-fanatics-away-premium-player-jersey-white/o-1373+t-25371685+d-08666778+f-374766169+z-9-850990125",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202458103&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fboston-bruins%2Fjerseys%2Fdavid-pastrnak-boston-bruins-fanatics-away-premium-player-jersey-white%2Fo-1373%2Bt-25371685%2Bd-08666778%2Bf-374766169%2Bz-9-850990125&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/boston-bruins/jerseys/david-pastrnak-boston-bruins-fanatics-home-premium-player-jersey-black/o-2495+t-81600552+d-08779078+f-490053068+z-9-3676581219",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202458099&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fboston-bruins%2Fjerseys%2Fdavid-pastrnak-boston-bruins-fanatics-home-premium-player-jersey-black%2Fo-2495%2Bt-81600552%2Bd-08779078%2Bf-490053068%2Bz-9-3676581219&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -2712,30 +2712,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201359650",
-    "playerId": "drake-maye",
-    "teamId": "new-england-patriots",
-    "league": "nfl",
-    "title": "Men's Nike Drake Maye Navy New England Patriots Team Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201359650+u-rjn54zxyjpgk67zzthka+v-txkrw6wrcghkmuf2jx2u.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Drake Maye Navy New England Patriots Team Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/drake-maye-new-england-patriots-nike-team-game-jersey-navy/o-3594+t-69371474+d-42991267+f-597666041+z-9-3529336819",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201359650&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Fdrake-maye-new-england-patriots-nike-team-game-jersey-navy%2Fo-3594%2Bt-69371474%2Bd-42991267%2Bf-597666041%2Bz-9-3529336819&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201359896",
     "playerId": "drake-maye",
     "teamId": "new-england-patriots",
@@ -2755,6 +2731,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/drake-maye-new-england-patriots-nike-player-game-jersey-white/o-2494+t-25159252+d-4222013+f-122203098+z-8-3971415242",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201359896&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Fdrake-maye-new-england-patriots-nike-player-game-jersey-white%2Fo-2494%2Bt-25159252%2Bd-4222013%2Bf-122203098%2Bz-8-3971415242&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-201359650",
+    "playerId": "drake-maye",
+    "teamId": "new-england-patriots",
+    "league": "nfl",
+    "title": "Men's Nike Drake Maye Navy New England Patriots Team Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-201359650+u-rjn54zxyjpgk67zzthka+v-txkrw6wrcghkmuf2jx2u.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Drake Maye Navy New England Patriots Team Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/drake-maye-new-england-patriots-nike-team-game-jersey-navy/o-3594+t-69371474+d-42991267+f-597666041+z-9-3529336819",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201359650&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Fdrake-maye-new-england-patriots-nike-team-game-jersey-navy%2Fo-3594%2Bt-69371474%2Bd-42991267%2Bf-597666041%2Bz-9-3529336819&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -2952,30 +2952,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-2001519648",
-    "playerId": "fernando-tatis-jr",
-    "teamId": "san-diego-padres",
-    "league": "mlb",
-    "title": "Men's Nike Fernando Tatis Jr. San Diego Padres Fashion Replica Black Out Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-2001519648+u-gdddx5omqsrjidvgvsuv+v-0wx96aaxofpkzgwrkjpw.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Fernando Tatis Jr. San Diego Padres Fashion Replica Black Out Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/san-diego-padres/jerseys/fernando-tatis-jr-san-diego-padres-nike-fashion-replica-black-out-jersey/o-1298+t-47565593+d-19445667+f-3946000094+z-9-2008167696",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001519648&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-diego-padres%2Fjerseys%2Ffernando-tatis-jr-san-diego-padres-nike-fashion-replica-black-out-jersey%2Fo-1298%2Bt-47565593%2Bd-19445667%2Bf-3946000094%2Bz-9-2008167696&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203195430",
     "playerId": "fernando-tatis-jr",
     "teamId": "san-diego-padres",
@@ -2995,6 +2971,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/mlb/san-diego-padres/jerseys/fernando-tatis-jr-san-diego-padres-nike-home-replica-player-jersey-white/o-1210+t-47016648+d-42444578+f-317159874+z-9-2777900485",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203195430&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-diego-padres%2Fjerseys%2Ffernando-tatis-jr-san-diego-padres-nike-home-replica-player-jersey-white%2Fo-1210%2Bt-47016648%2Bd-42444578%2Bf-317159874%2Bz-9-2777900485&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-2001519648",
+    "playerId": "fernando-tatis-jr",
+    "teamId": "san-diego-padres",
+    "league": "mlb",
+    "title": "Men's Nike Fernando Tatis Jr. San Diego Padres Fashion Replica Black Out Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-2001519648+u-gdddx5omqsrjidvgvsuv+v-0wx96aaxofpkzgwrkjpw.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Fernando Tatis Jr. San Diego Padres Fashion Replica Black Out Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/mlb/san-diego-padres/jerseys/fernando-tatis-jr-san-diego-padres-nike-fashion-replica-black-out-jersey/o-1298+t-47565593+d-19445667+f-3946000094+z-9-2008167696",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001519648&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-diego-padres%2Fjerseys%2Ffernando-tatis-jr-san-diego-padres-nike-fashion-replica-black-out-jersey%2Fo-1298%2Bt-47565593%2Bd-19445667%2Bf-3946000094%2Bz-9-2008167696&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -3024,25 +3024,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203626624",
+    "id": "impact-lids-2001596760",
     "playerId": "fernando-tatis-jr",
     "teamId": "san-diego-padres",
     "league": "mlb",
-    "title": "Women's Nike Fernando Tatis Jr. White San Diego Padres Home Replica Jersey",
+    "title": "Women's Nike Fernando Tatis Jr. Obsidian San Diego Padres 2026 City Connect Stadium Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203626624+u-upd2m91mxjglpkd5d9va+v-67xomwnuz2mpetsilmvm.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-2001596760+u-emqwstvvxqewjmuzxlkp+v-xr24frfoif73va4gr59y.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Fernando Tatis Jr. White San Diego Padres Home Replica Jersey"
+      "alt": "Women's Nike Fernando Tatis Jr. Obsidian San Diego Padres 2026 City Connect Stadium Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Home",
-    "price": 119.99,
-    "listPrice": 149.99,
+    "edition": "City Connect",
+    "price": 160,
+    "listPrice": 200,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/san-diego-padres/jerseys/fernando-tatis-jr-san-diego-padres-nike-womens-home-replica-jersey-white/o-7809+t-25127726+d-0888458+f-224346461+z-8-1172682785",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203626624&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-diego-padres%2Fjerseys%2Ffernando-tatis-jr-san-diego-padres-nike-womens-home-replica-jersey-white%2Fo-7809%2Bt-25127726%2Bd-0888458%2Bf-224346461%2Bz-8-1172682785&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mlb/san-diego-padres/jerseys/fernando-tatis-jr-san-diego-padres-nike-womens-2026-city-connect-stadium-jersey-obsidian/o-2321+t-69234471+d-75333401+f-4263963090+z-9-1412473091",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001596760&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-diego-padres%2Fjerseys%2Ffernando-tatis-jr-san-diego-padres-nike-womens-2026-city-connect-stadium-jersey-obsidian%2Fo-2321%2Bt-69234471%2Bd-75333401%2Bf-4263963090%2Bz-9-1412473091&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -4224,6 +4224,30 @@
     "flagged": null
   },
   {
+    "id": "impact-lids-202401443",
+    "playerId": "jayson-tatum",
+    "teamId": "boston-celtics",
+    "league": "nba",
+    "title": "Women's Fanatics Jayson Tatum Kelly Green Boston Celtics Fast Break Player Jersey - Icon Edition",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202401443+u-pyjxsiyhi2frldsb6rji+v-injscjddlaw5qcwfvsmp.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Women's Fanatics Jayson Tatum Kelly Green Boston Celtics Fast Break Player Jersey - Icon Edition"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Icon Edition",
+    "price": 51.99,
+    "listPrice": 64.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nba/boston-celtics/jerseys/jayson-tatum-boston-celtics-fanatics-womens-fast-break-player-jersey-icon-edition-kelly-green/o-4603+t-36474931+d-97886701+f-605844329+z-9-3778492507",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202401443&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fboston-celtics%2Fjerseys%2Fjayson-tatum-boston-celtics-fanatics-womens-fast-break-player-jersey-icon-edition-kelly-green%2Fo-4603%2Bt-36474931%2Bd-97886701%2Bf-605844329%2Bz-9-3778492507&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
     "id": "impact-lids-200325333",
     "playerId": "jordan-love",
     "teamId": "green-bay-packers",
@@ -4464,30 +4488,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200026523",
-    "playerId": "josh-allen",
-    "teamId": "buffalo-bills",
-    "league": "nfl",
-    "title": "Men's Nike Josh Allen Red Buffalo Bills Alternate Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200026523+u-qp1h6hbzgqaejqwetx0l+v-mc4ufxgdeaadxfkkp5n4.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Josh Allen Red Buffalo Bills Alternate Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/buffalo-bills/jerseys/josh-allen-buffalo-bills-nike-alternate-game-jersey-red/o-1383+t-69935734+d-42116778+f-386979939+z-9-2350429251",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200026523&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbuffalo-bills%2Fjerseys%2Fjosh-allen-buffalo-bills-nike-alternate-game-jersey-red%2Fo-1383%2Bt-69935734%2Bd-42116778%2Bf-386979939%2Bz-9-2350429251&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-3892791",
     "playerId": "josh-allen",
     "teamId": "buffalo-bills",
@@ -4507,6 +4507,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/buffalo-bills/jerseys/josh-allen-buffalo-bills-nike-team-game-jersey-royal/o-2405+t-25599178+d-5388673+f-3041449+z-8-623105484",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3892791&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbuffalo-bills%2Fjerseys%2Fjosh-allen-buffalo-bills-nike-team-game-jersey-royal%2Fo-2405%2Bt-25599178%2Bd-5388673%2Bf-3041449%2Bz-8-623105484&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-200026523",
+    "playerId": "josh-allen",
+    "teamId": "buffalo-bills",
+    "league": "nfl",
+    "title": "Men's Nike Josh Allen Red Buffalo Bills Alternate Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-200026523+u-qp1h6hbzgqaejqwetx0l+v-mc4ufxgdeaadxfkkp5n4.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Josh Allen Red Buffalo Bills Alternate Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Alternate",
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/buffalo-bills/jerseys/josh-allen-buffalo-bills-nike-alternate-game-jersey-red/o-1383+t-69935734+d-42116778+f-386979939+z-9-2350429251",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200026523&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbuffalo-bills%2Fjerseys%2Fjosh-allen-buffalo-bills-nike-alternate-game-jersey-red%2Fo-1383%2Bt-69935734%2Bd-42116778%2Bf-386979939%2Bz-9-2350429251&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -4992,30 +5016,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202120673",
-    "playerId": "lamar-jackson",
-    "teamId": "baltimore-ravens",
-    "league": "nfl",
-    "title": "Men's Nike Lamar Jackson Black Baltimore Ravens Alternate Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202120673+u-3h15l3qxxldgr5y0az5n+v-thnthpgf0d0hggkrevgg.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Lamar Jackson Black Baltimore Ravens Alternate Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/lamar-jackson-baltimore-ravens-nike-alternate-game-jersey-black/o-3583+t-81595755+d-42338934+f-580675001+z-9-2125403555",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120673&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Flamar-jackson-baltimore-ravens-nike-alternate-game-jersey-black%2Fo-3583%2Bt-81595755%2Bd-42338934%2Bf-580675001%2Bz-9-2125403555&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-202120693",
     "playerId": "lamar-jackson",
     "teamId": "baltimore-ravens",
@@ -5035,6 +5035,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/lamar-jackson-baltimore-ravens-nike-team-game-jersey-purple/o-3516+t-81268033+d-31557867+f-510303940+z-9-3348894170",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120693&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Flamar-jackson-baltimore-ravens-nike-team-game-jersey-purple%2Fo-3516%2Bt-81268033%2Bd-31557867%2Bf-510303940%2Bz-9-3348894170&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-3892782",
+    "playerId": "lamar-jackson",
+    "teamId": "baltimore-ravens",
+    "league": "nfl",
+    "title": "Men's Nike Lamar Jackson Purple Baltimore Ravens Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-3892782+u-jw7axkgbonllbx7rsqjs+v-fdvurjh0i7kvfvyidhnu.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Lamar Jackson Purple Baltimore Ravens Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 103.99,
+    "listPrice": 129.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/lamar-jackson-baltimore-ravens-nike-game-jersey-purple/o-1372+t-81260266+d-20117823+f-4574744+z-9-885678556",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3892782&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Flamar-jackson-baltimore-ravens-nike-game-jersey-purple%2Fo-1372%2Bt-81260266%2Bd-20117823%2Bf-4574744%2Bz-9-885678556&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -5352,15 +5376,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203610054",
+    "id": "impact-lids-203120064",
     "playerId": "lionel-messi",
     "teamId": "inter-miami-cf",
     "league": "mls",
-    "title": "Youth adidas Lionel Messi White Inter Miami CF 2026 Third Replica Jersey",
+    "title": "Youth adidas Lionel Messi Black Inter Miami CF 2026 Presagio Replica Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203610054+u-vmao9mzvfxnctbgomu5r+v-yuf92v9ih4uyfnhojsvv.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203120064+u-rmptnv3th2qw4uimgvvr+v-mgl5pwk51ukho2kgf77p.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Youth adidas Lionel Messi White Inter Miami CF 2026 Third Replica Jersey"
+      "alt": "Youth adidas Lionel Messi Black Inter Miami CF 2026 Presagio Replica Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -5369,8 +5393,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mls/inter-miami-cf/jerseys/lionel-messi-inter-miami-cf-adidas-youth-2026-third-replica-jersey-white/o-1355+t-98700085+d-5333892+f-790695335+z-8-2408692157",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203610054&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Finter-miami-cf%2Fjerseys%2Flionel-messi-inter-miami-cf-adidas-youth-2026-third-replica-jersey-white%2Fo-1355%2Bt-98700085%2Bd-5333892%2Bf-790695335%2Bz-8-2408692157&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mls/inter-miami-cf/jerseys/lionel-messi-inter-miami-cf-adidas-youth-2026-presagio-replica-jersey-black/o-3555+t-87706629+d-19441290+f-551882105+z-9-4222759351",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203120064&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Finter-miami-cf%2Fjerseys%2Flionel-messi-inter-miami-cf-adidas-youth-2026-presagio-replica-jersey-black%2Fo-3555%2Bt-87706629%2Bd-19441290%2Bf-551882105%2Bz-9-4222759351&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -5880,25 +5904,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203475333",
+    "id": "impact-lids-203751982",
     "playerId": "micah-parsons",
     "teamId": "green-bay-packers",
     "league": "nfl",
-    "title": "Men's Nike Micah Parsons Navy Green Bay Packers The 1923 Classic Game Jersey",
+    "title": "Men's Nike Micah Parsons Green Green Bay Packers 2026 Rivalries Collection Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203475333+u-cipynvbdy1hajmzxeyl0+v-px8w8ol9buekjxnewtd6.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203751982+u-uurzkctwc6uwqqnzkhxg+v-5nd4nwtlyfgniuyvpdyk.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Micah Parsons Navy Green Bay Packers The 1923 Classic Game Jersey"
+      "alt": "Men's Nike Micah Parsons Green Green Bay Packers 2026 Rivalries Collection Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
     "edition": null,
-    "price": 149.99,
+    "price": 159.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/green-bay-packers/jerseys/micah-parsons-green-bay-packers-nike-the-1923-classic-game-jersey-navy/o-4650+t-47710287+d-0888675+f-740455197+z-8-79160952",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203475333&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fgreen-bay-packers%2Fjerseys%2Fmicah-parsons-green-bay-packers-nike-the-1923-classic-game-jersey-navy%2Fo-4650%2Bt-47710287%2Bd-0888675%2Bf-740455197%2Bz-8-79160952&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/green-bay-packers/jerseys/micah-parsons-green-bay-packers-nike-2026-rivalries-collection-game-jersey-green/o-4627+t-70930210+d-19338956+f-620652010+z-9-1747837266",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203751982&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fgreen-bay-packers%2Fjerseys%2Fmicah-parsons-green-bay-packers-nike-2026-rivalries-collection-game-jersey-green%2Fo-4627%2Bt-70930210%2Bd-19338956%2Bf-620652010%2Bz-9-1747837266&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -6912,30 +6936,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203376706",
-    "playerId": "puka-nacua",
-    "teamId": "los-angeles-rams",
-    "league": "nfl",
-    "title": "Women's Nike Puka Nacua White Los Angeles Rams Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203376706+u-a4tpagnptlqwgcdbu5ku+v-hdlfjhwichyasdcqemnk.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Puka Nacua White Los Angeles Rams Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/los-angeles-rams/jerseys/puka-nacua-los-angeles-rams-nike-womens-game-jersey-white/o-1305+t-47715882+d-42778923+f-307024174+z-9-240428685",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203376706&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Flos-angeles-rams%2Fjerseys%2Fpuka-nacua-los-angeles-rams-nike-womens-game-jersey-white%2Fo-1305%2Bt-47715882%2Bd-42778923%2Bf-307024174%2Bz-9-240428685&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203376705",
     "playerId": "puka-nacua",
     "teamId": "los-angeles-rams",
@@ -6955,6 +6955,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/los-angeles-rams/jerseys/puka-nacua-los-angeles-rams-nike-womens-game-jersey-royal/o-1316+t-69828126+d-97111278+f-319158616+z-9-3443861112",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203376705&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Flos-angeles-rams%2Fjerseys%2Fpuka-nacua-los-angeles-rams-nike-womens-game-jersey-royal%2Fo-1316%2Bt-69828126%2Bd-97111278%2Bf-319158616%2Bz-9-3443861112&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203376706",
+    "playerId": "puka-nacua",
+    "teamId": "los-angeles-rams",
+    "league": "nfl",
+    "title": "Women's Nike Puka Nacua White Los Angeles Rams Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203376706+u-a4tpagnptlqwgcdbu5ku+v-hdlfjhwichyasdcqemnk.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Women's Nike Puka Nacua White Los Angeles Rams Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/los-angeles-rams/jerseys/puka-nacua-los-angeles-rams-nike-womens-game-jersey-white/o-1305+t-47715882+d-42778923+f-307024174+z-9-240428685",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203376706&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Flos-angeles-rams%2Fjerseys%2Fpuka-nacua-los-angeles-rams-nike-womens-game-jersey-white%2Fo-1305%2Bt-47715882%2Bd-42778923%2Bf-307024174%2Bz-9-240428685&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -7224,30 +7248,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202120764",
-    "playerId": "saquon-barkley",
-    "teamId": "philadelphia-eagles",
-    "league": "nfl",
-    "title": "Men's Nike Saquon Barkley  Black Philadelphia Eagles Alternate Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202120764+u-dfcszkbdag2pexrhvhhn+v-umhaa2ap7iyh4k5jpirr.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Saquon Barkley  Black Philadelphia Eagles Alternate Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/philadelphia-eagles/jerseys/saquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black/o-5738+t-36154826+d-2000786+f-533542739+z-8-663247316",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120764&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fphiladelphia-eagles%2Fjerseys%2Fsaquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black%2Fo-5738%2Bt-36154826%2Bd-2000786%2Bf-533542739%2Bz-8-663247316&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201360887",
     "playerId": "saquon-barkley",
     "teamId": "philadelphia-eagles",
@@ -7267,6 +7267,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/philadelphia-eagles/jerseys/saquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black/o-5727+t-58260437+d-0833786+f-453390152+z-8-663247316",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201360887&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fphiladelphia-eagles%2Fjerseys%2Fsaquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black%2Fo-5727%2Bt-58260437%2Bd-0833786%2Bf-453390152%2Bz-8-663247316&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202120764",
+    "playerId": "saquon-barkley",
+    "teamId": "philadelphia-eagles",
+    "league": "nfl",
+    "title": "Men's Nike Saquon Barkley  Black Philadelphia Eagles Alternate Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202120764+u-dfcszkbdag2pexrhvhhn+v-umhaa2ap7iyh4k5jpirr.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Saquon Barkley  Black Philadelphia Eagles Alternate Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Alternate",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/philadelphia-eagles/jerseys/saquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black/o-5738+t-36154826+d-2000786+f-533542739+z-8-663247316",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120764&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fphiladelphia-eagles%2Fjerseys%2Fsaquon-barkley-philadelphia-eagles-nike-alternate-game-jersey-black%2Fo-5738%2Bt-36154826%2Bd-2000786%2Bf-533542739%2Bz-8-663247316&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -9120,25 +9144,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202055780334001",
+    "id": "impact-lids-203133912334001",
     "playerId": "logan-stankoven",
     "teamId": "carolina-hurricanes",
     "league": "nhl",
-    "title": "Logan Stankoven Men's Fanatics Red Carolina Hurricanes Alternate Premium Custom Jersey",
+    "title": "Logan Stankoven Men's Fanatics White Carolina Hurricanes Away Premium Custom Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[STANKOVEN]&set=key[number],value[22]&call=url[http://dmimages.ff.p10/chains/202055780.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[STANKOVEN]&set=key[number],value[22]&call=url[http://dmimages.ff.p10/chains/203133912.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Logan Stankoven Men's Fanatics Red Carolina Hurricanes Alternate Premium Custom Jersey"
+      "alt": "Logan Stankoven Men's Fanatics White Carolina Hurricanes Away Premium Custom Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Alternate",
+    "edition": "Away",
     "price": 269.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/carolina-hurricanes/jerseys/carolina-hurricanes-fanatics-alternate-premium-custom-jersey-red/o-1306+t-70719577+d-19666712+f-309742846+z-9-65588412?aid=334001",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055780334001&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fcarolina-hurricanes%2Fjerseys%2Fcarolina-hurricanes-fanatics-alternate-premium-custom-jersey-red%2Fo-1306%2Bt-70719577%2Bd-19666712%2Bf-309742846%2Bz-9-65588412%3Faid%3D334001&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/carolina-hurricanes/jerseys/carolina-hurricanes-fanatics-away-premium-custom-jersey-white/o-1395+t-47040688+d-42225656+f-397131337+z-9-1301511584?aid=334001",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133912334001&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fcarolina-hurricanes%2Fjerseys%2Fcarolina-hurricanes-fanatics-away-premium-custom-jersey-white%2Fo-1395%2Bt-47040688%2Bd-42225656%2Bf-397131337%2Bz-9-1301511584%3Faid%3D334001&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -12024,30 +12048,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203133630",
-    "playerId": "lane-hutson",
-    "teamId": "montreal-canadiens",
-    "league": "nhl",
-    "title": "Men's Fanatics Lane Hutson White Montreal Canadiens Away Breakaway Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203133630+u-mi4ezjjvdaim1f3kz8tt+v-iosppeusxinqkwvemb2v.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Lane Hutson White Montreal Canadiens Away Breakaway Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Away",
-    "price": 184.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/lane-hutson-montreal-canadiens-fanatics-away-breakaway-jersey-white/o-1395+t-58152977+d-64992301+f-398250222+z-9-3266247985",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133630&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Flane-hutson-montreal-canadiens-fanatics-away-breakaway-jersey-white%2Fo-1395%2Bt-58152977%2Bd-64992301%2Bf-398250222%2Bz-9-3266247985&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203101799",
     "playerId": "lane-hutson",
     "teamId": "montreal-canadiens",
@@ -12067,6 +12067,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/lane-hutson-montreal-canadiens-fanatics-home-breakaway-jersey-red/o-1339+t-25712944+d-08441278+f-335825730+z-9-811404644",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203101799&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Flane-hutson-montreal-canadiens-fanatics-home-breakaway-jersey-red%2Fo-1339%2Bt-25712944%2Bd-08441278%2Bf-335825730%2Bz-9-811404644&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203133630",
+    "playerId": "lane-hutson",
+    "teamId": "montreal-canadiens",
+    "league": "nhl",
+    "title": "Men's Fanatics Lane Hutson White Montreal Canadiens Away Breakaway Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203133630+u-mi4ezjjvdaim1f3kz8tt+v-iosppeusxinqkwvemb2v.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Fanatics Lane Hutson White Montreal Canadiens Away Breakaway Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Away",
+    "price": 184.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/lane-hutson-montreal-canadiens-fanatics-away-breakaway-jersey-white/o-1395+t-58152977+d-64992301+f-398250222+z-9-3266247985",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133630&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Flane-hutson-montreal-canadiens-fanatics-away-breakaway-jersey-white%2Fo-1395%2Bt-58152977%2Bd-64992301%2Bf-398250222%2Bz-9-3266247985&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -12192,30 +12216,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203133629",
-    "playerId": "ivan-demidov",
-    "teamId": "montreal-canadiens",
-    "league": "nhl",
-    "title": "Men's Fanatics Ivan Demidov White Montreal Canadiens Away Breakaway Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203133629+u-ngksmqyyepf0hvlxorjl+v-iiwqjvvm1ycbcdujokwc.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Ivan Demidov White Montreal Canadiens Away Breakaway Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Away",
-    "price": 184.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/ivan-demidov-montreal-canadiens-fanatics-away-breakaway-jersey-white/o-2440+t-47375255+d-64886778+f-447488205+z-9-4088784707",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133629&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Fivan-demidov-montreal-canadiens-fanatics-away-breakaway-jersey-white%2Fo-2440%2Bt-47375255%2Bd-64886778%2Bf-447488205%2Bz-9-4088784707&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203105446",
     "playerId": "ivan-demidov",
     "teamId": "montreal-canadiens",
@@ -12235,6 +12235,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/ivan-demidov-montreal-canadiens-fanatics-home-breakaway-jersey-red/o-3506+t-03607455+d-42888901+f-503770824+z-9-2175292222",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203105446&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Fivan-demidov-montreal-canadiens-fanatics-home-breakaway-jersey-red%2Fo-3506%2Bt-03607455%2Bd-42888901%2Bf-503770824%2Bz-9-2175292222&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203133629",
+    "playerId": "ivan-demidov",
+    "teamId": "montreal-canadiens",
+    "league": "nhl",
+    "title": "Men's Fanatics Ivan Demidov White Montreal Canadiens Away Breakaway Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203133629+u-ngksmqyyepf0hvlxorjl+v-iiwqjvvm1ycbcdujokwc.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Fanatics Ivan Demidov White Montreal Canadiens Away Breakaway Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Away",
+    "price": 184.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nhl/montreal-canadiens/jerseys/ivan-demidov-montreal-canadiens-fanatics-away-breakaway-jersey-white/o-2440+t-47375255+d-64886778+f-447488205+z-9-4088784707",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133629&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fmontreal-canadiens%2Fjerseys%2Fivan-demidov-montreal-canadiens-fanatics-away-breakaway-jersey-white%2Fo-2440%2Bt-47375255%2Bd-64886778%2Bf-447488205%2Bz-9-4088784707&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -13824,30 +13848,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202055720315241",
-    "playerId": "linus-ullmark",
-    "teamId": "ottawa-senators",
-    "league": "nhl",
-    "title": "Linus Ullmark Men's Fanatics White Ottawa Senators Away Premium Custom Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[ULLMARK]&set=key[number],value[35]&call=url[http://dmimages.ff.p10/chains/202055720.txt]&scale=size[900]&sink&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Linus Ullmark Men's Fanatics White Ottawa Senators Away Premium Custom Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Away",
-    "price": 269.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/ottawa-senators/jerseys/ottawa-senators-fanatics-away-premium-custom-jersey-white/o-1373+t-25598562+d-20668923+f-374531988+z-9-3788354193?aid=315241",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055720315241&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fottawa-senators%2Fjerseys%2Fottawa-senators-fanatics-away-premium-custom-jersey-white%2Fo-1373%2Bt-25598562%2Bd-20668923%2Bf-374531988%2Bz-9-3788354193%3Faid%3D315241&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-202055721315241",
     "playerId": "linus-ullmark",
     "teamId": "ottawa-senators",
@@ -13867,6 +13867,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nhl/ottawa-senators/jerseys/ottawa-senators-fanatics-home-premium-custom-jersey-black/o-3506+t-70829673+d-42331223+f-509842152+z-9-1352310045?aid=315241",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055721315241&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fottawa-senators%2Fjerseys%2Fottawa-senators-fanatics-home-premium-custom-jersey-black%2Fo-3506%2Bt-70829673%2Bd-42331223%2Bf-509842152%2Bz-9-1352310045%3Faid%3D315241&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202055720315241",
+    "playerId": "linus-ullmark",
+    "teamId": "ottawa-senators",
+    "league": "nhl",
+    "title": "Linus Ullmark Men's Fanatics White Ottawa Senators Away Premium Custom Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[ULLMARK]&set=key[number],value[35]&call=url[http://dmimages.ff.p10/chains/202055720.txt]&scale=size[900]&sink&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Linus Ullmark Men's Fanatics White Ottawa Senators Away Premium Custom Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Away",
+    "price": 269.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nhl/ottawa-senators/jerseys/ottawa-senators-fanatics-away-premium-custom-jersey-white/o-1373+t-25598562+d-20668923+f-374531988+z-9-3788354193?aid=315241",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055720315241&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fottawa-senators%2Fjerseys%2Fottawa-senators-fanatics-away-premium-custom-jersey-white%2Fo-1373%2Bt-25598562%2Bd-20668923%2Bf-374531988%2Bz-9-3788354193%3Faid%3D315241&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -14904,25 +14928,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203133906378901",
+    "id": "impact-lids-202055747378901",
     "playerId": "mason-mctavish",
     "teamId": "st-louis-blues",
     "league": "nhl",
-    "title": "Mason McTavish Men's Fanatics White St. Louis Blues Away Premium Custom Jersey",
+    "title": "Mason McTavish Men's Fanatics Blue St. Louis Blues Alternate Premium Custom Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[MCTAVISH]&set=key[number],value[83]&call=url[http://dmimages.ff.p10/chains/203133906.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[MCTAVISH]&set=key[number],value[83]&call=url[http://dmimages.ff.p10/chains/202055747.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Mason McTavish Men's Fanatics White St. Louis Blues Away Premium Custom Jersey"
+      "alt": "Mason McTavish Men's Fanatics Blue St. Louis Blues Alternate Premium Custom Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Away",
+    "edition": "Alternate",
     "price": 269.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/st-louis-blues/jerseys/st-louis-blues-fanatics-away-premium-custom-jersey-white/o-1362+t-03937512+d-42224501+f-363004320+z-9-2234088620?aid=378901",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203133906378901&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fst-louis-blues%2Fjerseys%2Fst-louis-blues-fanatics-away-premium-custom-jersey-white%2Fo-1362%2Bt-03937512%2Bd-42224501%2Bf-363004320%2Bz-9-2234088620%3Faid%3D378901&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/st-louis-blues/jerseys/st-louis-blues-fanatics-alternate-premium-custom-jersey-blue/o-7951+t-81595323+d-5377238+f-787570464+z-8-2274881353?aid=378901",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055747378901&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fst-louis-blues%2Fjerseys%2Fst-louis-blues-fanatics-alternate-premium-custom-jersey-blue%2Fo-7951%2Bt-81595323%2Bd-5377238%2Bf-787570464%2Bz-8-2274881353%3Faid%3D378901&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -15168,25 +15192,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-3055730",
+    "id": "impact-lids-3081187",
     "playerId": "victor-hedman",
     "teamId": "tampa-bay-lightning",
     "league": "nhl",
-    "title": "Women's Fanatics Victor Hedman Blue Tampa Bay Lightning Home Breakaway Jersey",
+    "title": "Women's Fanatics Tampa Bay Lightning Blue Victor Hedman Breakaway Player Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_pi3055000_ff_3055730-52bd78a5587e3d9928c3_full.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_pi3081000_ff_3081187_full.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Fanatics Victor Hedman Blue Tampa Bay Lightning Home Breakaway Jersey"
+      "alt": "Women's Fanatics Tampa Bay Lightning Blue Victor Hedman Breakaway Player Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Home",
+    "edition": null,
     "price": 184.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/tampa-bay-lightning/jerseys/victor-hedman-tampa-bay-lightning-fanatics-womens-home-breakaway-jersey-blue/o-1340+t-70371991+d-31445656+f-4428823+z-9-3352272707",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3055730&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Ftampa-bay-lightning%2Fjerseys%2Fvictor-hedman-tampa-bay-lightning-fanatics-womens-home-breakaway-jersey-blue%2Fo-1340%2Bt-70371991%2Bd-31445656%2Bf-4428823%2Bz-9-3352272707&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/tampa-bay-lightning/jerseys/victor-hedman-tampa-bay-lightning-fanatics-womens-breakaway-player-jersey-blue/o-1395+t-69371946+d-53227890+f-4944222+z-9-2894149853",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3081187&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Ftampa-bay-lightning%2Fjerseys%2Fvictor-hedman-tampa-bay-lightning-fanatics-womens-breakaway-player-jersey-blue%2Fo-1395%2Bt-69371946%2Bd-53227890%2Bf-4944222%2Bz-9-2894149853&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -16224,25 +16248,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200899239",
+    "id": "impact-lids-200899268",
     "playerId": "jack-eichel",
     "teamId": "vegas-golden-knights",
     "league": "nhl",
-    "title": "Men's Fanatics Jack Eichel Gold Vegas Golden Knights Home Premium Jersey",
+    "title": "Men's Fanatics Jack Eichel Gray Vegas Golden Knights Alternate Premium Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200899239+u-r0mmzftkwoihgadrs8ba+v-1ymak8cypym4lbbzr9c2.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-200899268+u-ttkf4vkbh68bp3f1po5p+v-rki7asfczqgtt20kkft4.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Jack Eichel Gold Vegas Golden Knights Home Premium Jersey"
+      "alt": "Men's Fanatics Jack Eichel Gray Vegas Golden Knights Alternate Premium Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Home",
+    "edition": "Alternate",
     "price": 249.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/vegas-golden-knights/jerseys/jack-eichel-vegas-golden-knights-fanatics-home-premium-jersey-gold/o-9151+t-09449322+d-2088900+f-704711028+z-8-722871865",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200899239&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fvegas-golden-knights%2Fjerseys%2Fjack-eichel-vegas-golden-knights-fanatics-home-premium-jersey-gold%2Fo-9151%2Bt-09449322%2Bd-2088900%2Bf-704711028%2Bz-8-722871865&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/vegas-golden-knights/jerseys/jack-eichel-vegas-golden-knights-fanatics-alternate-premium-jersey-gray/o-4617+t-98111500+d-9755455+f-391998702+z-8-3343004198",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200899268&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fvegas-golden-knights%2Fjerseys%2Fjack-eichel-vegas-golden-knights-fanatics-alternate-premium-jersey-gray%2Fo-4617%2Bt-98111500%2Bd-9755455%2Bf-391998702%2Bz-8-3343004198&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -16728,25 +16752,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202055742164837",
+    "id": "impact-lids-202055740164837",
     "playerId": "mark-scheifele",
     "teamId": "winnipeg-jets",
     "league": "nhl",
-    "title": "Mark Scheifele Men's Fanatics Navy Winnipeg Jets Alternate Premium Custom Jersey",
+    "title": "Mark Scheifele Men's Fanatics White Winnipeg Jets Away Premium Custom Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[SCHEIFELE]&set=key[number],value[55]&call=url[http://dmimages.ff.p10/chains/202055742.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[SCHEIFELE]&set=key[number],value[55]&call=url[http://dmimages.ff.p10/chains/202055740.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Mark Scheifele Men's Fanatics Navy Winnipeg Jets Alternate Premium Custom Jersey"
+      "alt": "Mark Scheifele Men's Fanatics White Winnipeg Jets Away Premium Custom Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Alternate",
+    "edition": "Away",
     "price": 269.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nhl/winnipeg-jets/jerseys/winnipeg-jets-fanatics-alternate-premium-custom-jersey-navy/o-1339+t-14717565+d-64226790+f-333721368+z-9-192060416?aid=164837",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055742164837&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fwinnipeg-jets%2Fjerseys%2Fwinnipeg-jets-fanatics-alternate-premium-custom-jersey-navy%2Fo-1339%2Bt-14717565%2Bd-64226790%2Bf-333721368%2Bz-9-192060416%3Faid%3D164837&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nhl/winnipeg-jets/jerseys/winnipeg-jets-fanatics-away-premium-custom-jersey-white/o-2406+t-36601987+d-20221267+f-405663961+z-9-3293214787?aid=164837",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202055740164837&u=https%3A%2F%2Fwww.fanatics.com%2Fnhl%2Fwinnipeg-jets%2Fjerseys%2Fwinnipeg-jets-fanatics-away-premium-custom-jersey-white%2Fo-2406%2Bt-36601987%2Bd-20221267%2Bf-405663961%2Bz-9-3293214787%3Faid%3D164837&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -19416,25 +19440,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203713960",
+    "id": "impact-lids-200061124",
     "playerId": "stephen-curry",
     "teamId": "golden-state-warriors",
     "league": "nba",
-    "title": "Youth Jordan Brand Stephen Curry Black Golden State Warriors Swingman Player Jersey - Statement Edition",
+    "title": "Youth Nike Stephen Curry Royal Golden State Warriors Swingman Jersey - Icon Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203713960+u-bgrmb4ecokaem37divdj+v-fm65rarkx53satpgox5z.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-200061124+u-zyzfpz2kcgn2durbbsid+v-tzohswd247kgtnbvyisi.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Youth Jordan Brand Stephen Curry Black Golden State Warriors Swingman Player Jersey - Statement Edition"
+      "alt": "Youth Nike Stephen Curry Royal Golden State Warriors Swingman Jersey - Icon Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Statement Edition",
-    "price": 109.99,
+    "edition": "Icon Edition",
+    "price": 99.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/golden-state-warriors/jerseys/stephen-curry-golden-state-warriors-jordan-brand-youth-swingman-player-jersey-statement-edition-black/o-3547+t-14706218+d-42225645+f-544474385+z-9-2384900569",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203713960&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fgolden-state-warriors%2Fjerseys%2Fstephen-curry-golden-state-warriors-jordan-brand-youth-swingman-player-jersey-statement-edition-black%2Fo-3547%2Bt-14706218%2Bd-42225645%2Bf-544474385%2Bz-9-2384900569&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/golden-state-warriors/jerseys/stephen-curry-golden-state-warriors-nike-youth-swingman-jersey-icon-edition-royal/o-2425+t-14364018+d-08552345+f-421302176+z-9-1826837229",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200061124&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fgolden-state-warriors%2Fjerseys%2Fstephen-curry-golden-state-warriors-nike-youth-swingman-jersey-icon-edition-royal%2Fo-2425%2Bt-14364018%2Bd-08552345%2Bf-421302176%2Bz-9-1826837229&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -20520,15 +20544,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-205128231",
+    "id": "impact-lids-205088008",
     "playerId": "jazz-chisholm-jr",
     "teamId": "new-york-yankees",
     "league": "mlb",
-    "title": "Jazz Chisholm Jr. New York Yankees Game-Used #13 Gray Jersey vs. San Diego Padres on September 6, 2026",
+    "title": "Jazz Chisholm Jr. New York Yankees Game-Used #13 Gray Nike Jersey vs. Baltimore Orioles on August 20, 2026",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-205128231+u-oynwp98xzgyevqnk9aj6+v-kljegi7yrzuxqgix8ncx.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-205088008+u-g6xlfd8qe2tktbc95zti+v-lms4mfxsurzyotc92y8t.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Jazz Chisholm Jr. New York Yankees Game-Used #13 Gray Jersey vs. San Diego Padres on September 6, 2026"
+      "alt": "Jazz Chisholm Jr. New York Yankees Game-Used #13 Gray Nike Jersey vs. Baltimore Orioles on August 20, 2026"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -20537,8 +20561,8 @@
     "listPrice": 1999.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/new-york-yankees/collectibles-and-memorabilia/jazz-chisholm-jr-new-york-yankees-fanatics-authentic-game-used-number-13-gray-jersey-vs-san-diego-padres-on-september-6-2026/o-3432+t-69225410+d-19554426+f-531379385+z-9-3609165002",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=205128231&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fnew-york-yankees%2Fcollectibles-and-memorabilia%2Fjazz-chisholm-jr-new-york-yankees-fanatics-authentic-game-used-number-13-gray-jersey-vs-san-diego-padres-on-september-6-2026%2Fo-3432%2Bt-69225410%2Bd-19554426%2Bf-531379385%2Bz-9-3609165002&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mlb/new-york-yankees/collectibles-and-memorabilia/jazz-chisholm-jr-new-york-yankees-fanatics-authentic-game-used-number-13-gray-nike-jersey-vs-baltimore-orioles-on-august-20-2026/o-2365+t-03998787+d-08779937+f-465966077+z-9-3665176516",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=205088008&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fnew-york-yankees%2Fcollectibles-and-memorabilia%2Fjazz-chisholm-jr-new-york-yankees-fanatics-authentic-game-used-number-13-gray-nike-jersey-vs-baltimore-orioles-on-august-20-2026%2Fo-2365%2Bt-03998787%2Bd-08779937%2Bf-465966077%2Bz-9-3665176516&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -21048,13 +21072,13 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-2001540725",
+    "id": "impact-lids-202854103",
     "playerId": "george-springer",
     "teamId": "toronto-blue-jays",
     "league": "mlb",
     "title": "Women's Nike George Springer White Toronto Blue Jays Home Replica Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-2001540725+u-elk3esoxoh2agtwlp8h4+v-rgbsravk608bbothrxui.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-202854103+u-xwnhfn1voruqnuirtgcq+v-kjjpdnigvefmoldxowen.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
       "alt": "Women's Nike George Springer White Toronto Blue Jays Home Replica Jersey"
     },
@@ -21065,8 +21089,8 @@
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/toronto-blue-jays/jerseys/george-springer-toronto-blue-jays-nike-womens-home-replica-jersey-white/o-1243+t-81784580+d-75773445+f-3488927459+z-9-2060559948",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001540725&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Ftoronto-blue-jays%2Fjerseys%2Fgeorge-springer-toronto-blue-jays-nike-womens-home-replica-jersey-white%2Fo-1243%2Bt-81784580%2Bd-75773445%2Bf-3488927459%2Bz-9-2060559948&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mlb/toronto-blue-jays/jerseys/george-springer-toronto-blue-jays-nike-womens-home-replica-jersey-white/o-2354+t-47019002+d-97442323+f-456844045+z-9-2060559948",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202854103&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Ftoronto-blue-jays%2Fjerseys%2Fgeorge-springer-toronto-blue-jays-nike-womens-home-replica-jersey-white%2Fo-2354%2Bt-47019002%2Bd-97442323%2Bf-456844045%2Bz-9-2060559948&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -23016,30 +23040,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203186997",
-    "playerId": "jac-caglianone",
-    "teamId": "kansas-city-royals",
-    "league": "mlb",
-    "title": "Men's Nike Jac Caglianone White Kansas City Royals Home Replica Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203186997+u-qfalnuqwsczzzyqdrpob+v-3c5i7wb644t4tor8plfi.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Jac Caglianone White Kansas City Royals Home Replica Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Home",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/kansas-city-royals/jerseys/jac-caglianone-kansas-city-royals-nike-home-replica-jersey-white/o-2354+t-70993165+d-08888956+f-450012975+z-9-1335654569",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203186997&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fkansas-city-royals%2Fjerseys%2Fjac-caglianone-kansas-city-royals-nike-home-replica-jersey-white%2Fo-2354%2Bt-70993165%2Bd-08888956%2Bf-450012975%2Bz-9-1335654569&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203448587",
     "playerId": "jac-caglianone",
     "teamId": "kansas-city-royals",
@@ -23059,6 +23059,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/mlb/kansas-city-royals/jerseys/jac-caglianone-kansas-city-royals-nike-home-replica-jersey-white/o-1210+t-58888698+d-86999045+f-318227376+z-9-1335654569",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203448587&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fkansas-city-royals%2Fjerseys%2Fjac-caglianone-kansas-city-royals-nike-home-replica-jersey-white%2Fo-1210%2Bt-58888698%2Bd-86999045%2Bf-318227376%2Bz-9-1335654569&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203186997",
+    "playerId": "jac-caglianone",
+    "teamId": "kansas-city-royals",
+    "league": "mlb",
+    "title": "Men's Nike Jac Caglianone White Kansas City Royals Home Replica Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203186997+u-qfalnuqwsczzzyqdrpob+v-3c5i7wb644t4tor8plfi.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Jac Caglianone White Kansas City Royals Home Replica Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Home",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/mlb/kansas-city-royals/jerseys/jac-caglianone-kansas-city-royals-nike-home-replica-jersey-white/o-2354+t-70993165+d-08888956+f-450012975+z-9-1335654569",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203186997&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fkansas-city-royals%2Fjerseys%2Fjac-caglianone-kansas-city-royals-nike-home-replica-jersey-white%2Fo-2354%2Bt-70993165%2Bd-08888956%2Bf-450012975%2Bz-9-1335654569&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -26016,30 +26040,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-2002099433",
-    "playerId": "drake-baldwin",
-    "teamId": "atlanta-braves",
-    "league": "mlb",
-    "title": "Men's Nike Drake Baldwin Gray Atlanta Braves Road Replica Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-2002099433+u-nuoenb2p0uz0piguvg7n+v-au5su6y0w3wpor74fs8w.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Drake Baldwin Gray Atlanta Braves Road Replica Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Road",
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/atlanta-braves/jerseys/drake-baldwin-atlanta-braves-nike-road-replica-jersey-gray/o-6709+t-69444150+d-0822237+f-2646591693+z-8-494337589",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2002099433&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fatlanta-braves%2Fjerseys%2Fdrake-baldwin-atlanta-braves-nike-road-replica-jersey-gray%2Fo-6709%2Bt-69444150%2Bd-0822237%2Bf-2646591693%2Bz-8-494337589&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-2001978380",
     "playerId": "drake-baldwin",
     "teamId": "atlanta-braves",
@@ -26059,6 +26059,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/mlb/atlanta-braves/jerseys/drake-baldwin-atlanta-braves-nike-home-replica-jersey-white/o-7832+t-14664183+d-5300568+f-5165728853+z-8-470251326",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001978380&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fatlanta-braves%2Fjerseys%2Fdrake-baldwin-atlanta-braves-nike-home-replica-jersey-white%2Fo-7832%2Bt-14664183%2Bd-5300568%2Bf-5165728853%2Bz-8-470251326&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-2002099433",
+    "playerId": "drake-baldwin",
+    "teamId": "atlanta-braves",
+    "league": "mlb",
+    "title": "Men's Nike Drake Baldwin Gray Atlanta Braves Road Replica Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-2002099433+u-nuoenb2p0uz0piguvg7n+v-au5su6y0w3wpor74fs8w.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Drake Baldwin Gray Atlanta Braves Road Replica Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Road",
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/mlb/atlanta-braves/jerseys/drake-baldwin-atlanta-braves-nike-road-replica-jersey-gray/o-6709+t-69444150+d-0822237+f-2646591693+z-8-494337589",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2002099433&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fatlanta-braves%2Fjerseys%2Fdrake-baldwin-atlanta-braves-nike-road-replica-jersey-gray%2Fo-6709%2Bt-69444150%2Bd-0822237%2Bf-2646591693%2Bz-8-494337589&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -27144,25 +27168,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-2001540245",
+    "id": "impact-lids-2001540254",
     "playerId": "james-wood",
     "teamId": "washington-nationals",
     "league": "mlb",
-    "title": "Men's Nike James Wood Navy Washington Nationals Alternate Replica Jersey",
+    "title": "Men's Nike James Wood Gray Washington Nationals Road Replica Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-2001540245+u-mw2jknymavnzebghhspb+v-z5tp9ovioyz73n5ntljs.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-2001540254+u-cvvsbnigkdakfkl27m6r+v-el4rhofz7juydoinejvw.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike James Wood Navy Washington Nationals Alternate Replica Jersey"
+      "alt": "Men's Nike James Wood Gray Washington Nationals Road Replica Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Alternate",
+    "edition": "Road",
     "price": 97.49,
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/washington-nationals/jerseys/james-wood-washington-nationals-nike-alternate-replica-jersey-navy/o-3421+t-25129003+d-42004556+f-5222444280+z-9-4007357281",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001540245&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fwashington-nationals%2Fjerseys%2Fjames-wood-washington-nationals-nike-alternate-replica-jersey-navy%2Fo-3421%2Bt-25129003%2Bd-42004556%2Bf-5222444280%2Bz-9-4007357281&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mlb/washington-nationals/jerseys/james-wood-washington-nationals-nike-road-replica-jersey-gray/o-3421+t-14568903+d-86669045+f-5216348848+z-9-1235099237",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2001540254&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fwashington-nationals%2Fjerseys%2Fjames-wood-washington-nationals-nike-road-replica-jersey-gray%2Fo-3421%2Bt-14568903%2Bd-86669045%2Bf-5216348848%2Bz-9-1235099237&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -29472,25 +29496,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203260065",
+    "id": "impact-lids-203260066",
     "playerId": "rafael-devers",
     "teamId": "san-francisco-giants",
     "league": "mlb",
-    "title": "Men's Nike Rafael Devers Cream San Francisco Giants Home Replica Jersey",
+    "title": "Men's Nike Rafael Devers Black San Francisco Giants Alternate Replica Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203260065+u-jjccjqi06b2no87ldqtc+v-ifmkultkcionr2gj30mi.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203260066+u-bh9nqwoowjg2wam1z7mn+v-yu62zu5gk5btyt45fc4r.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Rafael Devers Cream San Francisco Giants Home Replica Jersey"
+      "alt": "Men's Nike Rafael Devers Black San Francisco Giants Alternate Replica Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Home",
+    "edition": "Alternate",
     "price": 119.99,
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/san-francisco-giants/jerseys/rafael-devers-san-francisco-giants-nike-home-replica-jersey-cream/o-3487+t-47122250+d-75998978+f-587385753+z-9-1771339699",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203260065&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-francisco-giants%2Fjerseys%2Frafael-devers-san-francisco-giants-nike-home-replica-jersey-cream%2Fo-3487%2Bt-47122250%2Bd-75998978%2Bf-587385753%2Bz-9-1771339699&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mlb/san-francisco-giants/jerseys/rafael-devers-san-francisco-giants-nike-alternate-replica-jersey-black/o-2387+t-81783372+d-86447856+f-481997803+z-9-1535408951",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203260066&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fsan-francisco-giants%2Fjerseys%2Frafael-devers-san-francisco-giants-nike-alternate-replica-jersey-black%2Fo-2387%2Bt-81783372%2Bd-86447856%2Bf-481997803%2Bz-9-1535408951&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -29808,30 +29832,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203195334",
-    "playerId": "corbin-carroll",
-    "teamId": "arizona-diamondbacks",
-    "league": "mlb",
-    "title": "Men's Nike Corbin Carroll Cream Arizona Diamondbacks Home Replica Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203195334+u-qk28xdgemtmnu3plkjez+v-1hmfyv243kev5kszjqoz.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Corbin Carroll Cream Arizona Diamondbacks Home Replica Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Home",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mlb/arizona-diamondbacks/jerseys/corbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream/o-9065+t-14222960+d-4211890+f-815359413+z-8-312855475",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203195334&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Farizona-diamondbacks%2Fjerseys%2Fcorbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream%2Fo-9065%2Bt-14222960%2Bd-4211890%2Bf-815359413%2Bz-8-312855475&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201941954",
     "playerId": "corbin-carroll",
     "teamId": "arizona-diamondbacks",
@@ -29851,6 +29851,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/mlb/arizona-diamondbacks/jerseys/corbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream/o-7843+t-92774160+d-20750+f-947115828+z-6-312855475",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201941954&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Farizona-diamondbacks%2Fjerseys%2Fcorbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream%2Fo-7843%2Bt-92774160%2Bd-20750%2Bf-947115828%2Bz-6-312855475&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203195334",
+    "playerId": "corbin-carroll",
+    "teamId": "arizona-diamondbacks",
+    "league": "mlb",
+    "title": "Men's Nike Corbin Carroll Cream Arizona Diamondbacks Home Replica Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203195334+u-qk28xdgemtmnu3plkjez+v-1hmfyv243kev5kszjqoz.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Corbin Carroll Cream Arizona Diamondbacks Home Replica Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Home",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/mlb/arizona-diamondbacks/jerseys/corbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream/o-9065+t-14222960+d-4211890+f-815359413+z-8-312855475",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203195334&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Farizona-diamondbacks%2Fjerseys%2Fcorbin-carroll-arizona-diamondbacks-nike-home-replica-jersey-cream%2Fo-9065%2Bt-14222960%2Bd-4211890%2Bf-815359413%2Bz-8-312855475&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -34056,15 +34080,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-2037336459094",
+    "id": "impact-lids-2037336239094",
     "playerId": "evan-mobley",
     "teamId": "cleveland-cavaliers",
     "league": "nba",
-    "title": "Evan Mobley Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition",
+    "title": "Evan Mobley Men's Fanatics  White Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[MOBLEY]&set=key[number],value[4]&call=url[http://dmimages.ff.p10/chains/203733645.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[MOBLEY]&set=key[number],value[4]&call=url[http://dmimages.ff.p10/chains/203733623.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Evan Mobley Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition"
+      "alt": "Evan Mobley Men's Fanatics  White Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -34073,8 +34097,8 @@
     "listPrice": 99.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/cleveland-cavaliers/jerseys/-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black/o-2436+t-03581702+d-42880123+f-433243025+z-9-297629133?aid=9094",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2037336459094&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fcleveland-cavaliers%2Fjerseys%2F-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black%2Fo-2436%2Bt-03581702%2Bd-42880123%2Bf-433243025%2Bz-9-297629133%3Faid%3D9094&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/cleveland-cavaliers/jerseys/-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-white/o-5747+t-70708468+d-6499236+f-670599548+z-8-3062914183?aid=9094",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2037336239094&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fcleveland-cavaliers%2Fjerseys%2F-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-white%2Fo-5747%2Bt-70708468%2Bd-6499236%2Bf-670599548%2Bz-8-3062914183%3Faid%3D9094&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -34320,30 +34344,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203733645378602",
-    "playerId": "meleek-thomas",
-    "teamId": "cleveland-cavaliers",
-    "league": "nba",
-    "title": "Meleek Thomas Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition",
-    "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[THOMAS]&set=key[number],value[15]&call=url[http://dmimages.ff.p10/chains/203733645.txt]&scale=size[900]&sink&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Meleek Thomas Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Icon Edition",
-    "price": 74.99,
-    "listPrice": 99.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/cleveland-cavaliers/jerseys/-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black/o-2436+t-03581702+d-42880123+f-433243025+z-9-297629133?aid=378602",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203733645378602&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fcleveland-cavaliers%2Fjerseys%2F-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black%2Fo-2436%2Bt-03581702%2Bd-42880123%2Bf-433243025%2Bz-9-297629133%3Faid%3D378602&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203733623378602",
     "playerId": "meleek-thomas",
     "teamId": "cleveland-cavaliers",
@@ -34363,6 +34363,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nba/cleveland-cavaliers/jerseys/-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-white/o-5747+t-70708468+d-6499236+f-670599548+z-8-3062914183?aid=378602",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203733623378602&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fcleveland-cavaliers%2Fjerseys%2F-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-white%2Fo-5747%2Bt-70708468%2Bd-6499236%2Bf-670599548%2Bz-8-3062914183%3Faid%3D378602&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203733645378602",
+    "playerId": "meleek-thomas",
+    "teamId": "cleveland-cavaliers",
+    "league": "nba",
+    "title": "Meleek Thomas Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition",
+    "image": {
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[THOMAS]&set=key[number],value[15]&call=url[http://dmimages.ff.p10/chains/203733645.txt]&scale=size[900]&sink&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Meleek Thomas Men's Fanatics  Black Cleveland Cavaliers Fast Break Custom Jersey - Icon Edition"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Icon Edition",
+    "price": 74.99,
+    "listPrice": 99.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nba/cleveland-cavaliers/jerseys/-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black/o-2436+t-03581702+d-42880123+f-433243025+z-9-297629133?aid=378602",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203733645378602&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fcleveland-cavaliers%2Fjerseys%2F-cleveland-cavaliers-fanatics-fast-break-custom-jersey-icon-edition-black%2Fo-2436%2Bt-03581702%2Bd-42880123%2Bf-433243025%2Bz-9-297629133%3Faid%3D378602&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -35688,25 +35712,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-5339931330364",
+    "id": "impact-lids-2907621330364",
     "playerId": "andrew-wiggins",
     "teamId": "miami-heat",
     "league": "nba",
-    "title": "Andrew Wiggins Men's Fanatics White Miami Heat Fast Break Custom Replica Jersey - Association Edition",
+    "title": "Andrew Wiggins Men's Fanatics Black Miami Heat Fast Break Custom Replica Jersey - Icon Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[WIGGINS]&set=key[number],value[22]&call=url[http://dmimages.ff.p10/chains/5339931.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[WIGGINS]&set=key[number],value[22]&call=url[http://dmimages.ff.p10/chains/2907621.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Andrew Wiggins Men's Fanatics White Miami Heat Fast Break Custom Replica Jersey - Association Edition"
+      "alt": "Andrew Wiggins Men's Fanatics Black Miami Heat Fast Break Custom Replica Jersey - Icon Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Association Edition",
+    "edition": "Icon Edition",
     "price": 99.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/miami-heat/jerseys/miami-heat-fanatics-fast-break-custom-replica-jersey-association-edition-white/o-4625+t-92033004+d-86009012+f-9529239+z-9-1681806670?aid=330364",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=5339931330364&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmiami-heat%2Fjerseys%2Fmiami-heat-fanatics-fast-break-custom-replica-jersey-association-edition-white%2Fo-4625%2Bt-92033004%2Bd-86009012%2Bf-9529239%2Bz-9-1681806670%3Faid%3D330364&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/miami-heat/jerseys/miami-heat-fanatics-fast-break-custom-replica-jersey-black-icon-edition/o-1314+t-58254115+d-08005612+f-3059031+z-9-932652378?aid=330364",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=2907621330364&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmiami-heat%2Fjerseys%2Fmiami-heat-fanatics-fast-break-custom-replica-jersey-black-icon-edition%2Fo-1314%2Bt-58254115%2Bd-08005612%2Bf-3059031%2Bz-9-932652378%3Faid%3D330364&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -36048,30 +36072,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202983794",
-    "playerId": "og-anunoby",
-    "teamId": "new-york-knicks",
-    "league": "nba",
-    "title": "Men's Fanatics OG Anunoby White New York Knicks Fast Break Replica Player Jersey - Association Edition",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202983794+u-91mrdvzdbb4wegzrtdo3+v-5cgzplh93lgid4znvudk.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics OG Anunoby White New York Knicks Fast Break Replica Player Jersey - Association Edition"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Association Edition",
-    "price": 71.99,
-    "listPrice": 89.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/new-york-knicks/jerseys/og-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-association-edition-white/o-3569+t-36925220+d-08229001+f-565835713+z-9-2754770424",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983794&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fnew-york-knicks%2Fjerseys%2Fog-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-association-edition-white%2Fo-3569%2Bt-36925220%2Bd-08229001%2Bf-565835713%2Bz-9-2754770424&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-202983793",
     "playerId": "og-anunoby",
     "teamId": "new-york-knicks",
@@ -36091,6 +36091,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nba/new-york-knicks/jerseys/og-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-icon-edition-blue/o-2414+t-92703042+d-20337890+f-411617920+z-9-2947074883",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983793&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fnew-york-knicks%2Fjerseys%2Fog-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-icon-edition-blue%2Fo-2414%2Bt-92703042%2Bd-20337890%2Bf-411617920%2Bz-9-2947074883&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202983794",
+    "playerId": "og-anunoby",
+    "teamId": "new-york-knicks",
+    "league": "nba",
+    "title": "Men's Fanatics OG Anunoby White New York Knicks Fast Break Replica Player Jersey - Association Edition",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202983794+u-91mrdvzdbb4wegzrtdo3+v-5cgzplh93lgid4znvudk.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Fanatics OG Anunoby White New York Knicks Fast Break Replica Player Jersey - Association Edition"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Association Edition",
+    "price": 71.99,
+    "listPrice": 89.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nba/new-york-knicks/jerseys/og-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-association-edition-white/o-3569+t-36925220+d-08229001+f-565835713+z-9-2754770424",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983794&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fnew-york-knicks%2Fjerseys%2Fog-anunoby-new-york-knicks-fanatics-fast-break-replica-player-jersey-association-edition-white%2Fo-3569%2Bt-36925220%2Bd-08229001%2Bf-565835713%2Bz-9-2754770424&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -38688,25 +38712,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201910982",
+    "id": "impact-lids-202983836",
     "playerId": "zach-edey",
     "teamId": "memphis-grizzlies",
     "league": "nba",
-    "title": "Men's Fanatics Zach Edey Navy Memphis Grizzlies 2024 NBA Draft Fast Break Player Jersey - Icon Edition",
+    "title": "Men's Fanatics Zach Edey Light Blue Memphis Grizzlies Fast Break Replica Player Jersey - Statement Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201910982+u-7qcit1eb7pbjrjypmpey+v-nob0twe9pujt7faqnnbo.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-202983836+u-wcsmddegtcaeyepgn4qg+v-su5vd0ymbkq853a2sh43.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Zach Edey Navy Memphis Grizzlies 2024 NBA Draft Fast Break Player Jersey - Icon Edition"
+      "alt": "Men's Fanatics Zach Edey Light Blue Memphis Grizzlies Fast Break Replica Player Jersey - Statement Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Icon Edition",
+    "edition": "Statement Edition",
     "price": 71.99,
     "listPrice": 89.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/memphis-grizzlies/jerseys/zach-edey-memphis-grizzlies-fanatics-2024-nba-draft-fast-break-player-jersey-icon-edition-navy/o-3581+t-69369692+d-31334589+f-587209216+z-9-3909358867",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201910982&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmemphis-grizzlies%2Fjerseys%2Fzach-edey-memphis-grizzlies-fanatics-2024-nba-draft-fast-break-player-jersey-icon-edition-navy%2Fo-3581%2Bt-69369692%2Bd-31334589%2Bf-587209216%2Bz-9-3909358867&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/memphis-grizzlies/jerseys/zach-edey-memphis-grizzlies-fanatics-fast-break-replica-player-jersey-statement-edition-light-blue/o-3581+t-58036325+d-19442312+f-587945978+z-9-2227268865",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983836&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmemphis-grizzlies%2Fjerseys%2Fzach-edey-memphis-grizzlies-fanatics-fast-break-replica-player-jersey-statement-edition-light-blue%2Fo-3581%2Bt-58036325%2Bd-19442312%2Bf-587945978%2Bz-9-2227268865&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -38880,30 +38904,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-5339930379880",
-    "playerId": "jerami-grant",
-    "teamId": "memphis-grizzlies",
-    "league": "nba",
-    "title": "Jerami Grant Men's Fanatics White Memphis Grizzlies Fast Break Custom Replica Jersey - Association Edition",
-    "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[GRANT]&set=key[number],value[3]&call=url[http://dmimages.ff.p10/chains/5339930.txt]&scale=size[900]&sink&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Jerami Grant Men's Fanatics White Memphis Grizzlies Fast Break Custom Replica Jersey - Association Edition"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Association Edition",
-    "price": 99.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/memphis-grizzlies/jerseys/memphis-grizzlies-fanatics-fast-break-custom-replica-jersey-association-edition-white/o-9136+t-81927447+d-9722670+f-8126322+z-8-820934035?aid=379880",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=5339930379880&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmemphis-grizzlies%2Fjerseys%2Fmemphis-grizzlies-fanatics-fast-break-custom-replica-jersey-association-edition-white%2Fo-9136%2Bt-81927447%2Bd-9722670%2Bf-8126322%2Bz-8-820934035%3Faid%3D379880&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-5333529379880",
     "playerId": "jerami-grant",
     "teamId": "memphis-grizzlies",
@@ -38923,6 +38923,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nba/memphis-grizzlies/jerseys/memphis-grizzlies-fanatics-custom-fast-break-jersey-statement-edition-light-blue/o-2481+t-58144192+d-20335623+f-7184911+z-9-1245455126?aid=379880",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=5333529379880&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmemphis-grizzlies%2Fjerseys%2Fmemphis-grizzlies-fanatics-custom-fast-break-jersey-statement-edition-light-blue%2Fo-2481%2Bt-58144192%2Bd-20335623%2Bf-7184911%2Bz-9-1245455126%3Faid%3D379880&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-5339930379880",
+    "playerId": "jerami-grant",
+    "teamId": "memphis-grizzlies",
+    "league": "nba",
+    "title": "Jerami Grant Men's Fanatics White Memphis Grizzlies Fast Break Custom Replica Jersey - Association Edition",
+    "image": {
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[GRANT]&set=key[number],value[3]&call=url[http://dmimages.ff.p10/chains/5339930.txt]&scale=size[900]&sink&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Jerami Grant Men's Fanatics White Memphis Grizzlies Fast Break Custom Replica Jersey - Association Edition"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Association Edition",
+    "price": 99.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nba/memphis-grizzlies/jerseys/memphis-grizzlies-fanatics-fast-break-custom-replica-jersey-association-edition-white/o-9136+t-81927447+d-9722670+f-8126322+z-8-820934035?aid=379880",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=5339930379880&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fmemphis-grizzlies%2Fjerseys%2Fmemphis-grizzlies-fanatics-fast-break-custom-replica-jersey-association-edition-white%2Fo-9136%2Bt-81927447%2Bd-9722670%2Bf-8126322%2Bz-8-820934035%3Faid%3D379880&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -39984,30 +40008,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203915463",
-    "playerId": "christian-braun",
-    "teamId": "denver-nuggets",
-    "league": "nba",
-    "title": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Jersey - Icon Edition",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203915463+u-0ocsmp35yqt8l3um9rhl+v-02w2cjkajvuba2lugr17.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Jersey - Icon Edition"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Icon Edition",
-    "price": 71.99,
-    "listPrice": 89.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/denver-nuggets/jerseys/christian-braun-denver-nuggets-fanatics-fast-break-replica-jersey-icon-edition-navy/o-1303+t-47586226+d-64886790+f-307477049+z-9-3885813576",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203915463&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fdenver-nuggets%2Fjerseys%2Fchristian-braun-denver-nuggets-fanatics-fast-break-replica-jersey-icon-edition-navy%2Fo-1303%2Bt-47586226%2Bd-64886790%2Bf-307477049%2Bz-9-3885813576&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-5360624",
     "playerId": "christian-braun",
     "teamId": "denver-nuggets",
@@ -40032,25 +40032,49 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202983821",
+    "id": "impact-lids-203915463",
     "playerId": "christian-braun",
     "teamId": "denver-nuggets",
     "league": "nba",
-    "title": "Men's Fanatics Christian Braun Blue Denver Nuggets Fast Break Replica Player Jersey - Statement Edition",
+    "title": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Jersey - Icon Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202983821+u-gxcwoi2skqzx7cgffzww+v-sld7yy1ukk2fwlwzgjtq.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203915463+u-0ocsmp35yqt8l3um9rhl+v-02w2cjkajvuba2lugr17.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Fanatics Christian Braun Blue Denver Nuggets Fast Break Replica Player Jersey - Statement Edition"
+      "alt": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Jersey - Icon Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Statement Edition",
+    "edition": "Icon Edition",
     "price": 71.99,
     "listPrice": 89.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/denver-nuggets/jerseys/christian-braun-denver-nuggets-fanatics-fast-break-replica-player-jersey-statement-edition-blue/o-1325+t-14363982+d-08665656+f-323211886+z-9-937941626",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983821&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fdenver-nuggets%2Fjerseys%2Fchristian-braun-denver-nuggets-fanatics-fast-break-replica-player-jersey-statement-edition-blue%2Fo-1325%2Bt-14363982%2Bd-08665656%2Bf-323211886%2Bz-9-937941626&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/denver-nuggets/jerseys/christian-braun-denver-nuggets-fanatics-fast-break-replica-jersey-icon-edition-navy/o-1303+t-47586226+d-64886790+f-307477049+z-9-3885813576",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203915463&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fdenver-nuggets%2Fjerseys%2Fchristian-braun-denver-nuggets-fanatics-fast-break-replica-jersey-icon-edition-navy%2Fo-1303%2Bt-47586226%2Bd-64886790%2Bf-307477049%2Bz-9-3885813576&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202983820",
+    "playerId": "christian-braun",
+    "teamId": "denver-nuggets",
+    "league": "nba",
+    "title": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Player Jersey - Icon Edition",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202983820+u-emkjx2mj3jvinqqqeojs+v-kipwcmumo5wi4froq0tt.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Fanatics Christian Braun Navy Denver Nuggets Fast Break Replica Player Jersey - Icon Edition"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Icon Edition",
+    "price": 71.99,
+    "listPrice": 89.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nba/denver-nuggets/jerseys/christian-braun-denver-nuggets-fanatics-fast-break-replica-player-jersey-icon-edition-navy/o-2403+t-03920637+d-86772390+f-402886692+z-9-1710822546",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202983820&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fdenver-nuggets%2Fjerseys%2Fchristian-braun-denver-nuggets-fanatics-fast-break-replica-player-jersey-icon-edition-navy%2Fo-2403%2Bt-03920637%2Bd-86772390%2Bf-402886692%2Bz-9-1710822546&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -43344,25 +43368,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200472713330275",
+    "id": "impact-lids-200472716330275",
     "playerId": "zach-lavine",
     "teamId": "sacramento-kings",
     "league": "nba",
-    "title": "Zach LaVine Men's Fanatics Black Sacramento Kings Fast Break Custom Jersey - Icon Edition",
+    "title": "Zach LaVine Men's Fanatics White Sacramento Kings Fast Break Custom Jersey - Association Edition",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[LAVINE]&set=key[number],value[8]&call=url[http://dmimages.ff.p10/chains/200472713.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[LAVINE]&set=key[number],value[8]&call=url[http://dmimages.ff.p10/chains/200472716.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Zach LaVine Men's Fanatics Black Sacramento Kings Fast Break Custom Jersey - Icon Edition"
+      "alt": "Zach LaVine Men's Fanatics White Sacramento Kings Fast Break Custom Jersey - Association Edition"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Icon Edition",
+    "edition": "Association Edition",
     "price": 99.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nba/sacramento-kings/jerseys/sacramento-kings-fanatics-fast-break-custom-jersey-icon-edition-black/o-3592+t-70037593+d-42006767+f-597441119+z-9-2769148818?aid=330275",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200472713330275&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fsacramento-kings%2Fjerseys%2Fsacramento-kings-fanatics-fast-break-custom-jersey-icon-edition-black%2Fo-3592%2Bt-70037593%2Bd-42006767%2Bf-597441119%2Bz-9-2769148818%3Faid%3D330275&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nba/sacramento-kings/jerseys/sacramento-kings-fanatics-fast-break-custom-jersey-association-edition-white/o-3525+t-47368648+d-08558989+f-524756764+z-9-3578611151?aid=330275",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200472716330275&u=https%3A%2F%2Fwww.fanatics.com%2Fnba%2Fsacramento-kings%2Fjerseys%2Fsacramento-kings-fanatics-fast-break-custom-jersey-association-edition-white%2Fo-3525%2Bt-47368648%2Bd-08558989%2Bf-524756764%2Bz-9-3578611151%3Faid%3D330275&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -44112,15 +44136,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203851546",
+    "id": "impact-lids-203843774",
     "playerId": "myrto-uzuni",
     "teamId": "austin-fc",
     "league": "mls",
-    "title": "Men's adidas Myrto Uzuni Green Austin FC 2025 The Heartbeat On-Field Authentic Jersey",
+    "title": "Men's adidas Myrto Uzuni White Austin FC  2026 The Rooted Kit On-Field Authentic Patch Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203851546+u-aglzwh4dwmlrzydlpctp+v-1tlmhncw4bdatr9wabfi.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203843774+u-3fxvlvd0h2ruqxdtdfst+v-mjni8lf6grcejpcrsyg3.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's adidas Myrto Uzuni Green Austin FC 2025 The Heartbeat On-Field Authentic Jersey"
+      "alt": "Men's adidas Myrto Uzuni White Austin FC  2026 The Rooted Kit On-Field Authentic Patch Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -44129,8 +44153,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mls/austin-fc/jerseys/myrto-uzuni-austin-fc-adidas-2025-the-heartbeat-on-field-authentic-jersey-green/o-4622+t-32037720+d-08882345+f-626823528+z-9-3216539046",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203851546&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Faustin-fc%2Fjerseys%2Fmyrto-uzuni-austin-fc-adidas-2025-the-heartbeat-on-field-authentic-jersey-green%2Fo-4622%2Bt-32037720%2Bd-08882345%2Bf-626823528%2Bz-9-3216539046&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mls/austin-fc/jerseys/myrto-uzuni-austin-fc-adidas-2026-the-rooted-kit-on-field-authentic-patch-jersey-white/o-5700+t-32707742+d-6433786+f-230589049+z-8-2273190295",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203843774&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Faustin-fc%2Fjerseys%2Fmyrto-uzuni-austin-fc-adidas-2026-the-rooted-kit-on-field-authentic-patch-jersey-white%2Fo-5700%2Bt-32707742%2Bd-6433786%2Bf-230589049%2Bz-8-2273190295&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -46128,15 +46152,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203844353",
+    "id": "impact-lids-203854366",
     "playerId": "evander",
     "teamId": "fc-cincinnati",
     "league": "mls",
-    "title": "Men's adidas Evander da Silva Ferreira White FC Cincinnati 2026 The Seven Hills Kit On-Field Authentic Patch Jersey",
+    "title": "Men's adidas Evander da Silva Ferreira Blue FC Cincinnati 2025 Orange and Blue Legacy Kit On-Field Authentic Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203844353+u-fgftfhins8pl9hz0s6am+v-2aegfvakqqpkwl6rpus5.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203854366+u-eqny1xaevk7kiexfpemu+v-bjyxc6e2ugbeypjwkwvw.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's adidas Evander da Silva Ferreira White FC Cincinnati 2026 The Seven Hills Kit On-Field Authentic Patch Jersey"
+      "alt": "Men's adidas Evander da Silva Ferreira Blue FC Cincinnati 2025 Orange and Blue Legacy Kit On-Field Authentic Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -46145,8 +46169,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mls/fc-cincinnati/jerseys/evander-da-silva-ferreira-fc-cincinnati-adidas-2026-the-seven-hills-kit-on-field-authentic-patch-jersey-white/o-1399+t-09683211+d-19339045+f-393475482+z-9-2212830632",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203844353&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Ffc-cincinnati%2Fjerseys%2Fevander-da-silva-ferreira-fc-cincinnati-adidas-2026-the-seven-hills-kit-on-field-authentic-patch-jersey-white%2Fo-1399%2Bt-09683211%2Bd-19339045%2Bf-393475482%2Bz-9-2212830632&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mls/fc-cincinnati/jerseys/evander-da-silva-ferreira-fc-cincinnati-adidas-2025-orange-and-blue-legacy-kit-on-field-authentic-jersey-blue/o-4622+t-98247688+d-42443467+f-622022709+z-9-2366144738",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203854366&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Ffc-cincinnati%2Fjerseys%2Fevander-da-silva-ferreira-fc-cincinnati-adidas-2025-orange-and-blue-legacy-kit-on-field-authentic-jersey-blue%2Fo-4622%2Bt-98247688%2Bd-42443467%2Bf-622022709%2Bz-9-2366144738&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -51168,30 +51192,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203709287333584",
-    "playerId": "onni-valakari",
-    "teamId": "san-diego-fc",
-    "league": "mls",
-    "title": "Onni Valakari Men's adidas  White San Diego FC  2026 Unprecedented Unity Kit On-Field Authentic Patch Custom Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[VALAKARI]&set=key[number],value[8]&call=url[http://dmimages.ff.p10/chains/203709287.txt]&scale=size[900]&sink&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Onni Valakari Men's adidas  White San Diego FC  2026 Unprecedented Unity Kit On-Field Authentic Patch Custom Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 194.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mls/san-diego-fc/jerseys/-san-diego-fc-adidas-2026-unprecedented-unity-kit-on-field-authentic-patch-custom-jersey-white/o-2466+t-14642834+d-86338945+f-464322015+z-9-1939891432?aid=333584",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203709287333584&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Fsan-diego-fc%2Fjerseys%2F-san-diego-fc-adidas-2026-unprecedented-unity-kit-on-field-authentic-patch-custom-jersey-white%2Fo-2466%2Bt-14642834%2Bd-86338945%2Bf-464322015%2Bz-9-1939891432%3Faid%3D333584&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203732163333584",
     "playerId": "onni-valakari",
     "teamId": "san-diego-fc",
@@ -51211,6 +51211,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/mls/san-diego-fc/jerseys/san-diego-fc-adidas-2025-state-of-flow-on-field-authentic-custom-jersey-navy/o-2444+t-69192834+d-97446778+f-449855009+z-9-700029841?aid=333584",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203732163333584&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Fsan-diego-fc%2Fjerseys%2Fsan-diego-fc-adidas-2025-state-of-flow-on-field-authentic-custom-jersey-navy%2Fo-2444%2Bt-69192834%2Bd-97446778%2Bf-449855009%2Bz-9-700029841%3Faid%3D333584&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203709287333584",
+    "playerId": "onni-valakari",
+    "teamId": "san-diego-fc",
+    "league": "mls",
+    "title": "Onni Valakari Men's adidas  White San Diego FC  2026 Unprecedented Unity Kit On-Field Authentic Patch Custom Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[VALAKARI]&set=key[number],value[8]&call=url[http://dmimages.ff.p10/chains/203709287.txt]&scale=size[900]&sink&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Onni Valakari Men's adidas  White San Diego FC  2026 Unprecedented Unity Kit On-Field Authentic Patch Custom Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 194.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/mls/san-diego-fc/jerseys/-san-diego-fc-adidas-2026-unprecedented-unity-kit-on-field-authentic-patch-custom-jersey-white/o-2466+t-14642834+d-86338945+f-464322015+z-9-1939891432?aid=333584",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203709287333584&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Fsan-diego-fc%2Fjerseys%2F-san-diego-fc-adidas-2026-unprecedented-unity-kit-on-field-authentic-patch-custom-jersey-white%2Fo-2466%2Bt-14642834%2Bd-86338945%2Bf-464322015%2Bz-9-1939891432%3Faid%3D333584&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -51264,15 +51288,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203854429",
+    "id": "impact-lids-203846926",
     "playerId": "jeppe-tverskov",
     "teamId": "san-diego-fc",
     "league": "mls",
-    "title": "Women's adidas Jeppe Tverskov Navy San Diego FC 2025 State of Flow Replica Jersey",
+    "title": "Women's adidas Jeppe Tverskov White San Diego FC 2026 Unprecedented Unity Kit Replica Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203854429+u-7xcmv0v1ctk6zxfe4k5b+v-hqk6xeu8x5tuhlerv8vg.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203846926+u-954glaw9rs39hzkmkw0g+v-a4oyotlerxg3nhp0iuip.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's adidas Jeppe Tverskov Navy San Diego FC 2025 State of Flow Replica Jersey"
+      "alt": "Women's adidas Jeppe Tverskov White San Diego FC 2026 Unprecedented Unity Kit Replica Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -51281,8 +51305,8 @@
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/mls/san-diego-fc/jerseys/jeppe-tverskov-san-diego-fc-adidas-womens-2025-state-of-flow-replica-jersey-navy/o-7966+t-47191790+d-9722348+f-844943656+z-8-1467576574",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203854429&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Fsan-diego-fc%2Fjerseys%2Fjeppe-tverskov-san-diego-fc-adidas-womens-2025-state-of-flow-replica-jersey-navy%2Fo-7966%2Bt-47191790%2Bd-9722348%2Bf-844943656%2Bz-8-1467576574&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/mls/san-diego-fc/jerseys/jeppe-tverskov-san-diego-fc-adidas-womens-2026-celebration-of-unprecedented-unity-kit-replica-jersey-white/o-4600+t-47867345+d-20994512+f-607610110+z-9-3913460420",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203846926&u=https%3A%2F%2Fwww.fanatics.com%2Fmls%2Fsan-diego-fc%2Fjerseys%2Fjeppe-tverskov-san-diego-fc-adidas-womens-2026-celebration-of-unprecedented-unity-kit-replica-jersey-white%2Fo-4600%2Bt-47867345%2Bd-20994512%2Bf-607610110%2Bz-9-3913460420&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -55800,25 +55824,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201041542",
+    "id": "impact-lids-201562350",
     "playerId": "trey-mcbride",
     "teamId": "arizona-cardinals",
     "league": "nfl",
-    "title": "Men's Nike Trey McBride Cardinal Arizona Cardinals Team Game Jersey",
+    "title": "Men's Nike Trey McBride  Black Arizona Cardinals Alternate Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201041542+u-4wvienogsnesrahusm3p+v-onyb7wdxyyo6yuud7pez.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-201562350+u-6ncg8fd08vaqestl9nid+v-u7dypxyvpkn17edsmvmz.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Trey McBride Cardinal Arizona Cardinals Team Game Jersey"
+      "alt": "Men's Nike Trey McBride  Black Arizona Cardinals Alternate Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": null,
+    "edition": "Alternate",
     "price": 119.99,
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/arizona-cardinals/jerseys/trey-mcbride-arizona-cardinals-nike-team-game-jersey-cardinal/o-5727+t-36714542+d-7511906+f-438488637+z-8-3783185489",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201041542&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Farizona-cardinals%2Fjerseys%2Ftrey-mcbride-arizona-cardinals-nike-team-game-jersey-cardinal%2Fo-5727%2Bt-36714542%2Bd-7511906%2Bf-438488637%2Bz-8-3783185489&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/arizona-cardinals/jerseys/trey-mcbride-arizona-cardinals-nike-alternate-game-jersey-black/o-1305+t-70049086+d-53774512+f-308550824+z-9-3693417098",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201562350&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Farizona-cardinals%2Fjerseys%2Ftrey-mcbride-arizona-cardinals-nike-alternate-game-jersey-black%2Fo-1305%2Bt-70049086%2Bd-53774512%2Bf-308550824%2Bz-9-3693417098&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -55872,30 +55896,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201360782",
-    "playerId": "jeremiyah-love",
-    "teamId": "arizona-cardinals",
-    "league": "nfl",
-    "title": "Men's Nike Jeremiyah Love Black Arizona Cardinals Alternate Game Player Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201360782+u-y1y1nzmqngateyzgsv5x+v-zzbs13otf8v9fww0xpuu.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Jeremiyah Love Black Arizona Cardinals Alternate Game Player Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/arizona-cardinals/jerseys/jeremiyah-love-arizona-cardinals-nike-alternate-game-player-jersey-black/o-2405+t-81719042+d-53442334+f-409054224+z-9-829916813",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201360782&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Farizona-cardinals%2Fjerseys%2Fjeremiyah-love-arizona-cardinals-nike-alternate-game-player-jersey-black%2Fo-2405%2Bt-81719042%2Bd-53442334%2Bf-409054224%2Bz-9-829916813&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201360832",
     "playerId": "jeremiyah-love",
     "teamId": "arizona-cardinals",
@@ -55915,6 +55915,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/arizona-cardinals/jerseys/jeremiyah-love-arizona-cardinals-nike-game-player-jersey-white/o-1349+t-92822308+d-86449078+f-340180671+z-9-156227109",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201360832&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Farizona-cardinals%2Fjerseys%2Fjeremiyah-love-arizona-cardinals-nike-game-player-jersey-white%2Fo-1349%2Bt-92822308%2Bd-86449078%2Bf-340180671%2Bz-9-156227109&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-201360782",
+    "playerId": "jeremiyah-love",
+    "teamId": "arizona-cardinals",
+    "league": "nfl",
+    "title": "Men's Nike Jeremiyah Love Black Arizona Cardinals Alternate Game Player Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-201360782+u-y1y1nzmqngateyzgsv5x+v-zzbs13otf8v9fww0xpuu.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Jeremiyah Love Black Arizona Cardinals Alternate Game Player Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Alternate",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/arizona-cardinals/jerseys/jeremiyah-love-arizona-cardinals-nike-alternate-game-player-jersey-black/o-2405+t-81719042+d-53442334+f-409054224+z-9-829916813",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201360782&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Farizona-cardinals%2Fjerseys%2Fjeremiyah-love-arizona-cardinals-nike-alternate-game-player-jersey-black%2Fo-2405%2Bt-81719042%2Bd-53442334%2Bf-409054224%2Bz-9-829916813&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -56376,15 +56400,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203450185",
+    "id": "impact-lids-203450184",
     "playerId": "drake-london",
     "teamId": "atlanta-falcons",
     "league": "nfl",
-    "title": "Youth Nike Drake London White Atlanta Falcons Game Jersey",
+    "title": "Youth Nike Drake London Red Atlanta Falcons Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203450185+u-czzpzdsaykchkfsdsnom+v-l4m7hjfihtpoxqpxedia.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203450184+u-joz9arpmb9fcl5wrikiy+v-fumpjlfodogl0szs1kmz.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Youth Nike Drake London White Atlanta Falcons Game Jersey"
+      "alt": "Youth Nike Drake London Red Atlanta Falcons Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -56393,8 +56417,8 @@
     "listPrice": 109.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/atlanta-falcons/jerseys/drake-london-atlanta-falcons-nike-youth-game-jersey-white/o-1305+t-03049076+d-42110134+f-303447595+z-9-2946520692",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203450185&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fatlanta-falcons%2Fjerseys%2Fdrake-london-atlanta-falcons-nike-youth-game-jersey-white%2Fo-1305%2Bt-03049076%2Bd-42110134%2Bf-303447595%2Bz-9-2946520692&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/atlanta-falcons/jerseys/drake-london-atlanta-falcons-nike-youth-game-jersey-red/o-3550+t-58609087+d-19009034+f-558048283+z-9-784569478",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203450184&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fatlanta-falcons%2Fjerseys%2Fdrake-london-atlanta-falcons-nike-youth-game-jersey-red%2Fo-3550%2Bt-58609087%2Bd-19009034%2Bf-558048283%2Bz-9-784569478&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -57096,30 +57120,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203103033",
-    "playerId": "devin-lloyd",
-    "teamId": "carolina-panthers",
-    "league": "nfl",
-    "title": "Men's Nike Devin Lloyd Black Carolina Panthers Team Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203103033+u-ijapsrbq52mzq4hanoi1+v-9fdezdjcc5xkrirvnjoc.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Devin Lloyd Black Carolina Panthers Team Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/carolina-panthers/jerseys/devin-lloyd-carolina-panthers-nike-team-game-jersey-black/o-2416+t-25155713+d-53228901+f-415254551+z-9-4173789904",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203103033&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fcarolina-panthers%2Fjerseys%2Fdevin-lloyd-carolina-panthers-nike-team-game-jersey-black%2Fo-2416%2Bt-25155713%2Bd-53228901%2Bf-415254551%2Bz-9-4173789904&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201360835",
     "playerId": "devin-lloyd",
     "teamId": "carolina-panthers",
@@ -57139,6 +57139,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/carolina-panthers/jerseys/devin-lloyd-carolina-panthers-nike-alternate-game-jersey-blue/o-1383+t-47933579+d-53770101+f-385297305+z-9-205527214",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201360835&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fcarolina-panthers%2Fjerseys%2Fdevin-lloyd-carolina-panthers-nike-alternate-game-jersey-blue%2Fo-1383%2Bt-47933579%2Bd-53770101%2Bf-385297305%2Bz-9-205527214&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203103033",
+    "playerId": "devin-lloyd",
+    "teamId": "carolina-panthers",
+    "league": "nfl",
+    "title": "Men's Nike Devin Lloyd Black Carolina Panthers Team Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203103033+u-ijapsrbq52mzq4hanoi1+v-9fdezdjcc5xkrirvnjoc.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Devin Lloyd Black Carolina Panthers Team Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/carolina-panthers/jerseys/devin-lloyd-carolina-panthers-nike-team-game-jersey-black/o-2416+t-25155713+d-53228901+f-415254551+z-9-4173789904",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203103033&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fcarolina-panthers%2Fjerseys%2Fdevin-lloyd-carolina-panthers-nike-team-game-jersey-black%2Fo-2416%2Bt-25155713%2Bd-53228901%2Bf-415254551%2Bz-9-4173789904&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -57480,25 +57504,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200075648",
+    "id": "impact-lids-200075650",
     "playerId": "tee-higgins",
     "teamId": "cincinnati-bengals",
     "league": "nfl",
-    "title": "Women's Nike Tee Higgins  Orange Cincinnati Bengals Alternate Game Jersey",
+    "title": "Women's Nike Tee Higgins Black Cincinnati Bengals Game Player Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200075648+u-7prm6vaakmyam7zgfoov+v-ycpdcjukm2ga9ax9uzt5.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-200075650+u-vf0safp8dheny8embrsl+v-yxzwjn6kscw4wthbq4ku.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Tee Higgins  Orange Cincinnati Bengals Alternate Game Jersey"
+      "alt": "Women's Nike Tee Higgins Black Cincinnati Bengals Game Player Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": "Alternate",
+    "edition": null,
     "price": 149.99,
     "listPrice": null,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/cincinnati-bengals/jerseys/tee-higgins-cincinnati-bengals-nike-womens-alternate-game-jersey-orange/o-1361+t-92264693+d-08778956+f-369214616+z-9-2022127961",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200075648&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fcincinnati-bengals%2Fjerseys%2Ftee-higgins-cincinnati-bengals-nike-womens-alternate-game-jersey-orange%2Fo-1361%2Bt-92264693%2Bd-08778956%2Bf-369214616%2Bz-9-2022127961&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/cincinnati-bengals/jerseys/tee-higgins-cincinnati-bengals-nike-womens-game-player-jersey-black/o-7916+t-92605704+d-3188898+f-396578437+z-8-3989571931",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200075650&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fcincinnati-bengals%2Fjerseys%2Ftee-higgins-cincinnati-bengals-nike-womens-game-player-jersey-black%2Fo-7916%2Bt-92605704%2Bd-3188898%2Bf-396578437%2Bz-8-3989571931&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -58752,30 +58776,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201983091",
-    "playerId": "josh-hines-allen",
-    "teamId": "jacksonville-jaguars",
-    "league": "nfl",
-    "title": "Men's Nike Josh Hines-Allen White Jacksonville Jaguars Player Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201983091+u-h20bzxd9rbwbusdnmeta+v-2mlpwuu20i8qyctgyaoy.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Josh Hines-Allen White Jacksonville Jaguars Player Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/jacksonville-jaguars/jerseys/josh-hines-allen-jacksonville-jaguars-nike-player-game-jersey-white/o-2449+t-36829257+d-19119034+f-444778100+z-9-952707561",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201983091&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fjacksonville-jaguars%2Fjerseys%2Fjosh-hines-allen-jacksonville-jaguars-nike-player-game-jersey-white%2Fo-2449%2Bt-36829257%2Bd-19119034%2Bf-444778100%2Bz-9-952707561&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201983093",
     "playerId": "josh-hines-allen",
     "teamId": "jacksonville-jaguars",
@@ -58819,6 +58819,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/jacksonville-jaguars/jerseys/josh-hines-allen-jacksonville-jaguars-nike-team-game-jersey-teal/o-2416+t-03156968+d-53001234+f-411035662+z-9-2241204769",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201979161&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fjacksonville-jaguars%2Fjerseys%2Fjosh-hines-allen-jacksonville-jaguars-nike-team-game-jersey-teal%2Fo-2416%2Bt-03156968%2Bd-53001234%2Bf-411035662%2Bz-9-2241204769&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-201983091",
+    "playerId": "josh-hines-allen",
+    "teamId": "jacksonville-jaguars",
+    "league": "nfl",
+    "title": "Men's Nike Josh Hines-Allen White Jacksonville Jaguars Player Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-201983091+u-h20bzxd9rbwbusdnmeta+v-2mlpwuu20i8qyctgyaoy.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Josh Hines-Allen White Jacksonville Jaguars Player Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/jacksonville-jaguars/jerseys/josh-hines-allen-jacksonville-jaguars-nike-player-game-jersey-white/o-2449+t-36829257+d-19119034+f-444778100+z-9-952707561",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201983091&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fjacksonville-jaguars%2Fjerseys%2Fjosh-hines-allen-jacksonville-jaguars-nike-player-game-jersey-white%2Fo-2449%2Bt-36829257%2Bd-19119034%2Bf-444778100%2Bz-9-952707561&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -60048,30 +60072,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202260933",
-    "playerId": "jordyn-brooks",
-    "teamId": "miami-dolphins",
-    "league": "nfl",
-    "title": "Men's Nike Jordyn Brooks  Aqua Miami Dolphins  Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202260933+u-wapjx2qod3njsu52bc4g+v-xaenpzh0dahfzrgzmhg8.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Jordyn Brooks  Aqua Miami Dolphins  Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/miami-dolphins/jerseys/jordyn-brooks-miami-dolphins-nike-game-jersey-aqua/o-2472+t-14823694+d-42330156+f-473099363+z-9-1287661231",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202260933&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fmiami-dolphins%2Fjerseys%2Fjordyn-brooks-miami-dolphins-nike-game-jersey-aqua%2Fo-2472%2Bt-14823694%2Bd-42330156%2Bf-473099363%2Bz-9-1287661231&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-205074737",
     "playerId": "jordyn-brooks",
     "teamId": "miami-dolphins",
@@ -60091,6 +60091,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/miami-dolphins/jerseys/jordyn-brooks-miami-dolphins-nike-game-jersey-aqua/o-1327+t-70820372+d-42662390+f-322871199+z-9-1287661231",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=205074737&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fmiami-dolphins%2Fjerseys%2Fjordyn-brooks-miami-dolphins-nike-game-jersey-aqua%2Fo-1327%2Bt-70820372%2Bd-42662390%2Bf-322871199%2Bz-9-1287661231&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202260933",
+    "playerId": "jordyn-brooks",
+    "teamId": "miami-dolphins",
+    "league": "nfl",
+    "title": "Men's Nike Jordyn Brooks  Aqua Miami Dolphins  Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202260933+u-wapjx2qod3njsu52bc4g+v-xaenpzh0dahfzrgzmhg8.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Jordyn Brooks  Aqua Miami Dolphins  Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/miami-dolphins/jerseys/jordyn-brooks-miami-dolphins-nike-game-jersey-aqua/o-2472+t-14823694+d-42330156+f-473099363+z-9-1287661231",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202260933&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fmiami-dolphins%2Fjerseys%2Fjordyn-brooks-miami-dolphins-nike-game-jersey-aqua%2Fo-2472%2Bt-14823694%2Bd-42330156%2Bf-473099363%2Bz-9-1287661231&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -60384,30 +60408,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201359841",
-    "playerId": "tyler-shough",
-    "teamId": "new-orleans-saints",
-    "league": "nfl",
-    "title": "Men's Nike Tyler Shough Black New Orleans Saints Team Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201359841+u-c93vpcqocmk78anyups8+v-ednaspsg8yl3y9rqxplh.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Tyler Shough Black New Orleans Saints Team Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/new-orleans-saints/jerseys/tyler-shough-new-orleans-saints-nike-team-game-jersey-black/o-3549+t-69261475+d-53555623+f-547566396+z-9-3440447110",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201359841&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-orleans-saints%2Fjerseys%2Ftyler-shough-new-orleans-saints-nike-team-game-jersey-black%2Fo-3549%2Bt-69261475%2Bd-53555623%2Bf-547566396%2Bz-9-3440447110&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-203894973",
     "playerId": "tyler-shough",
     "teamId": "new-orleans-saints",
@@ -60427,6 +60427,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/new-orleans-saints/jerseys/nike-tyler-shough-new-orleans-saints-white-game-player-jersey/o-3583+t-92046931+d-08882356+f-582857955+z-9-2095254803",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203894973&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-orleans-saints%2Fjerseys%2Fnike-tyler-shough-new-orleans-saints-white-game-player-jersey%2Fo-3583%2Bt-92046931%2Bd-08882356%2Bf-582857955%2Bz-9-2095254803&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-201359841",
+    "playerId": "tyler-shough",
+    "teamId": "new-orleans-saints",
+    "league": "nfl",
+    "title": "Men's Nike Tyler Shough Black New Orleans Saints Team Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-201359841+u-c93vpcqocmk78anyups8+v-ednaspsg8yl3y9rqxplh.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Tyler Shough Black New Orleans Saints Team Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/new-orleans-saints/jerseys/tyler-shough-new-orleans-saints-nike-team-game-jersey-black/o-3549+t-69261475+d-53555623+f-547566396+z-9-3440447110",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201359841&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-orleans-saints%2Fjerseys%2Ftyler-shough-new-orleans-saints-nike-team-game-jersey-black%2Fo-3549%2Bt-69261475%2Bd-53555623%2Bf-547566396%2Bz-9-3440447110&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -60720,13 +60744,13 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203103026",
+    "id": "impact-lids-203103041",
     "playerId": "travis-etienne-jr",
     "teamId": "new-orleans-saints",
     "league": "nfl",
     "title": "Men's Nike Travis Etienne Jr White New Orleans Saints Game Player Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203103026+u-8dxelesxnw4hukqz1nfx+v-348fcwwfdvq4k0lf2rrf.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-203103041+u-5khgzc29fkf4iiqwhb9y+v-eymvcew8bzosgrsqlieq.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
       "alt": "Men's Nike Travis Etienne Jr White New Orleans Saints Game Player Jersey"
     },
@@ -60737,8 +60761,8 @@
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/new-orleans-saints/jerseys/travis-etienne-jr-new-orleans-saints-nike-game-player-jersey-white/o-1338+t-70591497+d-64775612+f-330612691+z-9-131728292",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203103026&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-orleans-saints%2Fjerseys%2Ftravis-etienne-jr-new-orleans-saints-nike-game-player-jersey-white%2Fo-1338%2Bt-70591497%2Bd-64775612%2Bf-330612691%2Bz-9-131728292&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/new-orleans-saints/jerseys/travis-etienne-jr-new-orleans-saints-nike-game-player-jersey-white/o-2472+t-81939220+d-64227856+f-471095668+z-9-131728292",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203103041&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-orleans-saints%2Fjerseys%2Ftravis-etienne-jr-new-orleans-saints-nike-game-player-jersey-white%2Fo-2472%2Bt-81939220%2Bd-64227856%2Bf-471095668%2Bz-9-131728292&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -61488,15 +61512,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200422511",
+    "id": "impact-lids-200422512",
     "playerId": "breece-hall",
     "teamId": "new-york-jets",
     "league": "nfl",
-    "title": "Women's Nike Breece Hall Legacy Green New York Jets Game Jersey",
+    "title": "Women's Nike Breece Hall Legacy White New York Jets Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200422511+u-pslz3fv8dte7vgjru9dq+v-cbf43kfuhs5hi6einlbs.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-200422512+u-sdlbfnddeltzjepaz0xv+v-ozwc0ofzqrxwm7jvl0wn.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Breece Hall Legacy Green New York Jets Game Jersey"
+      "alt": "Women's Nike Breece Hall Legacy White New York Jets Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -61505,8 +61529,8 @@
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/new-york-jets/jerseys/breece-hall-new-york-jets-nike-womens-game-jersey-legacy-green/o-5772+t-58488244+d-2066456+f-954264156+z-8-3588428533",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200422511&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-york-jets%2Fjerseys%2Fbreece-hall-new-york-jets-nike-womens-game-jersey-legacy-green%2Fo-5772%2Bt-58488244%2Bd-2066456%2Bf-954264156%2Bz-8-3588428533&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/new-york-jets/jerseys/breece-hall-new-york-jets-nike-womens-game-jersey-legacy-white/o-3550+t-58824855+d-08774556+f-555267586+z-9-2261030104",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200422512&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-york-jets%2Fjerseys%2Fbreece-hall-new-york-jets-nike-womens-game-jersey-legacy-white%2Fo-3550%2Bt-58824855%2Bd-08774556%2Bf-555267586%2Bz-9-2261030104&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -61632,6 +61656,30 @@
     "flagged": null
   },
   {
+    "id": "impact-lids-200109032",
+    "playerId": "baker-mayfield",
+    "teamId": "tampa-bay-buccaneers",
+    "league": "nfl",
+    "title": "Men's Nike Baker Mayfield White Tampa Bay Buccaneers Away Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-200109032+u-ghec5tz79xngupskcxdc+v-isnqv7j7i3wwwgtgdonc.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Baker Mayfield White Tampa Bay Buccaneers Away Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Away",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/tampa-bay-buccaneers/jerseys/baker-mayfield-tampa-bay-buccaneers-nike-away-game-jersey-white/o-8050+t-69710545+d-7522019+f-767146230+z-8-1732950945",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200109032&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Ftampa-bay-buccaneers%2Fjerseys%2Fbaker-mayfield-tampa-bay-buccaneers-nike-away-game-jersey-white%2Fo-8050%2Bt-69710545%2Bd-7522019%2Bf-767146230%2Bz-8-1732950945&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
     "id": "impact-lids-200057865",
     "playerId": "baker-mayfield",
     "teamId": "tampa-bay-buccaneers",
@@ -61675,30 +61723,6 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/tampa-bay-buccaneers/jerseys/baker-mayfield-tampa-bay-buccaneers-nike-womens-away-game-jersey-white/o-3550+t-58486112+d-53996756+f-555560529+z-9-2613835469",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200109033&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Ftampa-bay-buccaneers%2Fjerseys%2Fbaker-mayfield-tampa-bay-buccaneers-nike-womens-away-game-jersey-white%2Fo-3550%2Bt-58486112%2Bd-53996756%2Bf-555560529%2Bz-9-2613835469&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
-    "id": "impact-lids-202682188",
-    "playerId": "baker-mayfield",
-    "teamId": "tampa-bay-buccaneers",
-    "league": "nfl",
-    "title": "Women's Nike Baker Mayfield White '76 Tampa Bay Buccaneers  Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202682188+u-syvxwzyeugeqw069qriz+v-osgko4snr7svpxzmswqq.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Baker Mayfield White '76 Tampa Bay Buccaneers  Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/tampa-bay-buccaneers/jerseys/baker-mayfield-76-tampa-bay-buccaneers-nike-womens-game-jersey-white/o-8050+t-03711690+d-6411019+f-709778286+z-8-217884062",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202682188&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Ftampa-bay-buccaneers%2Fjerseys%2Fbaker-mayfield-76-tampa-bay-buccaneers-nike-womens-game-jersey-white%2Fo-8050%2Bt-03711690%2Bd-6411019%2Bf-709778286%2Bz-8-217884062&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -62856,30 +62880,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202120675",
-    "playerId": "kyle-hamilton",
-    "teamId": "baltimore-ravens",
-    "league": "nfl",
-    "title": "Men's Nike Kyle Hamilton Black Baltimore Ravens Alternate Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202120675+u-f2ttyykta6sv7anxp7w4+v-dmvpmnutpfo3ni5ai1a7.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Kyle Hamilton Black Baltimore Ravens Alternate Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": "Alternate",
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/kyle-hamilton-baltimore-ravens-nike-alternate-game-jersey-black/o-3550+t-03710288+d-08449045+f-552828614+z-9-834106601",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120675&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Fkyle-hamilton-baltimore-ravens-nike-alternate-game-jersey-black%2Fo-3550%2Bt-03710288%2Bd-08449045%2Bf-552828614%2Bz-9-834106601&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-202120695",
     "playerId": "kyle-hamilton",
     "teamId": "baltimore-ravens",
@@ -62899,6 +62899,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/kyle-hamilton-baltimore-ravens-nike-team-game-jersey-purple/o-3572+t-03370244+d-19005667+f-572424790+z-9-1037202784",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120695&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Fkyle-hamilton-baltimore-ravens-nike-team-game-jersey-purple%2Fo-3572%2Bt-03370244%2Bd-19005667%2Bf-572424790%2Bz-9-1037202784&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-202120675",
+    "playerId": "kyle-hamilton",
+    "teamId": "baltimore-ravens",
+    "league": "nfl",
+    "title": "Men's Nike Kyle Hamilton Black Baltimore Ravens Alternate Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-202120675+u-f2ttyykta6sv7anxp7w4+v-dmvpmnutpfo3ni5ai1a7.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Kyle Hamilton Black Baltimore Ravens Alternate Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": "Alternate",
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/baltimore-ravens/jerseys/kyle-hamilton-baltimore-ravens-nike-alternate-game-jersey-black/o-3550+t-03710288+d-08449045+f-552828614+z-9-834106601",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120675&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fbaltimore-ravens%2Fjerseys%2Fkyle-hamilton-baltimore-ravens-nike-alternate-game-jersey-black%2Fo-3550%2Bt-03710288%2Bd-08449045%2Bf-552828614%2Bz-9-834106601&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -63792,25 +63816,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-3687692",
+    "id": "impact-lids-4428424",
     "playerId": "dak-prescott",
     "teamId": "dallas-cowboys",
     "league": "nfl",
-    "title": "Women's Nike Dak Prescott Navy Dallas Cowboys Game Team Jersey",
+    "title": "Women's Nike Dak Prescott White Dallas Cowboys Alternate Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-3687692+u-amozhdej1517n5kuh670+v-gd1zumbpmn88vfmqmsfw.jpg?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_pi4428000_ff_4428424-b68be2130c5b1b19a934_full.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Women's Nike Dak Prescott Navy Dallas Cowboys Game Team Jersey"
+      "alt": "Women's Nike Dak Prescott White Dallas Cowboys Alternate Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": null,
+    "edition": "Alternate",
     "price": 119.99,
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/dak-prescott-dallas-cowboys-nike-womens-game-team-jersey-navy/o-4605+t-03260240+d-19335656+f-7689633+z-9-4144131644",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3687692&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fdak-prescott-dallas-cowboys-nike-womens-game-team-jersey-navy%2Fo-4605%2Bt-03260240%2Bd-19335656%2Bf-7689633%2Bz-9-4144131644&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/dak-prescott-dallas-cowboys-nike-womens-alternate-game-jersey-white/o-3583+t-36489117+d-19446734+f-7252335+z-9-2475330561",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=4428424&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fdak-prescott-dallas-cowboys-nike-womens-alternate-game-jersey-white%2Fo-3583%2Bt-36489117%2Bd-19446734%2Bf-7252335%2Bz-9-2475330561&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -64512,30 +64536,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-200422498",
-    "playerId": "jared-goff",
-    "teamId": "detroit-lions",
-    "league": "nfl",
-    "title": "Men's Nike Jared Goff Blue Detroit Lions Team Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-200422498+u-mpt5s4cibk3eegrcncmx+v-boguf017kyjadddhxlpj.png?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Jared Goff Blue Detroit Lions Team Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/jared-goff-detroit-lions-nike-team-game-jersey-blue/o-3550+t-47265708+d-75661267+f-554672159+z-9-2226146565",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200422498&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fjared-goff-detroit-lions-nike-team-game-jersey-blue%2Fo-3550%2Bt-47265708%2Bd-75661267%2Bf-554672159%2Bz-9-2226146565&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-200563678",
     "playerId": "jared-goff",
     "teamId": "detroit-lions",
@@ -64555,6 +64555,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/jared-goff-detroit-lions-nike-alternate-game-jersey-blue/o-2494+t-81714608+d-31222323+f-498203990+z-9-492803685",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200563678&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fjared-goff-detroit-lions-nike-alternate-game-jersey-blue%2Fo-2494%2Bt-81714608%2Bd-31222323%2Bf-498203990%2Bz-9-492803685&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-200422498",
+    "playerId": "jared-goff",
+    "teamId": "detroit-lions",
+    "league": "nfl",
+    "title": "Men's Nike Jared Goff Blue Detroit Lions Team Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-200422498+u-mpt5s4cibk3eegrcncmx+v-boguf017kyjadddhxlpj.png?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Jared Goff Blue Detroit Lions Team Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/jared-goff-detroit-lions-nike-team-game-jersey-blue/o-3550+t-47265708+d-75661267+f-554672159+z-9-2226146565",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=200422498&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fjared-goff-detroit-lions-nike-team-game-jersey-blue%2Fo-3550%2Bt-47265708%2Bd-75661267%2Bf-554672159%2Bz-9-2226146565&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -68016,30 +68040,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-203410415",
-    "playerId": "jacory-croskey-merritt",
-    "teamId": "washington-commanders",
-    "league": "nfl",
-    "title": "Men's Nike Jacory Croskey-Merritt White Washington Commanders Game Super Bowl Era Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-203410415+u-tq6hhxt7knlpc4ufnwn6+v-pno3mfhimquy0nzpadam.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Jacory Croskey-Merritt White Washington Commanders Game Super Bowl Era Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 119.99,
-    "listPrice": 149.99,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/washington-commanders/jerseys/jacory-croskey-merritt-washington-commanders-nike-game-super-bowl-era-jersey-white/o-3594+t-03153847+d-86663456+f-593544278+z-9-2055410774",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203410415&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fwashington-commanders%2Fjerseys%2Fjacory-croskey-merritt-washington-commanders-nike-game-super-bowl-era-jersey-white%2Fo-3594%2Bt-03153847%2Bd-86663456%2Bf-593544278%2Bz-9-2055410774&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-204039873",
     "playerId": "jacory-croskey-merritt",
     "teamId": "washington-commanders",
@@ -68059,6 +68059,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/washington-commanders/jerseys/jacory-croskey-merritt-washington-commanders-nike-hail-raiser-alternate-game-jersey-black/o-3561+t-58717269+d-64229045+f-569705492+z-9-3197000723",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204039873&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fwashington-commanders%2Fjerseys%2Fjacory-croskey-merritt-washington-commanders-nike-hail-raiser-alternate-game-jersey-black%2Fo-3561%2Bt-58717269%2Bd-64229045%2Bf-569705492%2Bz-9-3197000723&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-203410415",
+    "playerId": "jacory-croskey-merritt",
+    "teamId": "washington-commanders",
+    "league": "nfl",
+    "title": "Men's Nike Jacory Croskey-Merritt White Washington Commanders Game Super Bowl Era Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-203410415+u-tq6hhxt7knlpc4ufnwn6+v-pno3mfhimquy0nzpadam.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Jacory Croskey-Merritt White Washington Commanders Game Super Bowl Era Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 119.99,
+    "listPrice": 149.99,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/washington-commanders/jerseys/jacory-croskey-merritt-washington-commanders-nike-game-super-bowl-era-jersey-white/o-3594+t-03153847+d-86663456+f-593544278+z-9-2055410774",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=203410415&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fwashington-commanders%2Fjerseys%2Fjacory-croskey-merritt-washington-commanders-nike-game-super-bowl-era-jersey-white%2Fo-3594%2Bt-03153847%2Bd-86663456%2Bf-593544278%2Bz-9-2055410774&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -73728,15 +73752,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-3887269162132",
+    "id": "impact-lids-3889167162132",
     "playerId": "jake-ferguson",
     "teamId": "dallas-cowboys",
     "league": "nfl",
-    "title": "Jake Ferguson Men's Nike Navy Dallas Cowboys Custom Game Jersey",
+    "title": "Jake Ferguson Men's Nike White Dallas Cowboys Custom Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[FERGUSON]&set=key[number],value[87]&call=url[http://dmimages.ff.p10/chains/3887269.txt]&scale=size[900]&sink&w=2000",
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[FERGUSON]&set=key[number],value[87]&call=url[http://dmimages.ff.p10/chains/3889167.txt]&scale=size[900]&sink&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Jake Ferguson Men's Nike Navy Dallas Cowboys Custom Game Jersey"
+      "alt": "Jake Ferguson Men's Nike White Dallas Cowboys Custom Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -73745,8 +73769,8 @@
     "listPrice": 189.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/dallas-cowboys-nike-custom-game-jersey-navy/o-1361+t-69156873+d-19447889+f-4448830+z-9-4105218076?aid=162132",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3887269162132&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fdallas-cowboys-nike-custom-game-jersey-navy%2Fo-1361%2Bt-69156873%2Bd-19447889%2Bf-4448830%2Bz-9-4105218076%3Faid%3D162132&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/dallas-cowboys/jerseys/dallas-cowboys-nike-custom-game-jersey-white/o-1361+t-03150284+d-20226756+f-4480149+z-9-3725633534?aid=162132",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=3889167162132&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdallas-cowboys%2Fjerseys%2Fdallas-cowboys-nike-custom-game-jersey-white%2Fo-1361%2Bt-03150284%2Bd-20226756%2Bf-4480149%2Bz-9-3725633534%3Faid%3D162132&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -73920,30 +73944,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-201037474",
-    "playerId": "sam-laporta",
-    "teamId": "detroit-lions",
-    "league": "nfl",
-    "title": "Men's Nike Sam LaPorta Blue Detroit Lions Team Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-201037474+u-wyfn2dblpfnzoeprwn4j+v-xqd01swelmjltjsylafm.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Sam LaPorta Blue Detroit Lions Team Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/sam-laporta-detroit-lions-nike-team-game-jersey-blue/o-7994+t-47049153+d-1911238+f-141988591+z-8-3081348531",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201037474&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fsam-laporta-detroit-lions-nike-team-game-jersey-blue%2Fo-7994%2Bt-47049153%2Bd-1911238%2Bf-141988591%2Bz-8-3081348531&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-201037475",
     "playerId": "sam-laporta",
     "teamId": "detroit-lions",
@@ -73963,6 +73963,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/sam-laporta-detroit-lions-nike-white-game-jersey-white/o-3583+t-14262464+d-42993401+f-582253868+z-9-2696624153",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201037475&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fsam-laporta-detroit-lions-nike-white-game-jersey-white%2Fo-3583%2Bt-14262464%2Bd-42993401%2Bf-582253868%2Bz-9-2696624153&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-201037474",
+    "playerId": "sam-laporta",
+    "teamId": "detroit-lions",
+    "league": "nfl",
+    "title": "Men's Nike Sam LaPorta Blue Detroit Lions Team Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-201037474+u-wyfn2dblpfnzoeprwn4j+v-xqd01swelmjltjsylafm.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike Sam LaPorta Blue Detroit Lions Team Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/detroit-lions/jerseys/sam-laporta-detroit-lions-nike-team-game-jersey-blue/o-7994+t-47049153+d-1911238+f-141988591+z-8-3081348531",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201037474&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fdetroit-lions%2Fjerseys%2Fsam-laporta-detroit-lions-nike-team-game-jersey-blue%2Fo-7994%2Bt-47049153%2Bd-1911238%2Bf-141988591%2Bz-8-3081348531&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -74328,25 +74352,25 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-205190768",
+    "id": "impact-lids-205121607",
     "playerId": "marvin-harrison-jr",
     "teamId": "houston-texans",
     "league": "nfl",
-    "title": "Men's Nike Marvin Harrison Jr. Navy Houston Texans Team Game Jersey",
+    "title": "Men's Nike Marvin Harrison Jr. Red Houston Texans Alternate Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-205190768+u-mqkfbf8ekxlnsdxpbe5o+v-st7wkd9es69ctanut5ga.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-205121607+u-zh1b2tiziktnzimrmfnq+v-rj1fekrb6ov2xtjxe66l.png?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Marvin Harrison Jr. Navy Houston Texans Team Game Jersey"
+      "alt": "Men's Nike Marvin Harrison Jr. Red Houston Texans Alternate Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
-    "edition": null,
+    "edition": "Alternate",
     "price": 119.99,
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/houston-texans/jerseys/marvin-harrison-jr-houston-texans-nike-team-game-jersey-navy/o-1394+t-92370355+d-20226734+f-394495984+z-9-3765391585",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=205190768&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fhouston-texans%2Fjerseys%2Fmarvin-harrison-jr-houston-texans-nike-team-game-jersey-navy%2Fo-1394%2Bt-92370355%2Bd-20226734%2Bf-394495984%2Bz-9-3765391585&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/houston-texans/jerseys/marvin-harrison-jr-houston-texans-nike-alternate-game-jersey-red/o-9116+t-36370333+d-8633900+f-338159996+z-8-857973256",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=205121607&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fhouston-texans%2Fjerseys%2Fmarvin-harrison-jr-houston-texans-nike-alternate-game-jersey-red%2Fo-9116%2Bt-36370333%2Bd-8633900%2Bf-338159996%2Bz-8-857973256&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -75648,30 +75672,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-204432698",
-    "playerId": "a-j-brown",
-    "teamId": "new-england-patriots",
-    "league": "nfl",
-    "title": "Men's Nike A.J. Brown White New England Patriots Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-204432698+u-mdq7st9egsfco8n6xcxo+v-8tzwyjdfw4iqjqb3vjvj.jpg?_hv=2&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike A.J. Brown White New England Patriots Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 149.99,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/aj-brown-new-england-patriots-nike-game-jersey-white/o-1361+t-81046941+d-53555689+f-362496143+z-9-1390871121",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204432698&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Faj-brown-new-england-patriots-nike-game-jersey-white%2Fo-1361%2Bt-81046941%2Bd-53555689%2Bf-362496143%2Bz-9-1390871121&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-204432696",
     "playerId": "a-j-brown",
     "teamId": "new-england-patriots",
@@ -75691,6 +75691,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/aj-brown-new-england-patriots-nike-game-jersey-red/o-3572+t-03717018+d-53663412+f-574103159+z-9-1271412491",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204432696&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Faj-brown-new-england-patriots-nike-game-jersey-red%2Fo-3572%2Bt-03717018%2Bd-53663412%2Bf-574103159%2Bz-9-1271412491&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-204432698",
+    "playerId": "a-j-brown",
+    "teamId": "new-england-patriots",
+    "league": "nfl",
+    "title": "Men's Nike A.J. Brown White New England Patriots Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/_ss5_p-204432698+u-mdq7st9egsfco8n6xcxo+v-8tzwyjdfw4iqjqb3vjvj.jpg?_hv=2&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Men's Nike A.J. Brown White New England Patriots Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 149.99,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/new-england-patriots/jerseys/aj-brown-new-england-patriots-nike-game-jersey-white/o-1361+t-81046941+d-53555689+f-362496143+z-9-1390871121",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204432698&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fnew-england-patriots%2Fjerseys%2Faj-brown-new-england-patriots-nike-game-jersey-white%2Fo-1361%2Bt-81046941%2Bd-53555689%2Bf-362496143%2Bz-9-1390871121&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -76464,15 +76488,15 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-202120790",
+    "id": "impact-lids-201425255",
     "playerId": "quinyon-mitchell",
     "teamId": "philadelphia-eagles",
     "league": "nfl",
-    "title": "Men's Nike Quinyon Mitchell Midnight Green Philadelphia Eagles Team Game Jersey",
+    "title": "Men's Nike Quinyon Mitchell Midnight Green Philadelphia Eagles  Player Game Jersey",
     "image": {
-      "url": "https://feeds.frgimages.com/_ss5_p-202120790+u-zad09usn92qrwt1voes4+v-apq4pv8kqs2cggbmzgvn.png?_hv=2&w=2000",
+      "url": "https://feeds.frgimages.com/_ss5_p-201425255+u-vbzlvur051sfhy0dswle+v-mltwjgjnmrtjoavfc8wf.jpg?_hv=2&w=2000",
       "source": "Lids product feed via Impact.com",
-      "alt": "Men's Nike Quinyon Mitchell Midnight Green Philadelphia Eagles Team Game Jersey"
+      "alt": "Men's Nike Quinyon Mitchell Midnight Green Philadelphia Eagles  Player Game Jersey"
     },
     "merchantId": "fanatics",
     "productType": "jersey",
@@ -76481,8 +76505,8 @@
     "listPrice": 149.99,
     "currency": "USD",
     "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/philadelphia-eagles/jerseys/quinyon-mitchell-philadelphia-eagles-nike-team-game-jersey-midnight-green/o-2483+t-69371593+d-19111245+f-488439801+z-9-922728028",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=202120790&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fphiladelphia-eagles%2Fjerseys%2Fquinyon-mitchell-philadelphia-eagles-nike-team-game-jersey-midnight-green%2Fo-2483%2Bt-69371593%2Bd-19111245%2Bf-488439801%2Bz-9-922728028&intsrc=APIG_5042",
+    "productUrl": "https://www.fanatics.com/nfl/philadelphia-eagles/jerseys/quinyon-mitchell-philadelphia-eagles-nike-player-game-jersey-midnight-green/o-4627+t-36712671+d-97881212+f-624142136+z-9-3774661769",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=201425255&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fphiladelphia-eagles%2Fjerseys%2Fquinyon-mitchell-philadelphia-eagles-nike-player-game-jersey-midnight-green%2Fo-4627%2Bt-36712671%2Bd-97881212%2Bf-624142136%2Bz-9-3774661769&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
@@ -76704,30 +76728,6 @@
     "flagged": null
   },
   {
-    "id": "impact-lids-204577504388406",
-    "playerId": "mykel-williams",
-    "teamId": "san-francisco-49ers",
-    "league": "nfl",
-    "title": "Mykel Williams Men's Nike White San Francisco 49ers 80th Anniversary Custom Game Jersey",
-    "image": {
-      "url": "https://feeds.frgimages.com/lf?set=key[name],value[WILLIAMS]&set=key[number],value[98]&call=url[http://dmimages.ff.p10/chains/204577504.txt]&scale=size[900]&sink&w=2000",
-      "source": "Lids product feed via Impact.com",
-      "alt": "Mykel Williams Men's Nike White San Francisco 49ers 80th Anniversary Custom Game Jersey"
-    },
-    "merchantId": "fanatics",
-    "productType": "jersey",
-    "edition": null,
-    "price": 180,
-    "listPrice": null,
-    "currency": "USD",
-    "availability": "in-stock",
-    "productUrl": "https://www.fanatics.com/nfl/san-francisco-49ers/jerseys/san-francisco-49ers-nike-80th-anniversary-custom-game-jersey-white/o-2438+t-69486052+d-08449089+f-430932543+z-9-1343684357?aid=388406",
-    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204577504388406&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fsan-francisco-49ers%2Fjerseys%2Fsan-francisco-49ers-nike-80th-anniversary-custom-game-jersey-white%2Fo-2438%2Bt-69486052%2Bd-08449089%2Bf-430932543%2Bz-9-1343684357%3Faid%3D388406&intsrc=APIG_5042",
-    "numberOnProduct": null,
-    "lastVerified": "2026-12-29",
-    "flagged": null
-  },
-  {
     "id": "impact-lids-204603870388406",
     "playerId": "mykel-williams",
     "teamId": "san-francisco-49ers",
@@ -76747,6 +76747,30 @@
     "availability": "in-stock",
     "productUrl": "https://www.fanatics.com/nfl/san-francisco-49ers/jerseys/san-francisco-49ers-nike-80th-anniversary-custom-game-jersey-scarlet/o-1394+t-92485974+d-97333490+f-393050703+z-9-2079107823?aid=388406",
     "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204603870388406&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fsan-francisco-49ers%2Fjerseys%2Fsan-francisco-49ers-nike-80th-anniversary-custom-game-jersey-scarlet%2Fo-1394%2Bt-92485974%2Bd-97333490%2Bf-393050703%2Bz-9-2079107823%3Faid%3D388406&intsrc=APIG_5042",
+    "numberOnProduct": null,
+    "lastVerified": "2026-12-29",
+    "flagged": null
+  },
+  {
+    "id": "impact-lids-204577504388406",
+    "playerId": "mykel-williams",
+    "teamId": "san-francisco-49ers",
+    "league": "nfl",
+    "title": "Mykel Williams Men's Nike White San Francisco 49ers 80th Anniversary Custom Game Jersey",
+    "image": {
+      "url": "https://feeds.frgimages.com/lf?set=key[name],value[WILLIAMS]&set=key[number],value[98]&call=url[http://dmimages.ff.p10/chains/204577504.txt]&scale=size[900]&sink&w=2000",
+      "source": "Lids product feed via Impact.com",
+      "alt": "Mykel Williams Men's Nike White San Francisco 49ers 80th Anniversary Custom Game Jersey"
+    },
+    "merchantId": "fanatics",
+    "productType": "jersey",
+    "edition": null,
+    "price": 180,
+    "listPrice": null,
+    "currency": "USD",
+    "availability": "in-stock",
+    "productUrl": "https://www.fanatics.com/nfl/san-francisco-49ers/jerseys/san-francisco-49ers-nike-80th-anniversary-custom-game-jersey-white/o-2438+t-69486052+d-08449089+f-430932543+z-9-1343684357?aid=388406",
+    "affiliateUrl": "https://fanatics.93n6tx.net/c/6755530/669352/9663?prodsku=204577504388406&u=https%3A%2F%2Fwww.fanatics.com%2Fnfl%2Fsan-francisco-49ers%2Fjerseys%2Fsan-francisco-49ers-nike-80th-anniversary-custom-game-jersey-white%2Fo-2438%2Bt-69486052%2Bd-08449089%2Bf-430932543%2Bz-9-1343684357%3Faid%3D388406&intsrc=APIG_5042",
     "numberOnProduct": null,
     "lastVerified": "2026-12-29",
     "flagged": null
